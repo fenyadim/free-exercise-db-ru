@@ -1,0 +1,32 @@
+{
+  "name": "Body Tricep Press",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Position a bar in a rack at chest height.",
+    "Standing, take a shoulder width grip on the bar and step a yard or two back, feet together and arms extended so that you are leaning on the bar. This will be your starting position.",
+    "Begin by flexing the elbow, lowering yourself towards the bar.",
+    "Pause, and then reverse the motion by extending the elbows.",
+    "Progress from bodyweight by adding chains over your shoulders."
+  ],
+  "category": "strength",
+  "images": [
+    "Body_Tricep_Press/0.jpg",
+    "Body_Tricep_Press/1.jpg"
+  ],
+  "id": "Body_Tricep_Press",
+  "name_ru": "Отжимания от грифа на трицепс",
+  "instructions_ru": [
+    "Установите гриф в стойке на уровне груди.",
+    "Встаньте лицом к грифу, возьмитесь за него хватом чуть шире плеч и сделайте шаг-два назад, держа ноги вместе и вытянув руки так, чтобы опереться на гриф. Это будет ваше исходное положение.",
+    "Начните сгибать локти, опускаясь к грифу.",
+    "Сделайте паузу, а затем вернитесь в исходное положение, выпрямляя локти.",
+    "Увеличивайте нагрузку, добавляя цепи на плечи."
+  ]
+}

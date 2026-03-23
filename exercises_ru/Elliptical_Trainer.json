@@ -1,0 +1,30 @@
+{
+  "name": "Elliptical Trainer",
+  "force": null,
+  "level": "intermediate",
+  "mechanic": null,
+  "equipment": "machine",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "instructions": [
+    "To begin, step onto the elliptical and select the desired option from the menu. Most ellipticals have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
+    "The handles can be used to monitor your heart rate to help you stay at an appropriate intensity."
+  ],
+  "category": "cardio",
+  "images": [
+    "Elliptical_Trainer/0.jpg",
+    "Elliptical_Trainer/1.jpg"
+  ],
+  "id": "Elliptical_Trainer",
+  "name_ru": "Эллиптический тренажер",
+  "instructions_ru": [
+    "Для начала встаньте на эллиптический тренажер и выберите желаемую опцию в меню. Большинство эллиптических тренажеров имеют ручной режим, или вы можете выбрать программу для запуска. Как правило, вы можете ввести свой возраст и вес, чтобы оценить количество калорий, сожженных во время тренировки. Уровень наклона можно регулировать для изменения интенсивности тренировки.",
+    "Ручки можно использовать для контроля частоты сердечных сокращений, чтобы помочь вам оставаться на соответствующем уровне интенсивности."
+  ]
+}

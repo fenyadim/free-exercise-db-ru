@@ -1,0 +1,35 @@
+{
+  "name": "Dip Machine",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "machine",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [
+    "chest",
+    "shoulders"
+  ],
+  "instructions": [
+    "Sit securely in a dip machine, select the weight and firmly grasp the handles.",
+    "Now keep your elbows in at your sides in order to place emphasis on the triceps. The elbows should be bent at a 90 degree angle.",
+    "As you contract the triceps, extend your arms downwards as you exhale. Tip: At the bottom of the movement, focus on keeping a little bend in your arms to keep tension on the triceps muscle.",
+    "Now slowly let your arms come back up to the starting position as you inhale.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Dip_Machine/0.jpg",
+    "Dip_Machine/1.jpg"
+  ],
+  "id": "Dip_Machine",
+  "name_ru": "Отжимания на тренажере",
+  "instructions_ru": [
+    "Надежно сядьте в тренажер для отжиманий, выберите вес и крепко возьмитесь за ручки.",
+    "Держите локти прижатыми к бокам, чтобы акцентировать нагрузку на трицепсы. Локти должны быть согнуты под углом 90 градусов.",
+    "На выдохе, напрягая трицепсы, выпрямите руки вниз. Совет: В нижней точке движения старайтесь сохранять небольшой изгиб в руках, чтобы поддерживать напряжение в трицепсах.",
+    "На вдохе медленно верните руки в исходное положение.",
+    "Повторите рекомендованное количество раз."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Standing Inner-Biceps Curl",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "isolation",
+  "equipment": "dumbbell",
+  "primaryMuscles": [
+    "biceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Stand up with a dumbbell in each hand being held at arms length. The elbows should be close to the torso. Your legs should be at about shoulder's width apart from each other.",
+    "Rotate the palms of the hands so that they are facing inward in a neutral position. This will be your starting position.",
+    "While holding the upper arms stationary, curl the weights out while contracting the biceps as you breathe out. Your wrist should turn so that when the weights are fully elevated you have supinated grip (palms facing up).",
+    "Only the forearms should move. Continue the movement until your biceps are fully contracted and the dumbbells are at shoulder level. Tip: Keep the forearms aligned with your outer deltoids.",
+    "Hold the contracted position for a second as you squeeze the biceps.",
+    "Slowly begin to bring the dumbbells back to the starting position as your breathe in. Remember to rotate the wrists as you lower the weight in order to switch back to a neutral grip.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Standing_Inner-Biceps_Curl/0.jpg",
+    "Standing_Inner-Biceps_Curl/1.jpg"
+  ],
+  "id": "Standing_Inner-Biceps_Curl",
+  "name_ru": "Сгибание рук на бицепс стоя с нейтральным хватом",
+  "instructions_ru": [
+    "Встаньте прямо, держа по гантели в каждой руке. Руки вытянуты вдоль тела, локти прижаты к корпусу. Ноги на ширине плеч.",
+    "Разверните ладони внутрь, чтобы они смотрели друг на друга. Это будет ваше исходное положение.",
+    "Удерживая плечи неподвижными, сгибайте руки в локтях, одновременно сокращая бицепсы и выдыхая. По мере подъема гантелей поворачивайте запястья так, чтобы в верхней точке ладони смотрели вверх (супинированный хват).",
+    "Двигаются только предплечья. Продолжайте движение, пока бицепсы полностью не сократятся, а гантели не окажутся на уровне плеч. Совет: Держите предплечья на одной линии с внешними дельтами.",
+    "Задержитесь в сокращенном положении на секунду, максимально напрягая бицепс.",
+    "Медленно опустите гантели в исходное положение, одновременно вдыхая. Не забывайте поворачивать запястья при опускании веса, чтобы вернуться к нейтральному хвату.",
+    "Повторите упражнение рекомендованное количество раз."
+  ]
+}

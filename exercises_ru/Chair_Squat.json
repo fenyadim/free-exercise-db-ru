@@ -1,0 +1,38 @@
+{
+  "name": "Chair Squat",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "machine",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "instructions": [
+    "To begin, first set the bar to a position that best matches your height. Once the bar is loaded, step under it and position it across the back of your shoulders.",
+    "Take the bar with your hands facing forward, unlock it and lift it off the rack by extending your legs.",
+    "Move your feet forward about 18 inches in front of the bar. Position your legs using a shoulder width stance with the toes slightly pointed out. Look forward at all times and maintain a neutral or slightly arched spine. This will be your starting position.",
+    "Slowly lower the bar by bending the knees as you maintain a straight posture with the head up. Continue down until the angle between the upper and lower leg breaks 90 degrees.",
+    "Begin to raise the bar as you exhale by pushing the floor with the heels of your feet, extending the knees and returning to the starting position.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Chair_Squat/0.jpg",
+    "Chair_Squat/1.jpg"
+  ],
+  "id": "Chair_Squat",
+  "name_ru": "Приседания на стул",
+  "instructions_ru": [
+    "Для начала установите гриф на высоту, которая лучше всего соответствует вашему росту. После того, как гриф загружен, подшагните под него и расположите его на задней части плеч.",
+    "Возьмитесь за гриф руками, направленными вперед, разблокируйте его и снимите со стоек, выпрямив ноги.",
+    "Переместите ноги примерно на 45 см вперед от грифа. Поставьте ноги на ширине плеч, носки слегка развернуты в стороны. Всегда смотрите вперед и сохраняйте нейтральное или слегка выгнутое положение позвоночника. Это будет ваше исходное положение.",
+    "Медленно опускайте гриф, сгибая колени, сохраняя прямую осанку и голову поднятой. Продолжайте опускаться до тех пор, пока угол между бедром и голенью не станет меньше 90 градусов.",
+    "Начните поднимать гриф, выдыхая, отталкиваясь пятками от пола, выпрямляя колени и возвращаясь в исходное положение.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

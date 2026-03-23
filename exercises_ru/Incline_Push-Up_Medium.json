@@ -1,0 +1,36 @@
+{
+  "name": "Incline Push-Up Medium",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "abdominals",
+    "shoulders",
+    "triceps"
+  ],
+  "instructions": [
+    "Stand facing a Smith machine bar or sturdy elevated platform at an appropriate height.",
+    "Place your hands on the bar, with your hands about shoulder width apart.",
+    "Position your feet back from the bar with arms and body straight. This will be your starting position.",
+    "Keeping your body straight, lower your chest to the bar by bending the arms.",
+    "Return to the starting position by extending the elbows, pressing yourself back up."
+  ],
+  "category": "strength",
+  "images": [
+    "Incline_Push-Up_Medium/0.jpg",
+    "Incline_Push-Up_Medium/1.jpg"
+  ],
+  "id": "Incline_Push-Up_Medium",
+  "name_ru": "Отжимания от опоры под наклоном (средний хват)",
+  "instructions_ru": [
+    "Встаньте лицом к грифу машины Смита или устойчивой возвышенной платформе подходящей высоты.",
+    "Поместите руки на гриф на ширине плеч.",
+    "Отойдите ногами от грифа, чтобы руки и тело были прямыми. Это будет ваше исходное положение.",
+    "Держа тело прямо, опустите грудь к грифу, сгибая руки.",
+    "Вернитесь в исходное положение, выпрямляя локти и отжимаясь обратно вверх."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Mixed Grip Chin",
+  "force": "pull",
+  "level": "expert",
+  "mechanic": "compound",
+  "equipment": "other",
+  "primaryMuscles": [
+    "middle back"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "lats"
+  ],
+  "instructions": [
+    "Using a spacing that is just about 1 inch wider than shoulder width, grab a pull-up bar with the palms of one hand facing forward and the palms of the other hand facing towards you. This will be your starting position.",
+    "Now start to pull yourself up as you exhale. Tip: With the arm that has the palms facing up concentrate on using the back muscles in order to perform the movement. The elbow of that arm should remain close to the torso. With the other arm that has the palms facing forward, the elbows will be away but in line with the torso. You will concentrate on using the lats to pull your body up.",
+    "After a second contraction at the top, start to slowly come down as you inhale.",
+    "Repeat for the recommended amount of repetitions.",
+    "On the following set, switch grips; so if you had the right hand with the palms facing you and the left one with the palms facing forward, on the next set you will have the palms facing forward for the right hand and facing you for the left."
+  ],
+  "category": "strength",
+  "images": [
+    "Mixed_Grip_Chin/0.jpg",
+    "Mixed_Grip_Chin/1.jpg"
+  ],
+  "id": "Mixed_Grip_Chin",
+  "name_ru": "Подтягивания смешанным хватом",
+  "instructions_ru": [
+    "Возьмитесь за перекладину хватом чуть шире плеч, расположив одну ладонь к себе, а другую от себя. Это будет вашим исходным положением.",
+    "На выдохе начните подтягиваться. Совет: Сосредоточьтесь на использовании мышц спины для выполнения движения рукой, ладонь которой обращена к вам. Локоть этой руки должен оставаться близко к корпусу. Для руки, ладонь которой обращена от вас, локти будут отведены в стороны, но на одной линии с туловищем. Сосредоточьтесь на использовании широчайших мышц спины, чтобы подтянуть тело.",
+    "После секундного сокращения в верхней точке, начните медленно опускаться, делая вдох.",
+    "Повторите рекомендованное количество раз.",
+    "В следующем подходе поменяйте хват: если в предыдущем подходе правая рука была ладонью к себе, а левая - от себя, то в следующем подходе правая рука должна быть ладонью от себя, а левая - к себе."
+  ]
+}

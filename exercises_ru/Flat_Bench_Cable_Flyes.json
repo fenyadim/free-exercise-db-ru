@@ -1,0 +1,36 @@
+{
+  "name": "Flat Bench Cable Flyes",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "isolation",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Position a flat bench between two low pulleys so that when you are laying on it, your chest will be lined up with the cable pulleys.",
+    "Lay flat on the bench and keep your feet on the ground.",
+    "Have someone hand you the handles on each hand. You will grab each single handle attachment with a palms up grip.",
+    "Extend your arms by your side with a slight bend on your elbows. Tip: You will keep this bend constant through the whole movement. Your arms should be parallel to the floor. This is your starting position.",
+    "Now start lifting the arms in a semi-circle motion directly in front of you by pulling the cables together until both hands meet at the top of the movement. Squeeze your chest as you perform this motion and breathe out during this movement. Also, hold the contraction for a second at the top. Tip: When performed correctly, at the top position of this movement, your arms should be perpendicular to your torso and the floor touching above your chest.",
+    "Slowly come back to the starting position.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Flat_Bench_Cable_Flyes/0.jpg",
+    "Flat_Bench_Cable_Flyes/1.jpg"
+  ],
+  "id": "Flat_Bench_Cable_Flyes",
+  "name_ru": "Разведение рук с тросами на горизонтальной скамье",
+  "instructions_ru": [
+    "Расположите горизонтальную скамью между двумя нижними блоками так, чтобы, когда вы лежите на ней, ваша грудь находилась на одной линии с тросами.",
+    "Лягте на скамью, ступни на полу.",
+    "Пусть вам подадут рукоятки в каждую руку. Возьмитесь за каждую рукоятку хватом ладонями вверх.",
+    "Вытяните руки в стороны, слегка согнув локти. Совет: этот изгиб должен оставаться постоянным на протяжении всего движения. Ваши руки должны быть параллельны полу. Это ваше исходное положение.",
+    "Начните поднимать руки полукруговым движением прямо перед собой, сводя тросы вместе, пока обе руки не встретятся в верхней точке движения. Сожмите грудь, выполняя это движение, и выдохните. Задержитесь в сокращенном состоянии на секунду в верхней точке. Совет: при правильном выполнении в верхней точке этого движения ваши руки должны быть перпендикулярны туловищу, а кисти рук соприкасаться над грудью.",
+    "Медленно вернитесь в исходное положение.",
+    "Повторите рекомендованное количество раз."
+  ]
+}

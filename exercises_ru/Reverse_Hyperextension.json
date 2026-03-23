@@ -1,0 +1,35 @@
+{
+  "name": "Reverse Hyperextension",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": null,
+  "equipment": "machine",
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes"
+  ],
+  "instructions": [
+    "Place your feet between the pads after loading an appropriate weight. Lay on the top pad, allowing your hips to hang off the back, while grasping the handles to hold your position.",
+    "To begin the movement, flex the hips, pulling the legs forward.",
+    "Reverse the motion by extending the hips, kicking the leg back. It is very important not to over-extend the hip on this movement, stopping short of your full range of motion.",
+    "Return by again flexing the hip, pulling the carriage forward as far as you can.",
+    "Repeat for the desired number of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Reverse_Hyperextension/0.jpg",
+    "Reverse_Hyperextension/1.jpg"
+  ],
+  "id": "Reverse_Hyperextension",
+  "name_ru": "Обратная Гиперэкстензия",
+  "instructions_ru": [
+    "Разместите ступни между валиками, предварительно установив подходящий вес. Лягте на верхний валик так, чтобы бедра свисали с края, и возьмитесь за ручки, чтобы зафиксировать положение.",
+    "Чтобы начать движение, согните бедра, подтягивая ноги вперед.",
+    "Выполните обратное движение, разгибая бедра и отводя ноги назад. Очень важно не переразгибать бедро в этом движении, останавливаясь немного не доходя до полной амплитуды.",
+    "Вернитесь в исходное положение, снова сгибая бедро и подтягивая каретку вперед настолько, насколько это возможно.",
+    "Повторите необходимое количество раз."
+  ]
+}

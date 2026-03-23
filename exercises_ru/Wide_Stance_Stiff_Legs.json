@@ -1,0 +1,30 @@
+{
+  "name": "Wide Stance Stiff Legs",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [
+    "adductors",
+    "glutes",
+    "lower back"
+  ],
+  "instructions": [
+    "Begin with a barbell loaded on the floor. Adopt a wide stance, and then bend at the hips to grab the bar. Your hips should be as far back as possible, and your legs nearly straight. Keep your back straight, and your head and chest up. This will be your starting position.",
+    "Begin the movement be engaging the hips, driving them forward as you allow the arms to hang straight. Continue until you are standing straight up, and then slowly return the weight to the starting position. For successive reps, the weight need not touch the floor."
+  ],
+  "category": "olympic weightlifting",
+  "images": [
+    "Wide_Stance_Stiff_Legs/0.jpg",
+    "Wide_Stance_Stiff_Legs/1.jpg"
+  ],
+  "id": "Wide_Stance_Stiff_Legs",
+  "name_ru": "Становая тяга на прямых ногах с широкой постановкой ног",
+  "instructions_ru": [
+    "Поместите штангу на пол. Встаньте, поставив ноги шире плеч, затем наклонитесь в тазобедренном суставе, чтобы взять штангу. Таз должен быть максимально отведен назад, а ноги почти прямые. Держите спину прямой, голову и грудь поднятыми. Это будет ваше исходное положение.",
+    "Начните движение, напрягая ягодицы и толкая таз вперед, позволяя рукам свободно висеть. Продолжайте, пока не встанете прямо, затем медленно верните вес в исходное положение. При последующих повторениях вес не обязательно должен касаться пола."
+  ]
+}

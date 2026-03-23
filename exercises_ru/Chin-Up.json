@@ -1,0 +1,36 @@
+{
+  "name": "Chin-Up",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "lats"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "forearms",
+    "middle back"
+  ],
+  "instructions": [
+    "Grab the pull-up bar with the palms facing your torso and a grip closer than the shoulder width.",
+    "As you have both arms extended in front of you holding the bar at the chosen grip width, keep your torso as straight as possible while creating a curvature on your lower back and sticking your chest out. This is your starting position. Tip: Keeping the torso as straight as possible maximizes biceps stimulation while minimizing back involvement.",
+    "As you breathe out, pull your torso up until your head is around the level of the pull-up bar. Concentrate on using the biceps muscles in order to perform the movement. Keep the elbows close to your body. Tip: The upper torso should remain stationary as it moves through space and only the arms should move. The forearms should do no other work other than hold the bar.",
+    "After a second of squeezing the biceps in the contracted position, slowly lower your torso back to the starting position; when your arms are fully extended. Breathe in as you perform this portion of the movement.",
+    "Repeat this motion for the prescribed amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Chin-Up/0.jpg",
+    "Chin-Up/1.jpg"
+  ],
+  "id": "Chin-Up",
+  "name_ru": "Подтягивания обратным хватом",
+  "instructions_ru": [
+    "Возьмитесь за перекладину хватом снизу (ладони обращены к телу), ширина хвата немного меньше ширины плеч.",
+    "Удерживая перекладину хватом выбранной ширины, выпрямите руки перед собой. Держите корпус как можно прямее, слегка прогнитесь в пояснице и выпятите грудь. Это ваше исходное положение. Совет: Старайтесь держать корпус прямым, чтобы максимально стимулировать бицепсы и минимизировать вовлечение спины.",
+    "На выдохе подтянитесь вверх, пока ваш подбородок не окажется на уровне перекладины. Сосредоточьтесь на использовании мышц бицепса для выполнения движения. Держите локти близко к телу. Совет: Верхняя часть туловища должна оставаться неподвижной, двигаться должны только руки. Предплечья не должны выполнять никакой работы, кроме удержания перекладины.",
+    "Задержавшись на секунду, напрягите бицепс в сокращенном положении, затем медленно опустите корпус обратно в исходное положение, пока ваши руки полностью не выпрямятся. Вдохните, выполняя эту часть движения.",
+    "Повторите это движение предписанное количество раз."
+  ]
+}

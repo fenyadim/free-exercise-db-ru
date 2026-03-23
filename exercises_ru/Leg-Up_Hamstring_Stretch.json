@@ -1,0 +1,28 @@
+{
+  "name": "Leg-Up Hamstring Stretch",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": null,
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Lie flat on your back, bend one knee, and put that foot flat on the floor to stabilize your spine.",
+    "Extend the other leg in the air. If you're tight, you wont be able to straighten it. That's okay. Extend the knee so that the sole of the lifted foot faces the ceiling (or as close as you can get it).",
+    "Slowly straighten the legs as much as possible and then pull the leg toward your nose. Switch sides."
+  ],
+  "category": "stretching",
+  "images": [
+    "Leg-Up_Hamstring_Stretch/0.jpg",
+    "Leg-Up_Hamstring_Stretch/1.jpg"
+  ],
+  "id": "Leg-Up_Hamstring_Stretch",
+  "name_ru": "Растяжка задней поверхности бедра с поднятой ногой",
+  "instructions_ru": [
+    "Лягте на спину, согните одну ногу в колене и поставьте стопу на пол, чтобы стабилизировать позвоночник.",
+    "Вытяните другую ногу вверх. Если у вас недостаточная гибкость, вы не сможете ее выпрямить. Это нормально. Выпрямите колено так, чтобы подошва поднятой ноги была направлена к потолку (или как можно ближе к этому).",
+    "Медленно выпрямляйте ногу настолько, насколько это возможно, а затем потяните ногу к носу. Поменяйте стороны."
+  ]
+}

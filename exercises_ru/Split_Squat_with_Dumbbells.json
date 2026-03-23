@@ -1,0 +1,33 @@
+{
+  "name": "Split Squat with Dumbbells",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "dumbbell",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "instructions": [
+    "Position yourself into a staggered stance with the rear foot elevated and front foot forward.",
+    "Hold a dumbbell in each hand, letting them hang at the sides. This will be your starting position.",
+    "Begin by descending, flexing your knee and hip to lower your body down. Maintain good posture througout the movement. Keep the front knee in line with the foot as you perform the exercise.",
+    "At the bottom of the movement, drive through the heel to extend the knee and hip to return to the starting position."
+  ],
+  "category": "strength",
+  "images": [
+    "Split_Squat_with_Dumbbells/0.jpg",
+    "Split_Squat_with_Dumbbells/1.jpg"
+  ],
+  "id": "Split_Squat_with_Dumbbells",
+  "name_ru": "Болгарские приседания с гантелями",
+  "instructions_ru": [
+    "Примите положение выпада, задняя нога на возвышении, передняя нога впереди.",
+    "Возьмите по гантели в каждую руку, опустив их вдоль тела. Это будет ваше исходное положение.",
+    "Начните движение, сгибая колено и тазобедренный сустав, чтобы опустить тело вниз. Сохраняйте правильную осанку на протяжении всего движения. Следите за тем, чтобы переднее колено находилось на одной линии со стопой во время выполнения упражнения.",
+    "В нижней точке движения оттолкнитесь пяткой, чтобы разогнуть колено и тазобедренный сустав и вернуться в исходное положение."
+  ]
+}

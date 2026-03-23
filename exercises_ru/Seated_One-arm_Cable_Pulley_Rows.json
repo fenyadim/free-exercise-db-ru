@@ -1,0 +1,38 @@
+{
+  "name": "Seated One-arm Cable Pulley Rows",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "middle back"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "lats",
+    "traps"
+  ],
+  "instructions": [
+    "To get into the starting position, first sit down on the machine and place your feet on the front platform or crossbar provided making sure that your knees are slightly bent and not locked.",
+    "Lean over as you keep the natural alignment of your back and grab the single handle attachment with your left arm using a palms-down grip.",
+    "With your arm extended pull back until your torso is at a 90-degree angle from your legs. Your back should be slightly arched and your chest should be sticking out. You should be feeling a nice stretch on your lat as you hold the bar in front of you. The right arm can be kept by the waist. This is the starting position of the exercise.",
+    "Keeping the torso stationary, pull the handles back towards your torso while keeping the arms close to it as you rotate the wrist, so that by the time your hand is by your abdominals it is in a neutral position (palms facing the torso). Breathe out as you perform that movement. At that point you should be squeezing your back muscles hard.",
+    "Hold that contraction for a second and slowly go back to the original position while breathing in. Tip: Remember to rotate the wrist as you go back to the starting position so that the palms are facing down again.",
+    "Repeat for the recommended amount of repetitions and then perform the same movement with the right hand."
+  ],
+  "category": "strength",
+  "images": [
+    "Seated_One-arm_Cable_Pulley_Rows/0.jpg",
+    "Seated_One-arm_Cable_Pulley_Rows/1.jpg"
+  ],
+  "id": "Seated_One-arm_Cable_Pulley_Rows",
+  "name_ru": "Тяга нижнего блока одной рукой сидя",
+  "instructions_ru": [
+    "Чтобы занять исходное положение, сядьте на тренажер и поставьте ноги на переднюю платформу или перекладину, убедившись, что колени слегка согнуты и не заблокированы.",
+    "Наклонитесь вперед, сохраняя естественное положение спины, и возьмитесь левой рукой за рукоятку хватом сверху.",
+    "Вытянув руку, тяните рукоятку на себя, пока туловище не окажется под углом 90 градусов к ногам. Спина должна быть слегка выгнута, а грудь выставлена вперед. Вы должны почувствовать приятное растяжение широчайших мышц, удерживая рукоятку перед собой. Правую руку можно держать на поясе. Это исходное положение упражнения.",
+    "Удерживая туловище неподвижным, тяните рукоятку к туловищу, держа руки близко к нему, вращая запястье так, чтобы к тому времени, когда ваша рука окажется у живота, она находилась в нейтральном положении (ладонью к туловищу). Выдохните, выполняя это движение. В этот момент вы должны сильно напрячь мышцы спины.",
+    "Удерживайте это сокращение в течение секунды и медленно вернитесь в исходное положение, вдыхая. Совет: не забывайте вращать запястье, возвращаясь в исходное положение, чтобы ладони снова смотрели вниз.",
+    "Повторите рекомендованное количество повторений, а затем выполните то же движение правой рукой."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Hang Clean",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lower back",
+    "shoulders",
+    "traps"
+  ],
+  "instructions": [
+    "Begin with a shoulder width, double overhand or hook grip, with the bar hanging at the mid thigh position. Your back should be straight and inclined slightly forward.",
+    "Begin by aggressively extending through the hips, knees and ankles, driving the weight upward. As you do so, shrug your shoulders towards your ears.",
+    "Immediately recover by driving through the heels, keeping the torso upright and elbows up. Continue until you have risen to a standing position."
+  ],
+  "category": "olympic weightlifting",
+  "images": [
+    "Hang_Clean/0.jpg",
+    "Hang_Clean/1.jpg"
+  ],
+  "id": "Hang_Clean",
+  "name_ru": "Взятие на грудь в висе",
+  "instructions_ru": [
+    "Встаньте, поставив ноги на ширине плеч. Возьмитесь за гриф хватом сверху или хватом с замком на ширине плеч. Штанга должна висеть на уровне середины бедра. Спина прямая, слегка наклонена вперед.",
+    "Начните агрессивно разгибать тазобедренные, коленные и голеностопные суставы, поднимая вес вверх. Одновременно пожимайте плечами к ушам.",
+    "Немедленно восстановитесь, отталкиваясь пятками от пола, удерживая туловище в вертикальном положении и локти вверх. Продолжайте, пока не встанете в положение стоя."
+  ]
+}

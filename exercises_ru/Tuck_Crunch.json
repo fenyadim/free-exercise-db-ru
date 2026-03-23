@@ -1,0 +1,34 @@
+{
+  "name": "Tuck Crunch",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "abdominals"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "To begin, lie down on the floor or an exercise mat with your back pressed against the floor. Your arms should be lying across your sides with the palms facing down.",
+    "Your legs should be crossed by wrapping one ankle around the other. Slowly elevate your legs up in the air until your thighs are perpendicular to the floor with a slight bend at the knees. Note: Your knees and toes should be parallel to the floor as opposed to the thighs.",
+    "Move your arms from the floor and cross them so they are resting on your chest. This is the starting position.",
+    "While keeping your lower back pressed against the floor, slowly lift your torso. Remember to exhale while perform this part of the exercise.",
+    "Slowly begin to lower your torso back down to the starting position while inhaling.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Tuck_Crunch/0.jpg",
+    "Tuck_Crunch/1.jpg"
+  ],
+  "id": "Tuck_Crunch",
+  "name_ru": "Скручивания с подтягиванием коленей к груди",
+  "instructions_ru": [
+    "Для начала лягте на пол или гимнастический коврик, плотно прижав спину к полу. Руки должны лежать по бокам ладонями вниз.",
+    "Скрестите ноги, обернув одну лодыжку вокруг другой. Медленно поднимите ноги в воздух, пока бедра не станут перпендикулярны полу, слегка согнув колени. Примечание: колени и пальцы ног должны быть параллельны полу, а не бедра.",
+    "Оторвите руки от пола и скрестите их так, чтобы они лежали на груди. Это исходное положение.",
+    "Удерживая поясницу прижатой к полу, медленно поднимите туловище. Не забывайте выдыхать, выполняя эту часть упражнения.",
+    "Медленно начните опускать туловище обратно в исходное положение, одновременно вдыхая.",
+    "Повторите рекомендованное количество раз."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Anterior Tibialis-SMR",
+  "force": "static",
+  "level": "intermediate",
+  "mechanic": null,
+  "equipment": "other",
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Begin seated on the ground with your legs bent and your feet on the floor.",
+    "Using a Muscle Roller or a rolling pin, apply pressure to the muscles on the outside of your shins. Work from just below the knee to above the ankle, pausing at points of tension for 10-30 seconds. Repeat on the other leg."
+  ],
+  "category": "stretching",
+  "images": [
+    "Anterior_Tibialis-SMR/0.jpg",
+    "Anterior_Tibialis-SMR/1.jpg"
+  ],
+  "id": "Anterior_Tibialis-SMR",
+  "name_ru": "Самомассаж передней большеберцовой мышцы (SMR)",
+  "instructions_ru": [
+    "Сядьте на пол, согнув ноги в коленях и поставив ступни на пол.",
+    "Используя массажный ролик или скалку, надавливайте на мышцы на внешней стороне голеней. Проработайте область от чуть ниже колена до лодыжки, задерживаясь в точках напряжения на 10-30 секунд. Повторите на другой ноге."
+  ]
+}

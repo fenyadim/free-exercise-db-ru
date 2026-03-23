@@ -1,0 +1,35 @@
+{
+  "name": "Bench Press - Powerlifting",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [
+    "chest",
+    "forearms",
+    "lats",
+    "shoulders"
+  ],
+  "instructions": [
+    "Begin by lying on the bench, getting your head beyond the bar if possible. Tuck your feet underneath you and arch your back. Using the bar to help support your weight, lift your shoulder off the bench and retract them, squeezing the shoulder blades together. Use your feet to drive your traps into the bench. Maintain this tight body position throughout the movement.",
+    "However wide your grip, it should cover the ring on the bar. Pull the bar out of the rack without protracting your shoulders. Focus on squeezing the bar and trying to pull it apart.",
+    "Lower the bar to your lower chest or upper stomach. The bar, wrist, and elbow should stay in line at all times.",
+    "Pause when the barbell touches your torso, and then drive the bar up with as much force as possible. The elbows should be tucked in until lockout."
+  ],
+  "category": "powerlifting",
+  "images": [
+    "Bench_Press_-_Powerlifting/0.jpg",
+    "Bench_Press_-_Powerlifting/1.jpg"
+  ],
+  "id": "Bench_Press_-_Powerlifting",
+  "name_ru": "Жим Лёжа - Пауэрлифтинг",
+  "instructions_ru": [
+    "Начните с того, что лягте на скамью, расположив голову немного дальше штанги, если это возможно. Подтяните ноги под себя и прогните спину. Используя гриф для поддержки веса, оторвите плечи от скамьи и сведите лопатки вместе. Упритесь трапециями в скамью, используя ноги. Поддерживайте это напряженное положение тела на протяжении всего движения.",
+    "Независимо от ширины хвата, он должен закрывать кольцо на грифе. Снимите штангу со стоек, не вытягивая плечи вперед. Сосредоточьтесь на сжатии грифа и попытке разорвать его.",
+    "Опустите штангу на нижнюю часть груди или верхнюю часть живота. Гриф, запястье и локоть должны всегда находиться на одной линии.",
+    "Сделайте паузу, когда гриф коснется корпуса, а затем выжмите штангу вверх с максимальной силой. Локти должны быть прижаты к телу до момента выпрямления рук."
+  ]
+}

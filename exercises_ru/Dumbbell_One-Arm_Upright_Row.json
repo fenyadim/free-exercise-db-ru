@@ -1,0 +1,35 @@
+{
+  "name": "Dumbbell One-Arm Upright Row",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "dumbbell",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "traps"
+  ],
+  "instructions": [
+    "Grab a dumbbell and stand up straight with your arm extended in front of you with a slight bend at the elbows and your back straight. This will be your starting position. Tip: The dumbbell should be resting on top of your thigh with the palm of your hands facing your thighs.",
+    "Keep the other hand can be kept fully extended to the side, by the waist or grabbing a fixed surface. This will be your starting position.",
+    "Use your side shoulders to lift the dumbbell as you exhale. The dumbbell should be close to the body as you move it up. Continue to lift it until the dumbbell is nearly in line with your chin. Tip: Your elbows should drive the motion. As you lift the dumbbell, your elbow should always be higher than your forearm. Also, keep your torso stationary and pause for a second at the top of the movement.",
+    "Lower the dumbbell back down slowly to the starting position. Inhale as you perform this portion of the movement.",
+    "Repeat for the recommended amount of repetitions and switch arms."
+  ],
+  "category": "strength",
+  "images": [
+    "Dumbbell_One-Arm_Upright_Row/0.jpg",
+    "Dumbbell_One-Arm_Upright_Row/1.jpg"
+  ],
+  "id": "Dumbbell_One-Arm_Upright_Row",
+  "name_ru": "Тяга гантели одной рукой к подбородку",
+  "instructions_ru": [
+    "Возьмите гантель и встаньте прямо, вытянув руку перед собой, слегка согнув локоть, спина прямая. Это будет ваше исходное положение. Совет: гантель должна лежать на бедре, ладонь руки обращена к бедру.",
+    "Другую руку можно держать полностью вытянутой в сторону, на поясе или держась за фиксированную поверхность. Это будет ваше исходное положение.",
+    "Используйте боковые дельты плеч, чтобы поднять гантель вверх на выдохе. Гантель должна двигаться близко к телу. Продолжайте поднимать ее, пока гантель не окажется почти на уровне подбородка. Совет: движение должно исходить от локтей. Когда вы поднимаете гантель, локоть всегда должен быть выше предплечья. Также держите корпус неподвижным и сделайте секундную паузу в верхней точке движения.",
+    "Медленно опустите гантель обратно в исходное положение. Вдохните, выполняя эту часть движения.",
+    "Повторите рекомендованное количество повторений и смените руку."
+  ]
+}

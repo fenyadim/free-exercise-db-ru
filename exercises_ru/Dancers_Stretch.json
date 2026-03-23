@@ -1,0 +1,33 @@
+{
+  "name": "Dancer's Stretch",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": null,
+  "primaryMuscles": [
+    "lower back"
+  ],
+  "secondaryMuscles": [
+    "abductors",
+    "glutes"
+  ],
+  "instructions": [
+    "Sit up on the floor.",
+    "Cross your right leg over your left, keeping the knee bent. Your left leg is straight and down on the floor.",
+    "Place your left arm on your right leg and your right hand on the floor.",
+    "Rotate your upper body to the right, and hold for 10-20 seconds. Switch sides."
+  ],
+  "category": "stretching",
+  "images": [
+    "Dancers_Stretch/0.jpg",
+    "Dancers_Stretch/1.jpg"
+  ],
+  "id": "Dancers_Stretch",
+  "name_ru": "Растяжка танцора",
+  "instructions_ru": [
+    "Сядьте на пол.",
+    "Заведите правую ногу за левую, согнув колено. Левая нога прямая и лежит на полу.",
+    "Положите левую руку на правую ногу, а правую руку на пол.",
+    "Поверните верхнюю часть тела вправо и удерживайте положение в течение 10-20 секунд. Поменяйте стороны."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Pallof Press With Rotation",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "abdominals"
+  ],
+  "secondaryMuscles": [
+    "chest",
+    "shoulders",
+    "triceps"
+  ],
+  "instructions": [
+    "Connect a standard handle to a tower, and position the cable to shoulder height.",
+    "With your side to the cable, grab the handle with one hand and step away from the tower. You should be approximately arm's length away from the pulley, with the tension of the weight on the cable. Align outstretched arm with cable.",
+    "With your feet positioned hip-width apart, pull the cable into your chest and grab the handle with your other hand. Both hands should be on the handle at this time.",
+    "Facing forward, press the cable away from your chest. You core should be tight and engaged.",
+    "Keeping your hips straight, twist your torso away from the pulley until you get a full quarter rotation.",
+    "Maintain your rigid stance and straight arms. Return to the neutral position in a slow and controlled manner. Your arms should be extended in front of you.",
+    "With the side tension still engaging your core, bring your hands to your chest and immediately press outward to a fully extended position. This constitutes one rep.",
+    "Repeat to failure.",
+    "Then, reposition and repeat the same series of movements on the opposite side."
+  ],
+  "category": "strength",
+  "images": [
+    "Pallof_Press_With_Rotation/0.jpg",
+    "Pallof_Press_With_Rotation/1.jpg"
+  ],
+  "id": "Pallof_Press_With_Rotation",
+  "name_ru": "Тяга Паллофа с ротацией",
+  "instructions_ru": [
+    "Прикрепите стандартную рукоятку к тросу тренажера и установите трос на уровне плеч.",
+    "Встаньте боком к тренажеру, возьмитесь за рукоятку одной рукой и отойдите от тренажера на расстояние вытянутой руки. Трос должен быть натянут. Выровняйте вытянутую руку с тросом.",
+    "Поставьте ноги на ширине бедер, подтяните рукоятку к груди и возьмитесь за нее другой рукой. Обе руки должны быть на рукоятке.",
+    "Смотря вперед, выжмите рукоятку от груди. Держите корпус напряженным.",
+    "Удерживая бедра прямо, поверните корпус от тренажера на четверть оборота.",
+    "Сохраняйте устойчивое положение и прямые руки. Медленно и подконтрольно вернитесь в нейтральное положение. Руки должны быть вытянуты перед собой.",
+    "Удерживая напряжение в корпусе, подтяните руки к груди и сразу же выжмите их вперед в полностью вытянутое положение. Это составляет одно повторение.",
+    "Повторите до отказа.",
+    "Затем смените сторону и повторите ту же последовательность движений с другой стороны."
+  ]
+}

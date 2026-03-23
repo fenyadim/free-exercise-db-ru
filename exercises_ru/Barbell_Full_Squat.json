@@ -1,0 +1,39 @@
+{
+  "name": "Barbell Full Squat",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower back"
+  ],
+  "instructions": [
+    "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack just above shoulder level. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
+    "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
+    "Step away from the rack and position your legs using a shoulder-width medium stance with the toes slightly pointed out. Keep your head up at all times and maintain a straight back. This will be your starting position.",
+    "Begin to slowly lower the bar by bending the knees and sitting back with your hips as you maintain a straight posture with the head up. Continue down until your hamstrings are on your calves. Inhale as you perform this portion of the movement.",
+    "Begin to raise the bar as you exhale by pushing the floor with the heel or middle of your foot as you straighten the legs and extend the hips to go back to the starting position.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Barbell_Full_Squat/0.jpg",
+    "Barbell_Full_Squat/1.jpg"
+  ],
+  "id": "Barbell_Full_Squat",
+  "name_ru": "Приседания со штангой на спине",
+  "instructions_ru": [
+    "В целях безопасности это упражнение лучше всего выполнять в силовой раме. Для начала установите гриф на стойке чуть выше уровня плеч. Выбрав правильную высоту и загрузив штангу, зайдите под гриф и поместите его на заднюю часть плеч (чуть ниже шеи).",
+    "Возьмитесь за гриф обеими руками с каждой стороны и снимите его со стойки, сначала оттолкнувшись ногами и одновременно выпрямляя корпус.",
+    "Отойдите от стойки и поставьте ноги на ширине плеч, носки слегка развернуты в стороны. Держите голову поднятой и спину прямой. Это будет ваше исходное положение.",
+    "Начните медленно опускать штангу, сгибая колени и отводя таз назад, сохраняя прямую осанку и голову поднятой. Продолжайте опускаться до тех пор, пока ваши подколенные сухожилия не коснутся икр. Вдыхайте, выполняя эту часть движения.",
+    "Начните поднимать штангу на выдохе, отталкиваясь пятками или серединой стопы от пола, выпрямляя ноги и разгибая тазобедренные суставы, чтобы вернуться в исходное положение.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

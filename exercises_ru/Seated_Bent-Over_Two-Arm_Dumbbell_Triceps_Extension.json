@@ -1,0 +1,34 @@
+{
+  "name": "Seated Bent-Over Two-Arm Dumbbell Triceps Extension",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "isolation",
+  "equipment": "dumbbell",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Sit down at the end of a flat bench with a dumbbell in both arms using a neutral grip (palms of the hand facing you).",
+    "Bend your knees slightly and bring your torso forward, by bending at the waist, while keeping the back straight until it is almost parallel to the floor. Make sure that you keep the head up.",
+    "The upper arms with the dumbbells should be close to the torso and aligned with it (lifted up until they are parallel to the floor while the forearms are pointing towards the floor as the hands hold the weights). Tip: There should be a 90-degree angle between the forearms and the upper arm. This is your starting position.",
+    "Keeping the upper arms stationary, use the triceps to lift the weight as you exhale until the forearms are parallel to the floor and the whole arm is extended. Like many other arm exercises, only the forearm moves.",
+    "After a second contraction at the top, slowly lower the dumbbells back to the starting position as you inhale.",
+    "Repeat the movement for the prescribed amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension/0.jpg",
+    "Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension/1.jpg"
+  ],
+  "id": "Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension",
+  "name_ru": "Разгибание рук с гантелями на трицепс в наклоне сидя",
+  "instructions_ru": [
+    "Сядьте на край горизонтальной скамьи, держа в каждой руке по гантели нейтральным хватом (ладони обращены к себе).",
+    "Слегка согните колени и наклонитесь вперед, сгибаясь в поясе, сохраняя спину прямой, пока она не станет почти параллельна полу. Следите за тем, чтобы голова была поднята.",
+    "Плечи с гантелями должны быть близко к корпусу и выровнены с ним (подняты до параллели с полом, предплечья направлены к полу, руки держат вес). Совет: между предплечьями и плечом должен быть угол 90 градусов. Это ваше исходное положение.",
+    "Удерживая плечи неподвижными, используйте трицепсы, чтобы поднять вес на выдохе, пока предплечья не станут параллельны полу, а вся рука не будет выпрямлена. Как и во многих других упражнениях для рук, двигается только предплечье.",
+    "После секундного сокращения в верхней точке медленно опустите гантели обратно в исходное положение на вдохе.",
+    "Повторите движение предписанное количество раз."
+  ]
+}

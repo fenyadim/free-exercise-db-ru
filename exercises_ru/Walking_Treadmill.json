@@ -1,0 +1,30 @@
+{
+  "name": "Walking, Treadmill",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "machine",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "instructions": [
+    "To begin, step onto the treadmill and select the desired option from the menu. Most treadmills have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
+    "Treadmills offer convenience, cardiovascular benefits, and usually have less impact than walking outside. When walking, you should move at a moderate to fast pace, not a leisurely one. Being an activity of lower intensity, walking doesn't burn as many calories as some other activities, but still provides great benefit. A 150 lb person will burn about 175 calories walking 4 miles per hour for 30 minutes, compared to 450 calories running twice as fast. Maintain proper posture as you walk, and only hold onto the handles when necessary, such as when dismounting or checking your heart rate."
+  ],
+  "category": "cardio",
+  "images": [
+    "Walking_Treadmill/0.jpg",
+    "Walking_Treadmill/1.jpg"
+  ],
+  "id": "Walking_Treadmill",
+  "name_ru": "Ходьба на беговой дорожке",
+  "instructions_ru": [
+    "Для начала встаньте на беговую дорожку и выберите желаемую опцию в меню. Большинство беговых дорожек имеют ручной режим, или вы можете выбрать программу для запуска. Как правило, вы можете ввести свой возраст и вес, чтобы оценить количество калорий, сожженных во время тренировки. Угол наклона можно регулировать для изменения интенсивности тренировки.",
+    "Беговые дорожки предлагают удобство, пользу для сердечно-сосудистой системы и, как правило, оказывают меньшее воздействие, чем ходьба на улице. При ходьбе следует двигаться в умеренном или быстром темпе, а не в неторопливом. Ходьба - это занятие с низкой интенсивностью, поэтому она не сжигает столько калорий, как некоторые другие виды деятельности, но все же приносит большую пользу. Человек весом 70 кг сожжет около 175 калорий, идя со скоростью 6 км/ч в течение 30 минут, по сравнению с 450 калориями при беге в два раза быстрее. Поддерживайте правильную осанку во время ходьбы и держитесь за ручки только при необходимости, например, при сходе с дорожки или проверке пульса."
+  ]
+}

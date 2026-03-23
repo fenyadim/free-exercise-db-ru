@@ -1,0 +1,31 @@
+{
+  "name": "Rocket Jump",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "hamstrings"
+  ],
+  "instructions": [
+    "Begin in a relaxed stance with your feet shoulder width apart and hold your arms close to the body.",
+    "To initiate the move, squat down halfway and explode back up as high as possible.",
+    "Fully extend your entire body, reaching overhead as far as possible. As you land, absorb your impact through the legs."
+  ],
+  "category": "plyometrics",
+  "images": [
+    "Rocket_Jump/0.jpg",
+    "Rocket_Jump/1.jpg"
+  ],
+  "id": "Rocket_Jump",
+  "name_ru": "Прыжок Ракетой",
+  "instructions_ru": [
+    "Встаньте прямо, ноги на ширине плеч, руки вдоль тела.",
+    "Чтобы начать движение, присядьте наполовину и мощно выпрыгните вверх как можно выше.",
+    "Полностью вытянитесь всем телом, максимально вытягиваясь руками над головой. При приземлении амортизируйте удар ногами."
+  ]
+}

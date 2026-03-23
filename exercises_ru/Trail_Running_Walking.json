@@ -1,0 +1,30 @@
+{
+  "name": "Trail Running/Walking",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": null,
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "instructions": [
+    "Running or hiking on trails will get the blood pumping and heart beating almost immediately. Make sure you have good shoes. While you use the muscles in your calves and buttocks to pull yourself up a hill, the knees, joints and ankles absorb the bulk of the pounding coming back down. Take smaller steps as you walk downhill, keep your knees bent to reduce the impact and slow down to avoid falling.",
+    "A 150 lb person can burn over 200 calories for 30 minutes walking uphill, compared to 175 on a flat surface. If running the trail, a 150 lb person can burn well over 500 calories in 30 minutes."
+  ],
+  "category": "cardio",
+  "images": [
+    "Trail_Running_Walking/0.jpg",
+    "Trail_Running_Walking/1.jpg"
+  ],
+  "id": "Trail_Running_Walking",
+  "name_ru": "Бег/Ходьба по пересеченной местности",
+  "instructions_ru": [
+    "Бег или ходьба по пересеченной местности практически сразу же заставляют кровь циркулировать и сердце биться чаще. Убедитесь, что у вас хорошая обувь. Когда вы используете мышцы икр и ягодиц, чтобы подниматься в гору, колени, суставы и лодыжки поглощают основную часть ударов при спуске. Делайте более короткие шаги при ходьбе вниз по склону, держите колени согнутыми, чтобы уменьшить ударную нагрузку, и замедляйтесь, чтобы избежать падений.",
+    "Человек весом 150 фунтов может сжечь более 200 калорий за 30 минут ходьбы в гору, по сравнению со 175 калориями на ровной поверхности. При беге по пересеченной местности человек весом 150 фунтов может сжечь более 500 калорий за 30 минут."
+  ]
+}

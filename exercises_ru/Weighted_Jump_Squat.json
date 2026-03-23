@@ -1,0 +1,35 @@
+{
+  "name": "Weighted Jump Squat",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower back"
+  ],
+  "instructions": [
+    "Position a lightly loaded barbell across the back of your shoulders. You could also use a weighted vest, sandbag, or other type of resistance for this exercise.",
+    "The weight should be light enough that it doesn't slow you down significantly. Your feet should be just outside of shoulder width with your head and chest up. This will be your starting position.",
+    "Using a countermovement, squat partially down and immediately reverse your direction to explode off of the ground, extending through your hips, knees, and ankles. Maintain good posture throughout the jump.",
+    "As you return to the ground, absorb the impact through your legs."
+  ],
+  "category": "strength",
+  "images": [
+    "Weighted_Jump_Squat/0.jpg",
+    "Weighted_Jump_Squat/1.jpg"
+  ],
+  "id": "Weighted_Jump_Squat",
+  "name_ru": "Приседания с выпрыгиванием с отягощением",
+  "instructions_ru": [
+    "Поместите гриф с небольшим весом на верхнюю часть спины, на плечи. Вы также можете использовать жилет с отягощением, мешок с песком или другой тип сопротивления для этого упражнения.",
+    "Вес должен быть достаточно легким, чтобы значительно не замедлять вас. Ноги должны быть чуть шире плеч, голова и грудь подняты. Это будет ваше исходное положение.",
+    "Сделайте небольшое приседание, а затем сразу же выпрыгните вверх, разгибая бедра, колени и лодыжки. Сохраняйте правильную осанку на протяжении всего прыжка.",
+    "При приземлении амортизируйте удар ногами."
+  ]
+}

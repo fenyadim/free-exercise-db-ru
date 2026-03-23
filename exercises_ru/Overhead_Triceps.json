@@ -1,0 +1,30 @@
+{
+  "name": "Overhead Triceps",
+  "force": "static",
+  "level": "expert",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [
+    "lats"
+  ],
+  "instructions": [
+    "Sit upright on the floor with your partner behind you. Raise one arm straight up, and flex the elbow, attempting to touch your hand to your back. Your parner should hold your elbow and wrist. This will be your starting position.",
+    "Attempt to extend the arm straight into the air as your partner prevents you from doing actually doing so.",
+    "After 10-20 seconds, relax the arm and allow your partner to further stretch the tricep by applying gentle pressure to the wrist. Hold for 10-20 seconds, and then switch sides."
+  ],
+  "category": "stretching",
+  "images": [
+    "Overhead_Triceps/0.jpg",
+    "Overhead_Triceps/1.jpg"
+  ],
+  "id": "Overhead_Triceps",
+  "name_ru": "Разгибание Трицепса над Головой с Партнером",
+  "instructions_ru": [
+    "Сядьте прямо на пол, партнер должен находиться позади вас. Поднимите одну руку прямо вверх и согните ее в локте, пытаясь коснуться рукой спины. Ваш партнер должен держать ваш локоть и запястье. Это будет ваше исходное положение.",
+    "Попытайтесь выпрямить руку вверх, в то время как ваш партнер сопротивляется этому движению.",
+    "Через 10-20 секунд расслабьте руку, и позвольте партнеру дополнительно растянуть трицепс, мягко надавливая на запястье. Удерживайте в течение 10-20 секунд, затем поменяйте стороны."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Full Range-Of-Motion Lat Pulldown",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "lats"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "middle back",
+    "shoulders"
+  ],
+  "instructions": [
+    "Either standing or seated on a high bench, grasp two stirrup cables that are attached to the high pulleys. Grab with the opposing hand so your arms are crisscrossed about you and your palms are facing forward.",
+    "Keeping your chest up and maintaining a slight arch in your lower back, pull the handles down as if you were doing a regular pulldown. The range of motion will be more of an arc. During the movement, rotate your hands so that in the bottom position your palms face each other rather than forward. Return slowly to the starting position and repeat."
+  ],
+  "category": "strength",
+  "images": [
+    "Full_Range-Of-Motion_Lat_Pulldown/0.jpg",
+    "Full_Range-Of-Motion_Lat_Pulldown/1.jpg"
+  ],
+  "id": "Full_Range-Of-Motion_Lat_Pulldown",
+  "name_ru": "Тяга верхнего блока с полной амплитудой",
+  "instructions_ru": [
+    "Стоя или сидя на высокой скамье, возьмитесь за две тросовые рукоятки, прикрепленные к верхним блокам. Возьмитесь противоположной рукой так, чтобы ваши руки были перекрещены перед вами, а ладони смотрели вперед.",
+    "Держа грудь поднятой и сохраняя небольшой прогиб в пояснице, тяните рукоятки вниз, как если бы вы делали обычную тягу верхнего блока. Амплитуда движения будет больше похожа на дугу. Во время движения поворачивайте руки так, чтобы в нижней точке ладони смотрели друг на друга, а не вперед. Медленно вернитесь в исходное положение и повторите."
+  ]
+}

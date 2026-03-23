@@ -1,0 +1,34 @@
+{
+  "name": "Russian Twist",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "abdominals"
+  ],
+  "secondaryMuscles": [
+    "lower back"
+  ],
+  "instructions": [
+    "Lie down on the floor placing your feet either under something that will not move or by having a partner hold them. Your legs should be bent at the knees.",
+    "Elevate your upper body so that it creates an imaginary V-shape with your thighs. Your arms should be fully extended in front of you perpendicular to your torso and with the hands clasped. This is the starting position.",
+    "Twist your torso to the right side until your arms are parallel with the floor while breathing out.",
+    "Hold the contraction for a second and move back to the starting position while breathing out. Now move to the opposite side performing the same techniques you applied to the right side.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Russian_Twist/0.jpg",
+    "Russian_Twist/1.jpg"
+  ],
+  "id": "Russian_Twist",
+  "name_ru": "Русский Твист",
+  "instructions_ru": [
+    "Лягте на пол, зафиксировав ступни под неподвижным предметом или попросив партнера подержать их. Ноги должны быть согнуты в коленях.",
+    "Приподнимите верхнюю часть тела, чтобы образовалась воображаемая V-образная форма с бедрами. Руки должны быть полностью вытянуты перед собой перпендикулярно торсу, кисти сцеплены. Это исходное положение.",
+    "Выдыхая, поверните корпус в правую сторону, пока руки не станут параллельны полу.",
+    "Задержитесь в этом положении на секунду и, выдыхая, вернитесь в исходное положение. Затем перейдите на противоположную сторону, выполняя те же действия, что и на правой стороне.",
+    "Повторите рекомендованное количество раз."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Reverse Grip Bent-Over Rows",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "middle back"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "lats",
+    "shoulders"
+  ],
+  "instructions": [
+    "Stand erect while holding a barbell with a supinated grip (palms facing up).",
+    "Bend your knees slightly and bring your torso forward, by bending at the waist, while keeping the back straight until it is almost parallel to the floor. Tip: Make sure that you keep the head up. The barbell should hang directly in front of you as your arms hang perpendicular to the floor and your torso. This is your starting position.",
+    "While keeping the torso stationary, lift the barbell as you breathe out, keeping the elbows close to the body and not doing any force with the forearm other than holding the weights. On the top contracted position, squeeze the back muscles and hold for a second.",
+    "Slowly lower the weight again to the starting position as you inhale.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Reverse_Grip_Bent-Over_Rows/0.jpg",
+    "Reverse_Grip_Bent-Over_Rows/1.jpg"
+  ],
+  "id": "Reverse_Grip_Bent-Over_Rows",
+  "name_ru": "Тяга штанги в наклоне обратным хватом",
+  "instructions_ru": [
+    "Встаньте прямо, держа штангу обратным хватом (ладони вверх).",
+    "Слегка согните колени и наклонитесь вперед в талии, держа спину прямой, пока она не станет почти параллельна полу. Совет: Следите за тем, чтобы голова была поднята. Штанга должна висеть прямо перед вами, руки перпендикулярны полу, а туловище наклонено. Это ваше исходное положение.",
+    "Удерживая туловище неподвижным, поднимите штангу на выдохе, держа локти близко к телу и не используя силу предплечья, кроме как для удержания веса. В верхней точке сокращения напрягите мышцы спины и задержитесь на секунду.",
+    "Медленно опустите вес обратно в исходное положение на вдохе.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Landmine Linear Jammer",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "abdominals",
+    "calves",
+    "chest",
+    "hamstrings",
+    "quadriceps",
+    "triceps"
+  ],
+  "instructions": [
+    "Position a bar into landmine or, lacking one, securely anchor it in a corner. Load the bar to an appropriate weight and position the handle attachment on the bar.",
+    "Raise the bar from the floor, taking the handles to your shoulders. This will be your starting position.",
+    "In an athletic stance, squat by flexing your hips and setting your hips back, keeping your arms flexed.",
+    "Reverse the motion by powerfully extending through the hips, knees, and ankles, while also extending the elbows to straighten the arms. This movement should be done explosively, coming out of the squat to full extension as powerfully as possible.",
+    "Return to the starting position."
+  ],
+  "category": "strength",
+  "images": [
+    "Landmine_Linear_Jammer/0.jpg",
+    "Landmine_Linear_Jammer/1.jpg"
+  ],
+  "id": "Landmine_Linear_Jammer",
+  "name_ru": "Линейный жим грифа в тренажере «Landmine»",
+  "instructions_ru": [
+    "Установите гриф в тренажер «Landmine» или, при его отсутствии, надежно закрепите его в углу. Нагрузите гриф подходящим весом и установите рукоятки на гриф.",
+    "Поднимите гриф с пола, взяв рукоятки к плечам. Это будет ваше исходное положение.",
+    "Примите атлетическую стойку, присядьте, сгибая бедра и отводя таз назад, держа руки согнутыми.",
+    "Обратным движением мощно выпрямитесь в тазобедренных, коленных и голеностопных суставах, одновременно выпрямляя локти, чтобы выпрямить руки. Это движение следует выполнять взрывообразно, выходя из приседа в полное выпрямление как можно мощнее.",
+    "Вернитесь в исходное положение."
+  ]
+}

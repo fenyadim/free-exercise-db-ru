@@ -1,0 +1,34 @@
+{
+  "name": "Lying Cambered Barbell Row",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "middle back"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "lats",
+    "traps"
+  ],
+  "instructions": [
+    "Place a cambered bar underneath an exercise bench.",
+    "Lie face down on the exercise bench and grab the bar using a palms down (pronated grip) that is wider than shoulder width. This will be your starting position.",
+    "As you exhale row the bar up as you keep the elbows close to your body to either your chest, in order to target the upper mid back, or to your stomach if targeting the lats is your goal.",
+    "After a second hold at the top, lower back down to the starting position slowly as you inhale."
+  ],
+  "category": "strength",
+  "images": [
+    "Lying_Cambered_Barbell_Row/0.jpg",
+    "Lying_Cambered_Barbell_Row/1.jpg"
+  ],
+  "id": "Lying_Cambered_Barbell_Row",
+  "name_ru": "Тяга штанги с изогнутым грифом лежа на скамье",
+  "instructions_ru": [
+    "Поместите штангу с изогнутым грифом под тренировочную скамью.",
+    "Лягте лицом вниз на скамью и возьмитесь за гриф хватом сверху (пронированным), шире плеч. Это будет ваше исходное положение.",
+    "На выдохе подтяните штангу вверх, держа локти близко к телу, к груди, чтобы проработать верхнюю часть середины спины, или к животу, если ваша цель - проработка широчайших мышц.",
+    "После секундной задержки в верхней точке медленно опустите штангу в исходное положение, делая вдох."
+  ]
+}

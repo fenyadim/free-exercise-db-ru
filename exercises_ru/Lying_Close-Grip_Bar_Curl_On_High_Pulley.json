@@ -1,0 +1,36 @@
+{
+  "name": "Lying Close-Grip Bar Curl On High Pulley",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "biceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Place a flat bench in front of a high pulley or lat pulldown machine.",
+    "Hold the straight bar attachment using an underhand grip (palms up) that is about shoulder width.",
+    "Lie on your back with your head over the end of the bench.",
+    "Now extend your arms straight above your shoulders. Your torso and your arms should make a 90-degree angle and the elbows should be in. This will be your starting position.",
+    "As you breathe out, curl the bar down in a semicircular motion until it touches your chin. Squeeze the biceps for a second at the top contracted position. Tip: As you execute this motion only the forearms should move. At no time should the upper arms be moving at all. They are to remain perpendicular throughout the movement.",
+    "Return to starting position slowly.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Lying_Close-Grip_Bar_Curl_On_High_Pulley/0.jpg",
+    "Lying_Close-Grip_Bar_Curl_On_High_Pulley/1.jpg"
+  ],
+  "id": "Lying_Close-Grip_Bar_Curl_On_High_Pulley",
+  "name_ru": "Сгибания рук со штангой узким хватом лежа на скамье у верхнего блока",
+  "instructions_ru": [
+    "Поместите горизонтальную скамью перед верхним блоком или тренажером для тяги сверху.",
+    "Возьмитесь за прямую рукоять хватом снизу (ладони вверх) примерно на ширине плеч.",
+    "Лягте на спину так, чтобы голова свисала с края скамьи.",
+    "Вытяните руки прямо над плечами. Ваш торс и руки должны образовывать угол 90 градусов, локти прижаты к корпусу. Это будет ваше исходное положение.",
+    "На выдохе согните руки, опуская гриф по полукруглой траектории, пока он не коснется подбородка. Сожмите бицепс на секунду в верхней точке сокращения. Совет: во время выполнения этого движения двигаются только предплечья. Плечи не должны двигаться вообще. Они должны оставаться перпендикулярными на протяжении всего движения.",
+    "Медленно вернитесь в исходное положение.",
+    "Повторите рекомендованное количество раз."
+  ]
+}

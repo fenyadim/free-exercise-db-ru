@@ -1,0 +1,36 @@
+{
+  "name": "Squat with Bands",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "adductors",
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower back"
+  ],
+  "instructions": [
+    "Set up the bands on the sleeves, secured to either band pegs, the rack, or dumbbells so that there is appropriate tension.",
+    "Begin by stepping under the bar and placing it across the back of the shoulders. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders. Remove the bar from the rack, creating a tight arch in your lower back, and step back into position. Place your feet wide for more emphasis on the back, glutes, adductors, and hamstrings. Keep your head facing forward.",
+    "With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips as much as possible. Ideally, your shins should be perpendicular to the ground. Lower bar position necessitates a greater torso lean to keep the bar over the heels. Continue until you break parallel, which is defined as the crease of the hip being in line with the top of the knee.",
+    "Keeping the weight on your heels and pushing your feet and knees out, drive upward as you lead the movement with your head. Continue upward, maintaining tightness head to toe, until you have returned to the starting position."
+  ],
+  "category": "powerlifting",
+  "images": [
+    "Squat_with_Bands/0.jpg",
+    "Squat_with_Bands/1.jpg"
+  ],
+  "id": "Squat_with_Bands",
+  "name_ru": "Приседания со cопротивлением",
+  "instructions_ru": [
+    "Закрепите эластичные ленты на рукавах грифа, используя специальные штыри, стойку или гантели, чтобы обеспечить необходимое натяжение.",
+    "Встаньте под гриф и поместите его на верхнюю часть спины, на плечи. Сведите лопатки вместе и направьте локти вперед, пытаясь согнуть гриф на плечах. Снимите гриф со стойки, слегка прогнитесь в пояснице и сделайте шаг назад, заняв исходное положение. Поставьте ноги шире для большей нагрузки на спину, ягодицы, приводящие мышцы и подколенные сухожилия. Держите голову прямо.",
+    "Напрягите мышцы спины, плеч и корпуса, разведите колени и отведите таз назад, начиная приседание. Максимально отведите бедра назад. В идеале голени должны быть перпендикулярны полу. Более низкое положение грифа требует большего наклона корпуса, чтобы гриф находился над пятками. Продолжайте приседать, пока линия бедра не будет параллельна полу (верхняя часть колена должна быть на одном уровне с тазобедренным суставом).",
+    "Упираясь пятками в пол и разводя колени в стороны, поднимитесь вверх, начиная движение с головы. Продолжайте подниматься, сохраняя напряжение во всем теле, пока не вернетесь в исходное положение."
+  ]
+}

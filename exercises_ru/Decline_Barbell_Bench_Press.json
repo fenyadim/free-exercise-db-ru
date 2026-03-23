@@ -1,0 +1,37 @@
+{
+  "name": "Decline Barbell Bench Press",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "instructions": [
+    "Secure your legs at the end of the decline bench and slowly lay down on the bench.",
+    "Using a medium width grip (a grip that creates a 90-degree angle in the middle of the movement between the forearms and the upper arms), lift the bar from the rack and hold it straight over you with your arms locked. The arms should be perpendicular to the floor. This will be your starting position. Tip: In order to protect your rotator cuff, it is best if you have a spotter help you lift the barbell off the rack.",
+    "As you breathe in, come down slowly until you feel the bar on your lower chest.",
+    "After a second pause, bring the bar back to the starting position as you breathe out and push the bar using your chest muscles. Lock your arms and squeeze your chest in the contracted position, hold for a second and then start coming down slowly again. Tip: It should take at least twice as long to go down than to come up).",
+    "Repeat the movement for the prescribed amount of repetitions.",
+    "When you are done, place the bar back in the rack."
+  ],
+  "category": "strength",
+  "images": [
+    "Decline_Barbell_Bench_Press/0.jpg",
+    "Decline_Barbell_Bench_Press/1.jpg"
+  ],
+  "id": "Decline_Barbell_Bench_Press",
+  "name_ru": "Жим штанги лежа на наклонной скамье вниз головой",
+  "instructions_ru": [
+    "Зафиксируйте ноги в конце наклонной скамьи и медленно лягте на скамью.",
+    "Используя средний хват (хват, при котором в середине движения между предплечьями и плечами образуется угол 90 градусов), снимите штангу со стоек и удерживайте ее прямо над собой, выпрямив руки. Руки должны быть перпендикулярны полу. Это будет ваше исходное положение. Совет: чтобы защитить вращательную манжету плеча, лучше, если страхующий поможет вам снять штангу со стоек.",
+    "Вдыхая, медленно опускайте штангу, пока не почувствуете ее на нижней части груди.",
+    "После секундной паузы верните штангу в исходное положение, выдыхая и толкая штангу грудными мышцами. Выпрямите руки и напрягите грудь в сокращенном положении, удержите на секунду, а затем снова начинайте медленно опускать. Совет: опускание должно занимать как минимум в два раза больше времени, чем подъем.",
+    "Повторите движение предписанное количество раз.",
+    "Когда закончите, верните штангу на стойки."
+  ]
+}

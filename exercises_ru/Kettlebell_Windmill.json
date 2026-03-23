@@ -1,0 +1,33 @@
+{
+  "name": "Kettlebell Windmill",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "kettlebells",
+  "primaryMuscles": [
+    "abdominals"
+  ],
+  "secondaryMuscles": [
+    "glutes",
+    "hamstrings",
+    "shoulders",
+    "triceps"
+  ],
+  "instructions": [
+    "Place a kettlebell in front of your lead foot and clean and press it overhead with your opposite arm. Clean the kettlebell to your shoulder by extending through the legs and hips as you pull the kettlebell towards your shoulders. Rotate your wrist as you do so, so that the palm faces forward. Press it overhead by extending the elbow.",
+    "Keeping the kettlebell locked out at all times, push your butt out in the direction of the locked out kettlebell. Turn your feet out at a forty-five degree angle from the arm with the locked out kettlebell. Bending at the hip to one side, sticking your butt out, slowly lean until you can touch the floor with your free hand. Keep your eyes on the kettlebell that you hold over your head at all times.",
+    "Pause for a second after reaching the ground and reverse the motion back to the starting position."
+  ],
+  "category": "strength",
+  "images": [
+    "Kettlebell_Windmill/0.jpg",
+    "Kettlebell_Windmill/1.jpg"
+  ],
+  "id": "Kettlebell_Windmill",
+  "name_ru": "Мельница с гирей",
+  "instructions_ru": [
+    "Поставьте гирю перед вашей ведущей ногой, поднимите и выжмите её над головой противоположной рукой. Поднимите гирю на плечо, выпрямляя ноги и бёдра, подтягивая гирю к плечам. Поверните запястье, чтобы ладонь смотрела вперёд. Выжмите её над головой, выпрямляя локоть.",
+    "Удерживая гирю зафиксированной над головой, отведите ягодицы в направлении вытянутой руки с гирей. Разверните ступни под углом 45 градусов от руки с гирей. Наклоняясь в тазобедренном суставе в одну сторону, отводя ягодицы назад, медленно наклоняйтесь, пока не сможете коснуться пола свободной рукой. Всегда смотрите на гирю над головой.",
+    "Задержитесь на секунду, коснувшись пола, и вернитесь в исходное положение."
+  ]
+}

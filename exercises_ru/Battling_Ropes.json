@@ -1,0 +1,33 @@
+{
+  "name": "Battling Ropes",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "other",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "chest",
+    "forearms"
+  ],
+  "instructions": [
+    "For this exercise you will need a heavy rope anchored at its center 15-20 feet away. Standing in front of the rope, take an end in each hand with your arms extended at your side. This will be your starting position.",
+    "Initiate the movement by rapidly raising one arm to shoulder level as quickly as you can.",
+    "As you let that arm drop to the starting position, raise the opposite side.",
+    "Continue alternating your left and right arms, whipping the ropes up and down as fast as you can."
+  ],
+  "category": "strength",
+  "images": [
+    "Battling_Ropes/0.jpg",
+    "Battling_Ropes/1.jpg"
+  ],
+  "id": "Battling_Ropes",
+  "name_ru": "Боевые канаты",
+  "instructions_ru": [
+    "Для этого упражнения вам понадобится тяжелый канат, закрепленный посередине на расстоянии 4,5-6 метров. Встаньте перед канатом, возьмите по концу в каждую руку, руки вытянуты по бокам. Это будет ваше исходное положение.",
+    "Начните движение, быстро поднимая одну руку до уровня плеча так быстро, как только сможете.",
+    "Когда вы опускаете эту руку в исходное положение, поднимите противоположную руку.",
+    "Продолжайте поочередно поднимать левую и правую руки, как можно быстрее взмахивая канатами вверх и вниз."
+  ]
+}

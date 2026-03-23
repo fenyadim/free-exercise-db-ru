@@ -1,0 +1,35 @@
+{
+  "name": "Snatch Deadlift",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lower back",
+    "quadriceps",
+    "traps"
+  ],
+  "instructions": [
+    "The snatch deadlift strengthens the first pull of the snatch. Begin with a wide snatch grip with the barbell placed on the platform. The feet should be directly under the hips, with the feet turned out. Squat down to the bar, keeping the back in absolute extension with the head facing forward.",
+    "Initiate the movement by driving through the heels, raising the hips. The back angle should remain the same until the bar passes the knees.",
+    "At that point, drive your hips through the bar as you lay back. Return the bar to the platform by reversing the motion."
+  ],
+  "category": "olympic weightlifting",
+  "images": [
+    "Snatch_Deadlift/0.jpg",
+    "Snatch_Deadlift/1.jpg"
+  ],
+  "id": "Snatch_Deadlift",
+  "name_ru": "Становая тяга рывковым хватом",
+  "instructions_ru": [
+    "Становая тяга рывковым хватом укрепляет первую фазу рывка. Начните с широкого хвата, как в рывке, штанга лежит на помосте. Ноги должны быть прямо под бедрами, стопы развернуты. Присядьте к грифу, сохраняя спину абсолютно прямой, смотрите вперед.",
+    "Начните движение, отталкиваясь пятками от пола и поднимая бедра. Угол наклона спины должен оставаться неизменным до тех пор, пока гриф не пройдет колени.",
+    "Затем мощно выведите бедра вперед, одновременно отклоняясь назад. Верните штангу на помост, повторив движение в обратном порядке."
+  ]
+}

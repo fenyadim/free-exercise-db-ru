@@ -1,0 +1,28 @@
+{
+  "name": "Incline Hammer Curls",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "dumbbell",
+  "primaryMuscles": [
+    "biceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Seat yourself on an incline bench with a dumbbell in each hand. You should pressed firmly against he back with your feet together. Allow the dumbbells to hang straight down at your side, holding them with a neutral grip. This will be your starting position.",
+    "Initiate the movement by flexing at the elbow, attempting to keep the upper arm stationary.",
+    "Continue to the top of the movement and pause, then slowly return to the start position."
+  ],
+  "category": "strength",
+  "images": [
+    "Incline_Hammer_Curls/0.jpg",
+    "Incline_Hammer_Curls/1.jpg"
+  ],
+  "id": "Incline_Hammer_Curls",
+  "name_ru": "Молотки на наклонной скамье",
+  "instructions_ru": [
+    "Сядьте на наклонную скамью, держа в каждой руке по гантели. Плотно прижмитесь спиной к спинке скамьи, ноги вместе. Позвольте гантелям свободно свисать по бокам, удерживая их нейтральным хватом. Это будет ваше исходное положение.",
+    "Начните движение, сгибая руку в локте, стараясь держать плечо неподвижным.",
+    "Продолжайте до верхней точки движения и сделайте паузу, затем медленно вернитесь в исходное положение."
+  ]
+}

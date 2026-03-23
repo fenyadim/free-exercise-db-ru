@@ -1,0 +1,35 @@
+{
+  "name": "Board Press",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [
+    "chest",
+    "forearms",
+    "lats",
+    "shoulders"
+  ],
+  "instructions": [
+    "Begin by lying on the bench, getting your head beyond the bar if possible. One to five boards, made out of 2x6's, can be screwed together and held in place by a training partner, bands, or just tucked under your shirt.",
+    "Tuck your feet underneath you and arch your back. Using the bar to help support your weight, lift your shoulder off the bench and retract them, squeezing the shoulder blades together. Use your feet to drive your traps into the bench. Maintain this tight body position throughout the movement.",
+    "You can take a standard bench grip, or shoulder width to focus on the triceps. Pull the bar out of the rack without protracting your shoulders. The bar, wrist, and elbow should stay in line at all times. Focus on squeezing the bar and trying to pull it apart.",
+    "Lower the bar to the boards, and then drive the bar up with as much force as possible. The elbows should be tucked in until lockout."
+  ],
+  "category": "powerlifting",
+  "images": [
+    "Board_Press/0.jpg",
+    "Board_Press/1.jpg"
+  ],
+  "id": "Board_Press",
+  "name_ru": "Жим лёжа с доски",
+  "instructions_ru": [
+    "Начните с того, что лягте на скамью, расположив голову за грифом, если это возможно. От одной до пяти досок, сделанных из брусков 50х150 мм, можно скрепить шурупами и удерживать на месте тренировочным партнером, эластичными лентами или просто заправить под майку.",
+    "Подтяните ступни под себя и выгните спину. Используя гриф для поддержания веса, оторвите плечи от скамьи и сведите лопатки вместе. Используйте ноги, чтобы вдавить трапеции в скамью. Поддерживайте это напряженное положение тела на протяжении всего движения.",
+    "Вы можете использовать стандартный хват для жима лежа или хват на ширине плеч, чтобы сосредоточиться на трицепсах. Снимите гриф со стоек, не выпячивая плечи вперед. Гриф, запястье и локоть должны всегда находиться на одной линии. Сосредоточьтесь на сжатии грифа и попытке разорвать его.",
+    "Опустите гриф на доски, а затем поднимите гриф вверх с максимальной силой. Локти должны быть прижаты к телу до момента выпрямления рук."
+  ]
+}

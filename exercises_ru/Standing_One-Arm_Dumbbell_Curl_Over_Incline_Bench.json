@@ -1,0 +1,34 @@
+{
+  "name": "Standing One-Arm Dumbbell Curl Over Incline Bench",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "dumbbell",
+  "primaryMuscles": [
+    "biceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Stand on the back side of an incline bench as if you were going to be a spotter for someone. Have a dumbbell in one hand and rest it across the incline bench with a supinated (palms up) grip.",
+    "Position your non lifting hand at the corner or side of the incline bench. The chest should be pressed against the top part of the incline and your feet should be pressed against the floor at a wide stance. This is the starting position.",
+    "While holding the upper arm stationary, curl the dumbbell upward while contracting the biceps as you breathe out. Only the forearms should move. Continue the movement until your biceps are fully contracted and the dumbbell is at shoulder level. Hold the contracted position for a second.",
+    "Slowly begin to bring the dumbbells back to starting position as your breathe in.",
+    "Repeat for the recommended amount of repetitions.",
+    "Switch arms while performing this exercise."
+  ],
+  "category": "strength",
+  "images": [
+    "Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench/0.jpg",
+    "Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench/1.jpg"
+  ],
+  "id": "Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench",
+  "name_ru": "Подъем на бицепс одной рукой со гантелью стоя с упором на наклонную скамью",
+  "instructions_ru": [
+    "Встаньте сзади наклонной скамьи, как будто собираетесь страховать кого-то. Возьмите гантель в одну руку и положите ее на наклонную скамью хватом снизу (ладонями вверх).",
+    "Поместите руку, которая не поднимает вес, на угол или бок наклонной скамьи. Грудь должна быть прижата к верхней части наклона, а ноги должны быть прижаты к полу в широкой стойке. Это исходное положение.",
+    "Удерживая плечо неподвижным, поднимите гантель вверх, сокращая бицепс на выдохе. Двигаться должны только предплечья. Продолжайте движение, пока бицепс полностью не сократится, а гантель не окажется на уровне плеч. Удерживайте сокращенное положение в течение секунды.",
+    "Медленно начните возвращать гантели в исходное положение, вдыхая.",
+    "Повторите рекомендованное количество повторений.",
+    "Поменяйте руки при выполнении этого упражнения."
+  ]
+}

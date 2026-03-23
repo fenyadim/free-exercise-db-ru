@@ -1,0 +1,38 @@
+{
+  "name": "One-Arm High-Pulley Cable Side Bends",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "abdominals"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Connect a standard handle to a tower. Move cable to highest pulley position.",
+    "Stand with side to cable. With one hand, reach up and grab handle with underhand grip.",
+    "Pull down cable until elbow touches your side and the handle is by your shoulder.",
+    "Position feet hip-width apart. Place free hand on hip to help gauge pivot point.",
+    "Keep arm in static position. Contract oblique to bring the weight down in a side crunch.",
+    "Once you reach maximum contraction, slowly release the weight to the starting position. The weight stack should never be unloaded in a resting position. The aim is constant tension during the set.",
+    "Repeat to failure.",
+    "Then, reposition and repeat the same series of movements on the opposite side."
+  ],
+  "category": "strength",
+  "images": [
+    "One-Arm_High-Pulley_Cable_Side_Bends/0.jpg",
+    "One-Arm_High-Pulley_Cable_Side_Bends/1.jpg"
+  ],
+  "id": "One-Arm_High-Pulley_Cable_Side_Bends",
+  "name_ru": "Наклоны в Стороне на Верхнем Блоке Одной Рукой",
+  "instructions_ru": [
+    "Прикрепите стандартную рукоятку к тросу верхнего блока.",
+    "Встаньте боком к тросу. Одной рукой поднимитесь вверх и возьмитесь за рукоятку хватом снизу.",
+    "Тяните трос вниз, пока локоть не коснется вашей стороны, а рукоятка не окажется возле вашего плеча.",
+    "Поставьте ноги на ширине бедер. Поместите свободную руку на бедро, чтобы помочь определить точку опоры.",
+    "Держите руку в статичном положении. Сократите косые мышцы живота, чтобы опустить вес вниз в боковом скручивании.",
+    "Как только вы достигнете максимального сокращения, медленно верните вес в исходное положение. Весовой стек никогда не должен разгружаться в положении покоя. Цель состоит в постоянном напряжении во время подхода.",
+    "Повторите до отказа.",
+    "Затем, смените сторону и повторите ту же серию движений на противоположной стороне."
+  ]
+}

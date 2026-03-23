@@ -1,0 +1,38 @@
+{
+  "name": "Straight-Arm Dumbbell Pullover",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "dumbbell",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "lats",
+    "shoulders",
+    "triceps"
+  ],
+  "instructions": [
+    "Place a dumbbell standing up on a flat bench.",
+    "Ensuring that the dumbbell stays securely placed at the top of the bench, lie perpendicular to the bench (torso across it as in forming a cross) with only your shoulders lying on the surface. Hips should be below the bench and legs bent with feet firmly on the floor. The head will be off the bench as well.",
+    "Grasp the dumbbell with both hands and hold it straight over your chest at arms length. Both palms should be pressing against the underside one of the sides of the dumbbell. This will be your starting position.\nCaution: Always ensure that the dumbbell used for this exercise is secure. Using a dumbbell with loose plates can result in the dumbbell falling apart and falling on your face.",
+    "While keeping your arms straight, lower the weight slowly in an arc behind your head while breathing in until you feel a stretch on the chest.",
+    "At that point, bring the dumbbell back to the starting position using the arc through which the weight was lowered and exhale as you perform this movement.",
+    "Hold the weight on the initial position for a second and repeat the motion for the prescribed number of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Straight-Arm_Dumbbell_Pullover/0.jpg",
+    "Straight-Arm_Dumbbell_Pullover/1.jpg"
+  ],
+  "id": "Straight-Arm_Dumbbell_Pullover",
+  "name_ru": "Пулловер с гантелью прямыми руками",
+  "instructions_ru": [
+    "Поставьте гантель вертикально на плоскую скамью.",
+    "Убедившись, что гантель надежно стоит на скамье, лягте перпендикулярно скамье (торс поперек, как бы образуя крест), чтобы на поверхности лежали только ваши плечи. Бедра должны быть ниже скамьи, ноги согнуты, ступни твердо стоят на полу. Голова также должна быть вне скамьи.",
+    "Возьмите гантель обеими руками и держите ее прямо над грудью на вытянутых руках. Обе ладони должны прижиматься к нижней стороне одной из сторон гантели. Это будет ваше исходное положение.\nВнимание: Всегда следите за тем, чтобы гантель, используемая для этого упражнения, была надежно закреплена. Использование гантели с незакрепленными дисками может привести к тому, что гантель развалится и упадет вам на лицо.",
+    "Держа руки прямыми, медленно опускайте вес по дуге за голову, вдыхая, пока не почувствуете растяжение в груди.",
+    "В этой точке верните гантель в исходное положение, используя ту же дугу, по которой вес был опущен, и выдохните, выполняя это движение.",
+    "Задержите вес в исходном положении на секунду и повторите движение предписанное количество раз."
+  ]
+}

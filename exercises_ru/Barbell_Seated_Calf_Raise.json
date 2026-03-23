@@ -1,0 +1,34 @@
+{
+  "name": "Barbell Seated Calf Raise",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Place a block about 12 inches in front of a flat bench.",
+    "Sit on the bench and place the ball of your feet on the block.",
+    "Have someone place a barbell over your upper thighs about 3 inches above your knees and hold it there. This will be your starting position.",
+    "Raise up on your toes as high as possible as you squeeze the calves and as you breathe out.",
+    "After a second contraction, slowly go back to the starting position. Tip: To get maximum benefit stretch your calves as far as you can.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Barbell_Seated_Calf_Raise/0.jpg",
+    "Barbell_Seated_Calf_Raise/1.jpg"
+  ],
+  "id": "Barbell_Seated_Calf_Raise",
+  "name_ru": "Подъемы на носки сидя со штангой",
+  "instructions_ru": [
+    "Поместите блок высотой около 30 см перед горизонтальной скамьей.",
+    "Сядьте на скамью и поставьте подушечки стоп на блок.",
+    "Попросите кого-нибудь поместить штангу на верхнюю часть бедер, примерно на 8 см выше колен, и удерживать ее там. Это будет ваше исходное положение.",
+    "Поднимитесь на носки как можно выше, напрягая икроножные мышцы и выдыхая.",
+    "После секундного сокращения медленно вернитесь в исходное положение. Совет: для получения максимальной пользы растяните икры как можно сильнее.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

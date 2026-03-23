@@ -1,0 +1,33 @@
+{
+  "name": "Seated Calf Stretch",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": null,
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [
+    "hamstrings",
+    "lower back"
+  ],
+  "instructions": [
+    "Sit up straight on an exercise mat.",
+    "Bend one knee and put that foot on the floor to stabilize the torso.",
+    "Straighten your other leg and flex your ankle.",
+    "Using a band, towel, or your hand if you can reach, pull the toes toward you. Hold for 10 to 20 seconds, then switch sides."
+  ],
+  "category": "stretching",
+  "images": [
+    "Seated_Calf_Stretch/0.jpg",
+    "Seated_Calf_Stretch/1.jpg"
+  ],
+  "id": "Seated_Calf_Stretch",
+  "name_ru": "Растяжка икроножной мышцы сидя",
+  "instructions_ru": [
+    "Сядьте прямо на гимнастический коврик.",
+    "Согните одну ногу в колене и поставьте эту ступню на пол, чтобы стабилизировать корпус.",
+    "Выпрямите другую ногу и согните стопу на себя.",
+    "Используя эластичную ленту, полотенце или руку, если можете дотянуться, потяните пальцы ног на себя. Удерживайте положение в течение 10-20 секунд, затем поменяйте стороны."
+  ]
+}

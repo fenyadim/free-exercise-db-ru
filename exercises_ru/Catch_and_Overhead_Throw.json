@@ -1,0 +1,32 @@
+{
+  "name": "Catch and Overhead Throw",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "medicine ball",
+  "primaryMuscles": [
+    "lats"
+  ],
+  "secondaryMuscles": [
+    "abdominals",
+    "chest",
+    "shoulders"
+  ],
+  "instructions": [
+    "Begin standing while facing a wall or a partner.",
+    "Using both hands, position the ball behind your head, stretching as much as possible, and forcefully throw the ball forward.",
+    "Ensure that you follow your throw through, being prepared to receive your rebound from your throw. If you are throwing against the wall, make sure that you stand close enough to the wall to receive the rebound, and aim a little higher than you would with a partner."
+  ],
+  "category": "plyometrics",
+  "images": [
+    "Catch_and_Overhead_Throw/0.jpg",
+    "Catch_and_Overhead_Throw/1.jpg"
+  ],
+  "id": "Catch_and_Overhead_Throw",
+  "name_ru": "Ловля и бросок мяча над головой",
+  "instructions_ru": [
+    "Встаньте лицом к стене или партнеру.",
+    "Двумя руками заведите мяч за голову, максимально растягивая мышцы, и с силой бросьте мяч вперед.",
+    "Обязательно доведите бросок до конца, будьте готовы поймать мяч после отскока. Если вы бросаете в стену, убедитесь, что стоите достаточно близко к стене, чтобы поймать отскок, и цельтесь немного выше, чем при броске партнеру."
+  ]
+}

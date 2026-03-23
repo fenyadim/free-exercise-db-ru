@@ -1,0 +1,36 @@
+{
+  "name": "Low Pulley Row To Neck",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "middle back",
+    "traps"
+  ],
+  "instructions": [
+    "Sit on a low pulley row machine with a rope attachment.",
+    "Grab the ends of the rope using a palms-down grip and sit with your back straight and your knees slightly bent. Tip: Keep your back almost completely vertical and your arms fully extended in front of you. This will be your starting position.",
+    "While keeping your torso stationary, lift your elbows and start bending them as you pull the rope towards your neck while exhaling. Throughout the movement your upper arms should remain parallel to the floor. Tip: Continue this motion until your hands are almost next to your ears (the forearms will not be parallel to the floor at the end of the movement as they will be angled a bit upwards) and your elbows are out away from your sides.",
+    "After holding for a second or so at the contracted position, come back slowly to the starting position as you inhale. Tip: Again, during no part of the movement should the torso move.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Low_Pulley_Row_To_Neck/0.jpg",
+    "Low_Pulley_Row_To_Neck/1.jpg"
+  ],
+  "id": "Low_Pulley_Row_To_Neck",
+  "name_ru": "Тяга нижнего блока к шее",
+  "instructions_ru": [
+    "Сядьте на тренажер для тяги нижнего блока с канатной рукоятью.",
+    "Возьмитесь за концы каната хватом сверху, спина прямая, колени слегка согнуты. Совет: Держите спину почти полностью вертикально, руки полностью вытянуты перед собой. Это будет ваше исходное положение.",
+    "Удерживая корпус неподвижным, поднимайте локти и начинайте сгибать их, подтягивая канат к шее на выдохе. На протяжении всего движения плечи должны оставаться параллельными полу. Совет: Продолжайте движение, пока ваши руки не окажутся почти рядом с ушами (предплечья не будут параллельны полу в конце движения, так как они будут немного направлены вверх), а локти будут разведены в стороны.",
+    "Задержавшись на секунду в сокращенном положении, медленно вернитесь в исходное положение, вдыхая. Совет: Опять же, ни на каком этапе движения корпус не должен двигаться.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

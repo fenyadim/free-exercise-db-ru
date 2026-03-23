@@ -1,0 +1,34 @@
+{
+  "name": "Box Jump (Multiple Response)",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "other",
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "glutes",
+    "quadriceps"
+  ],
+  "instructions": [
+    "Assume a relaxed stance facing the box or platform approximately an arm's length away. Arms should be down at the sides and legs slightly bent.",
+    "Using the arms to aid in the initial burst, jump upward and forward, landing with feet simultaneously on top of the box or platform.",
+    "Immediately drop or jump back down to the original starting place; then repeat the sequence."
+  ],
+  "category": "plyometrics",
+  "images": [
+    "Box_Jump_Multiple_Response/0.jpg",
+    "Box_Jump_Multiple_Response/1.jpg"
+  ],
+  "id": "Box_Jump_Multiple_Response",
+  "name_ru": "Запрыгивания на коробку (многократные)",
+  "instructions_ru": [
+    "Примите расслабленную стойку лицом к коробке или платформе на расстоянии примерно вытянутой руки. Руки должны быть опущены по бокам, ноги слегка согнуты.",
+    "Используя руки для придания начального импульса, прыгните вверх и вперед, приземляясь обеими ногами одновременно на верхнюю часть коробки или платформы.",
+    "Немедленно спрыгните или соскочите обратно в исходное положение; затем повторите последовательность."
+  ]
+}

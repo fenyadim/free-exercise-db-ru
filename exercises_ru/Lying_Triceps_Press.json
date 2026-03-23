@@ -1,0 +1,32 @@
+{
+  "name": "Lying Triceps Press",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "isolation",
+  "equipment": "e-z curl bar",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Lie on a flat bench with either an e-z bar (my preference) or a straight bar placed on the floor behind your head and your feet on the floor.",
+    "Grab the bar behind you, using a medium overhand (pronated) grip, and raise the bar in front of you at arms length. Tip: The arms should be perpendicular to the torso and the floor. The elbows should be tucked in. This is the starting position.",
+    "As you breathe in, slowly lower the weight until the bar lightly touches your forehead while keeping the upper arms and elbows stationary.",
+    "At that point, use the triceps to bring the weight back up to the starting position as you breathe out.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Lying_Triceps_Press/0.jpg",
+    "Lying_Triceps_Press/1.jpg"
+  ],
+  "id": "Lying_Triceps_Press",
+  "name_ru": "Жим штанги лежа на трицепс",
+  "instructions_ru": [
+    "Лягте на горизонтальную скамью. EZ-гриф (предпочтительно) или прямая штанга должны находиться на полу за головой. Стопы стоят на полу.",
+    "Возьмитесь за гриф за головой средним хватом сверху (пронированным) и поднимите штангу перед собой на вытянутых руках. Совет: руки должны быть перпендикулярны туловищу и полу. Локти прижаты к корпусу. Это исходное положение.",
+    "Вдыхая, медленно опустите вес, пока гриф слегка не коснется лба, удерживая плечи и локти неподвижными.",
+    "Затем, используя трицепсы, верните вес в исходное положение, выдыхая.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

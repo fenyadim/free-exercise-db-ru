@@ -1,0 +1,33 @@
+{
+  "name": "Forward Drag with Press",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "other",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "quadriceps",
+    "shoulders",
+    "triceps"
+  ],
+  "instructions": [
+    "Attach a dual handled chain or rope attachment to the sled. You should be facing away from the sled, holding a handle in each hand.",
+    "Begin the movement by moving forward for one step. Leaning forward, extend through the legs and hips to move, pausing with each step to extend through the elbows, pressing your hands forward. Step forward until you return to the start position prepared to press."
+  ],
+  "category": "strongman",
+  "images": [
+    "Forward_Drag_with_Press/0.jpg",
+    "Forward_Drag_with_Press/1.jpg"
+  ],
+  "id": "Forward_Drag_with_Press",
+  "name_ru": "Тяга саней вперед с жимом",
+  "instructions_ru": [
+    "Прикрепите цепь или канат с двумя ручками к саням. Вы должны стоять лицом от саней, держа по ручке в каждой руке.",
+    "Начните движение, сделав один шаг вперед. Наклоняясь вперед, выпрямите ноги и бедра, чтобы двигаться, делая паузу с каждым шагом, чтобы выпрямить локти, выжимая руки вперед. Шагайте вперед, пока не вернетесь в исходное положение, готовые к жиму."
+  ]
+}

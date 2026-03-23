@@ -1,0 +1,34 @@
+{
+  "name": "Smith Machine Overhead Shoulder Press",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "machine",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "triceps"
+  ],
+  "instructions": [
+    "To begin, place a flat bench (or preferably one with back support) underneath a smith machine. Position the barbell at a height so that when seated on the flat bench, the arms must be almost fully extended to reach the barbell.",
+    "Once you have the correct height, sit slightly in behind the barbell so that there is an imaginary straight line from the tip of your nose to the barbell. Your feet should be stationary. Grab the barbell with the palms facing forward, unlock it and lift it up so that your arms are fully extended. This is the starting position.",
+    "Slowly begin to lower the barbell until it is level with your chin while inhaling.",
+    "Then lift the barbell back to the starting position using your shoulders while exhaling.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Smith_Machine_Overhead_Shoulder_Press/0.jpg",
+    "Smith_Machine_Overhead_Shoulder_Press/1.jpg"
+  ],
+  "id": "Smith_Machine_Overhead_Shoulder_Press",
+  "name_ru": "Жим штанги над головой в Смите",
+  "instructions_ru": [
+    "Для начала поместите горизонтальную скамью (желательно со спинкой) под тренажер Смита. Установите штангу на такой высоте, чтобы, сидя на скамье, руки были почти полностью вытянуты, чтобы дотянуться до штанги.",
+    "Как только вы установили правильную высоту, сядьте немного позади штанги так, чтобы была воображаемая прямая линия от кончика вашего носа до штанги. Ваши ноги должны быть неподвижны. Возьмитесь за штангу ладонями вперед, разблокируйте ее и поднимите так, чтобы руки были полностью вытянуты. Это исходное положение.",
+    "Медленно начните опускать штангу до уровня подбородка, вдыхая.",
+    "Затем поднимите штангу обратно в исходное положение, используя плечи, выдыхая.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

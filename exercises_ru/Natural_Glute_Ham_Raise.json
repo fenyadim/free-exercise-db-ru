@@ -1,0 +1,34 @@
+{
+  "name": "Natural Glute Ham Raise",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "lower back"
+  ],
+  "instructions": [
+    "Using the leg pad of a lat pulldown machine or a preacher bench, position yourself so that your ankles are under the pads, knees on the seat, and you are facing away from the machine. You should be upright and maintaining good posture.",
+    "This will be your starting position. Lower yourself under control until your knees are almost completely straight.",
+    "Remaining in control, raise yourself back up to the starting position.",
+    "If you are unable to complete a rep, use a band, a partner, or push off of a box to aid in completing a repetition."
+  ],
+  "category": "strength",
+  "images": [
+    "Natural_Glute_Ham_Raise/0.jpg",
+    "Natural_Glute_Ham_Raise/1.jpg"
+  ],
+  "id": "Natural_Glute_Ham_Raise",
+  "name_ru": "Естественный подъем ягодиц и задней поверхности бедра",
+  "instructions_ru": [
+    "Используя упор для ног тренажера для тяги сверху или скамью Скотта, расположитесь так, чтобы ваши лодыжки находились под подушками, колени на сиденье, и вы были обращены спиной к тренажеру. Вы должны находиться в вертикальном положении, сохраняя правильную осанку.",
+    "Это будет ваше исходное положение. Медленно опускайтесь вниз, пока ваши колени почти полностью не выпрямятся.",
+    "Сохраняя контроль, поднимитесь обратно в исходное положение.",
+    "Если вы не можете выполнить повторение, используйте эластичную ленту, партнера или оттолкнитесь от ящика, чтобы помочь завершить повторение."
+  ]
+}

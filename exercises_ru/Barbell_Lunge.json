@@ -1,0 +1,36 @@
+{
+  "name": "Barbell Lunge",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "instructions": [
+    "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack just below shoulder level. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
+    "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
+    "Step away from the rack and step forward with your right leg and squat down through your hips, while keeping the torso upright and maintaining balance. Inhale as you go down. Note: Do not allow your knee to go forward beyond your toes as you come down, as this will put undue stress on the knee joint. li>",
+    "Using mainly the heel of your foot, push up and go back to the starting position as you exhale.",
+    "Repeat the movement for the recommended amount of repetitions and then perform with the left leg."
+  ],
+  "category": "strength",
+  "images": [
+    "Barbell_Lunge/0.jpg",
+    "Barbell_Lunge/1.jpg"
+  ],
+  "id": "Barbell_Lunge",
+  "name_ru": "Выпады со штангой",
+  "instructions_ru": [
+    "В целях безопасности это упражнение лучше всего выполнять в силовой раме. Для начала установите гриф на стойке чуть ниже уровня плеч. Выбрав правильную высоту и загрузив гриф, подсядьте под него и расположите его на задней части плеч (чуть ниже шеи).",
+    "Возьмитесь за гриф обеими руками с каждой стороны и снимите его со стойки, сначала оттолкнувшись ногами и одновременно выпрямляя корпус.",
+    "Отойдите от стойки и сделайте шаг вперед правой ногой и присядьте, опускаясь бедрами вниз, сохраняя при этом корпус в вертикальном положении и удерживая равновесие. Вдохните при опускании. Примечание: не позволяйте колену выходить вперед за пальцы ног при опускании, так как это создаст излишнюю нагрузку на коленный сустав.",
+    "Используя в основном пятку, оттолкнитесь вверх и вернитесь в исходное положение, выдыхая.",
+    "Повторите движение рекомендованное количество раз, а затем выполните с левой ногой."
+  ]
+}

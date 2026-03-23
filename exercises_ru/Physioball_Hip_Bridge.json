@@ -1,0 +1,30 @@
+{
+  "name": "Physioball Hip Bridge",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "exercise ball",
+  "primaryMuscles": [
+    "glutes"
+  ],
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "instructions": [
+    "Lay on a ball so that your upper back is on the ball with your hips unsupported. Both feet should be flat on the floor, hip width apart or wider. This will be your starting position.",
+    "Begin by extending the hips using your glutes and hamstrings, raising your hips upward as you bridge.",
+    "Pause at the top of the motion and return to the starting position."
+  ],
+  "category": "strength",
+  "images": [
+    "Physioball_Hip_Bridge/0.jpg",
+    "Physioball_Hip_Bridge/1.jpg"
+  ],
+  "id": "Physioball_Hip_Bridge",
+  "name_ru": "Ягодичный мостик на фитболе",
+  "instructions_ru": [
+    "Лягте на мяч так, чтобы верхняя часть спины находилась на мяче, а бедра не имели опоры. Обе ноги должны стоять на полу, на ширине плеч или шире. Это будет ваше исходное положение.",
+    "Начните с разгибания бедер, используя ягодичные мышцы и подколенные сухожилия, поднимая бедра вверх, как при выполнении мостика.",
+    "Задержитесь в верхней точке движения и вернитесь в исходное положение."
+  ]
+}

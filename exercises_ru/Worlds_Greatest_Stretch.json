@@ -1,0 +1,32 @@
+{
+  "name": "World's Greatest Stretch",
+  "force": "static",
+  "level": "intermediate",
+  "mechanic": null,
+  "equipment": null,
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "quadriceps"
+  ],
+  "instructions": [
+    "This is a three-part stretch. Begin by lunging forward, with your front foot flat on the ground and on the toes of your back foot. With your knees bent, squat down until your knee is almost touching the ground. Keep your torso erect, and hold this position for 10-20 seconds.",
+    "Now, place the arm on the same side as your front leg on the ground, with the elbow next to the foot. Your other hand should be placed on the ground, parallel to your lead leg, to help support you during this portion of the stretch.",
+    "After 10-20 seconds, place your hands on either side of your front foot. Raise the toes of the front foot off of the ground, and straighten your leg. You may need to reposition your rear leg to do so. Hold for 10-20 seconds, and then repeat the entire sequence for the other side."
+  ],
+  "category": "stretching",
+  "images": [
+    "Worlds_Greatest_Stretch/0.jpg",
+    "Worlds_Greatest_Stretch/1.jpg"
+  ],
+  "id": "Worlds_Greatest_Stretch",
+  "name_ru": "Растяжка «Приветствие миру»",
+  "instructions_ru": [
+    "Это растяжка, состоящая из трех частей. Начните с выпада вперед, передняя стопа полностью стоит на земле, задняя нога на пальцах. Согнув колени, присядьте так, чтобы колено почти касалось земли. Держите корпус прямо и удерживайте это положение в течение 10-20 секунд.",
+    "Теперь поставьте руку со стороны передней ноги на землю, локтем рядом со стопой. Другая рука должна быть на земле, параллельно ведущей ноге, чтобы помочь вам во время этой части растяжки.",
+    "Через 10-20 секунд поставьте руки по обе стороны от передней стопы. Поднимите пальцы передней ноги от земли и выпрямите ногу. Возможно, вам потребуется переместить заднюю ногу, чтобы это сделать. Удерживайте в течение 10-20 секунд, а затем повторите всю последовательность для другой стороны."
+  ]
+}

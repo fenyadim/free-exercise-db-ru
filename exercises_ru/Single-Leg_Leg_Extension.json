@@ -1,0 +1,30 @@
+{
+  "name": "Single-Leg Leg Extension",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "machine",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Seat yourself in the machine and adjust it so that you are positioned properly. The pad should be against the lower part of the shin but not in contact with the ankle. Adjust the seat so that the pivot point is in line with your knee. Select a weight appropriate for your abilities.",
+    "Maintaining good posture, fully extend one leg, pausing at the top of the motion.",
+    "Return to the starting position without letting the weight stop, keeping tension on the muscle.",
+    "Repeat for the desired number of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Single-Leg_Leg_Extension/0.jpg",
+    "Single-Leg_Leg_Extension/1.jpg"
+  ],
+  "id": "Single-Leg_Leg_Extension",
+  "name_ru": "Разгибание ноги в тренажере одной ногой",
+  "instructions_ru": [
+    "Сядьте в тренажер и отрегулируйте его так, чтобы занять правильное положение. Подушка должна упираться в нижнюю часть голени, но не касаться лодыжки. Отрегулируйте сиденье так, чтобы точка вращения совпадала с коленом. Выберите вес, подходящий для ваших возможностей.",
+    "Сохраняя правильную осанку, полностью разогните одну ногу, сделайте паузу в верхней точке движения.",
+    "Вернитесь в исходное положение, не позволяя весу останавливаться, сохраняя напряжение в мышцах.",
+    "Повторите необходимое количество раз."
+  ]
+}

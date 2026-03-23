@@ -1,0 +1,37 @@
+{
+  "name": "Circus Bell",
+  "force": "push",
+  "level": "expert",
+  "mechanic": "compound",
+  "equipment": "other",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lower back",
+    "traps",
+    "triceps"
+  ],
+  "instructions": [
+    "The circus bell is an oversized dumbbell with a thick handle. Begin with the dumbbell between your feet, and grip the handle with both hands.",
+    "Clean the dumbbell by extending through your hips and knees to deliver the implement to the desired shoulder, letting go with the extra hand.",
+    "Ensure that you get one of the dumbbell heads behind the shoulder to keep from being thrown off balance. To raise it overhead, dip by flexing the knees, and the drive upwards as you extend the dumbbell overhead, leaning slightly away from it as you do so.",
+    "Carefully guide the bell back to the floor, keeping it under control as much as possible. It is best to perform this event on a thick rubber mat to prevent damage to the floor."
+  ],
+  "category": "strongman",
+  "images": [
+    "Circus_Bell/0.jpg",
+    "Circus_Bell/1.jpg"
+  ],
+  "id": "Circus_Bell",
+  "name_ru": "Гиря для цирковых выступлений",
+  "instructions_ru": [
+    "Гиря для цирковых выступлений - это очень большая гантель с толстой рукояткой. Начните с гантели между ног, возьмитесь за рукоятку обеими руками.",
+    "Поднимите гантель, выпрямляясь в бедрах и коленях, чтобы подвести снаряд к нужному плечу, отпустив второй рукой.",
+    "Убедитесь, что одна из головок гантели находится за плечом, чтобы не потерять равновесие. Чтобы поднять ее над головой, сделайте подсед, согнув колени, и толкните вверх, выпрямляя гантель над головой, слегка отклоняясь от нее.",
+    "Осторожно опустите гирю обратно на пол, максимально контролируя ее. Лучше всего выполнять это упражнение на толстом резиновом коврике, чтобы не повредить пол."
+  ]
+}

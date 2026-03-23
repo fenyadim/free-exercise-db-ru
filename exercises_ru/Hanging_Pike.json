@@ -1,0 +1,32 @@
+{
+  "name": "Hanging Pike",
+  "force": "pull",
+  "level": "expert",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "abdominals"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Hang from a chin-up bar with your legs and feet together using an overhand grip (palms facing away from you) that is slightly wider than shoulder width. Tip: You may use wrist wraps in order to facilitate holding on to the bar.",
+    "Now bend your knees at a 90 degree angle and bring the upper legs forward so that the calves are perpendicular to the floor while the thighs remain parallel to it. This will be your starting position.",
+    "Pull your legs up as you exhale until you almost touch your shins with the bar above you. Tip: Try to straighten your legs as much as possible while at the top.",
+    "Lower your legs as slowly as possible until you reach the starting position. Tip: Avoid swinging and using momentum at all times.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Hanging_Pike/0.jpg",
+    "Hanging_Pike/1.jpg"
+  ],
+  "id": "Hanging_Pike",
+  "name_ru": "Подъём ног в висе углом",
+  "instructions_ru": [
+    "Повисните на перекладине для подтягиваний хватом сверху (ладони от себя), немного шире плеч, ноги и ступни вместе. Совет: для облегчения удержания на перекладине можно использовать кистевые бинты.",
+    "Согните колени под углом 90 градусов и поднимите бёдра вперёд так, чтобы голени были перпендикулярны полу, а бёдра оставались параллельны ему. Это будет ваше исходное положение.",
+    "Поднимите ноги вверх на выдохе, пока почти не коснетесь перекладины голенями. Совет: старайтесь максимально выпрямить ноги в верхней точке.",
+    "Медленно опустите ноги в исходное положение. Совет: избегайте раскачивания и использования инерции.",
+    "Повторите рекомендованное количество раз."
+  ]
+}

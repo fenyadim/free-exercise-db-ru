@@ -1,0 +1,37 @@
+{
+  "name": "Back Flyes - With Bands",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "bands",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "middle back",
+    "triceps"
+  ],
+  "instructions": [
+    "Run a band around a stationary post like that of a squat rack.",
+    "Grab the band by the handles and stand back so that the tension in the band rises.",
+    "Extend and lift the arms straight in front of you. Tip: Your arms should be straight and parallel to the floor while perpendicular to your torso. Your feet should be firmly planted on the floor spread at shoulder width. This will be your starting position.",
+    "As you exhale, move your arms to the sides and back. Keep your arms extended and parallel to the floor. Continue the movement until the arms are extended to your sides.",
+    "After a pause, go back to the original position as you inhale.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Back_Flyes_-_With_Bands/0.jpg",
+    "Back_Flyes_-_With_Bands/1.jpg"
+  ],
+  "id": "Back_Flyes_-_With_Bands",
+  "name_ru": "Разведения рук с лентой эспандера в наклоне",
+  "instructions_ru": [
+    "Закрепите ленту эспандера на неподвижной опоре, например, стойке для приседаний.",
+    "Возьмитесь за ручки ленты и отойдите назад, чтобы увеличить натяжение ленты.",
+    "Вытяните и поднимите руки прямо перед собой. Совет: Ваши руки должны быть прямыми и параллельными полу, перпендикулярно вашему торсу. Ваши ноги должны быть твердо стоять на полу на ширине плеч. Это будет ваше исходное положение.",
+    "На выдохе разведите руки в стороны и назад. Держите руки вытянутыми и параллельными полу. Продолжайте движение, пока руки не будут вытянуты в стороны.",
+    "После паузы вернитесь в исходное положение на вдохе.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

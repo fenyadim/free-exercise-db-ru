@@ -1,0 +1,28 @@
+{
+  "name": "Side Leg Raises",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "body only",
+  "primaryMuscles": [
+    "adductors"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Stand next to a chair, which you may hold onto as a support. Stand on one leg. This will be your starting position.",
+    "Keeping your leg straight, raise it as far out to the side as possible, and swing it back down, allowing it to cross the opposite leg.",
+    "Repeat this swinging motion 5-10 times, increasing the range of motion as you do so."
+  ],
+  "category": "stretching",
+  "images": [
+    "Side_Leg_Raises/0.jpg",
+    "Side_Leg_Raises/1.jpg"
+  ],
+  "id": "Side_Leg_Raises",
+  "name_ru": "Махи ногой в сторону",
+  "instructions_ru": [
+    "Встаньте рядом со стулом, за который можно держаться для поддержки. Обопритесь на одну ногу. Это будет ваше исходное положение.",
+    "Держа ногу прямой, поднимите ее как можно дальше в сторону и опустите обратно, позволяя ей пересечь опорную ногу.",
+    "Повторите это маховое движение 5-10 раз, увеличивая амплитуду движения."
+  ]
+}

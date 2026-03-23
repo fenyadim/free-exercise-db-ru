@@ -1,0 +1,36 @@
+{
+  "name": "Alternate Leg Diagonal Bound",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": null,
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "instructions": [
+    "Assume a comfortable stance with one foot slightly in front of the other.",
+    "Begin by pushing off with the front leg, driving the opposite knee forward and as high as possible before landing. Attempt to cover as much distance to each side with each bound.",
+    "It may help to use a line on the ground to guage distance from side to side.",
+    "Repeat the sequence with the other leg."
+  ],
+  "category": "plyometrics",
+  "images": [
+    "Alternate_Leg_Diagonal_Bound/0.jpg",
+    "Alternate_Leg_Diagonal_Bound/1.jpg"
+  ],
+  "id": "Alternate_Leg_Diagonal_Bound",
+  "name_ru": "Диагональные Прыжки с Чередованием Ног",
+  "instructions_ru": [
+    "Примите удобную стойку, поставив одну ногу немного впереди другой.",
+    "Начните с толчка передней ногой, поднимая противоположное колено вперед и как можно выше перед приземлением. Старайтесь преодолевать максимальное расстояние в каждую сторону с каждым прыжком.",
+    "Вам может помочь линия на земле, чтобы оценить расстояние из стороны в сторону.",
+    "Повторите последовательность с другой ногой."
+  ]
+}

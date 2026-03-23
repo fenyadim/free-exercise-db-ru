@@ -1,0 +1,33 @@
+{
+  "name": "Pushups (Close and Wide Hand Positions)",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "instructions": [
+    "Lie on the floor face down and body straight with your toes on the floor and the hands wider than shoulder width for a wide hand position and closer than shoulder width for a close hand position. Make sure you are holding your torso up at arms length.",
+    "Lower yourself until your chest almost touches the floor as you inhale.",
+    "Using your pectoral muscles, press your upper body back up to the starting position and squeeze your chest. Breathe out as you perform this step.",
+    "After a second pause at the contracted position, repeat the movement for the prescribed amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Pushups_Close_and_Wide_Hand_Positions/0.jpg",
+    "Pushups_Close_and_Wide_Hand_Positions/1.jpg"
+  ],
+  "id": "Pushups_Close_and_Wide_Hand_Positions",
+  "name_ru": "Отжимания (узкая и широкая постановка рук)",
+  "instructions_ru": [
+    "Примите положение лежа на полу лицом вниз, тело прямо, пальцы ног на полу, руки шире ширины плеч для широкой постановки и уже ширины плеч для узкой постановки. Убедитесь, что вы держите туловище на вытянутых руках.",
+    "Опуститесь вниз, пока грудь почти не коснется пола, делая вдох.",
+    "Используя грудные мышцы, верните верхнюю часть тела в исходное положение и напрягите грудь. Выдохните, выполняя этот шаг.",
+    "После секундной паузы в сокращенном положении повторите движение предписанное количество раз."
+  ]
+}

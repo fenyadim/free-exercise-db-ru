@@ -1,0 +1,35 @@
+{
+  "name": "Push-Ups With Feet On An Exercise Ball",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "exercise ball",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "instructions": [
+    "Lie on the floor face down and place your hands about 36 inches apart from each other holding your torso up at arms length.",
+    "Place your toes on top of an exercise ball. This will allow your body to be elevated.",
+    "Lower yourself until your chest almost touches the floor as you inhale.",
+    "Using your pectoral muscles, press your upper body back up to the starting position and squeeze your chest. Breathe out as you perform this step.",
+    "After a second pause at the contracted position, repeat the movement for the prescribed amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Push-Ups_With_Feet_On_An_Exercise_Ball/0.jpg",
+    "Push-Ups_With_Feet_On_An_Exercise_Ball/1.jpg"
+  ],
+  "id": "Push-Ups_With_Feet_On_An_Exercise_Ball",
+  "name_ru": "Отжимания с ногами на фитболе",
+  "instructions_ru": [
+    "Примите положение лежа на животе, руки на ширине примерно 90 см, ладони упираются в пол, тело на вытянутых руках.",
+    "Поместите пальцы ног на фитбол. Это позволит приподнять ваше тело.",
+    "Опуститесь вниз, пока грудь почти не коснется пола, одновременно вдыхая.",
+    "Используя грудные мышцы, вернитесь в исходное положение, напрягая грудь. Выдыхайте во время выполнения этого шага.",
+    "После секундной паузы в сокращенной позиции повторите движение необходимое количество раз."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Barbell Shrug Behind The Back",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "traps"
+  ],
+  "secondaryMuscles": [
+    "forearms",
+    "middle back"
+  ],
+  "instructions": [
+    "Stand up straight with your feet at shoulder width as you hold a barbell with both hands behind your back using a pronated grip (palms facing back). Tip: Your hands should be a little wider than shoulder width apart. You can use wrist wraps for this exercise for better grip. This will be your starting position.",
+    "Raise your shoulders up as far as you can go as you breathe out and hold the contraction for a second. Tip: Refrain from trying to lift the barbell by using your biceps. The arms should remain stretched out at all times.",
+    "Slowly return to the starting position as you breathe in.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Barbell_Shrug_Behind_The_Back/0.jpg",
+    "Barbell_Shrug_Behind_The_Back/1.jpg"
+  ],
+  "id": "Barbell_Shrug_Behind_The_Back",
+  "name_ru": "Подъемы плечами со штангой за спиной",
+  "instructions_ru": [
+    "Встаньте прямо, ноги на ширине плеч. Возьмите штангу обеими руками за спиной хватом сверху (ладони направлены назад). Совет: Расстояние между руками должно быть немного шире плеч. Для лучшего хвата можно использовать кистевые бинты. Это будет ваше исходное положение.",
+    "Поднимите плечи как можно выше, одновременно выдыхая, и задержитесь в этом положении на секунду. Совет: Не пытайтесь поднимать штангу бицепсами. Руки должны быть вытянуты на протяжении всего упражнения.",
+    "Медленно вернитесь в исходное положение, одновременно вдыхая.",
+    "Повторите рекомендованное количество раз."
+  ]
+}

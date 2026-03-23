@@ -1,0 +1,38 @@
+{
+  "name": "Smith Machine Bent Over Row",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "machine",
+  "primaryMuscles": [
+    "middle back"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "lats",
+    "shoulders"
+  ],
+  "instructions": [
+    "Set the barbell attached to the smith machine to a height that is about 2 inches below your knees.",
+    "Bend your knees slightly and bring your torso forward, by bending at the waist, while keeping the back straight until it is almost parallel to the floor. Tip: Make sure that you keep the head up.",
+    "Now grasp the barbell using an overhand (pronated) grip and unlock it from the smith machine rack. Then let it hang directly in front of you as your arms hang extended perpendicular to the floor and your torso. This is your starting position.",
+    "While keeping the torso stationary, lift the barbell as you breathe out, keeping the elbows close to the body and not doing any force with the forearm other than holding the weights. On the top contracted position, squeeze the back muscles and hold for a second.",
+    "Slowly lower the weight again to the starting position as you inhale.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Smith_Machine_Bent_Over_Row/0.jpg",
+    "Smith_Machine_Bent_Over_Row/1.jpg"
+  ],
+  "id": "Smith_Machine_Bent_Over_Row",
+  "name_ru": "Тяга штанги в наклоне в Смите",
+  "instructions_ru": [
+    "Установите гриф в тренажере Смита на высоте примерно на 5 см ниже колен.",
+    "Слегка согните колени и наклонитесь вперед, сгибаясь в поясе, сохраняя спину прямой, пока она не станет почти параллельна полу. Совет: Следите за тем, чтобы голова была поднята.",
+    "Возьмитесь за гриф хватом сверху (пронированным) и разблокируйте его в стойке тренажера Смита. Затем дайте ему повиснуть прямо перед вами, руки вытянуты перпендикулярно полу и вашему корпусу. Это ваше исходное положение.",
+    "Удерживая корпус неподвижным, поднимите штангу на выдохе, держа локти близко к телу и не используя силу предплечья, кроме как для удержания веса. В верхней точке сокращения напрягите мышцы спины и задержитесь на секунду.",
+    "Медленно опустите вес обратно в исходное положение на вдохе.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

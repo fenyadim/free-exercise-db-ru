@@ -1,0 +1,32 @@
+{
+  "name": "Ab Roller",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "other",
+  "primaryMuscles": [
+    "abdominals"
+  ],
+  "secondaryMuscles": [
+    "shoulders"
+  ],
+  "instructions": [
+    "Hold the Ab Roller with both hands and kneel on the floor.",
+    "Now place the ab roller on the floor in front of you so that you are on all your hands and knees (as in a kneeling push up position). This will be your starting position.",
+    "Slowly roll the ab roller straight forward, stretching your body into a straight position. Tip: Go down as far as you can without touching the floor with your body. Breathe in during this portion of the movement.",
+    "After a pause at the stretched position, start pulling yourself back to the starting position as you breathe out. Tip: Go slowly and keep your abs tight at all times."
+  ],
+  "category": "strength",
+  "images": [
+    "Ab_Roller/0.jpg",
+    "Ab_Roller/1.jpg"
+  ],
+  "id": "Ab_Roller",
+  "name_ru": "Упражнение с роликом для пресса",
+  "instructions_ru": [
+    "Возьмите ролик для пресса обеими руками и встаньте на колени на полу.",
+    "Поместите ролик на пол перед собой, чтобы вы опирались на руки и колени (как в позиции для отжиманий с колен). Это будет ваше исходное положение.",
+    "Медленно катите ролик прямо вперед, вытягивая тело в прямую линию. Совет: опускайтесь настолько низко, насколько это возможно, не касаясь пола телом. Вдыхайте во время этой части движения.",
+    "После паузы в растянутом положении, начните подтягивать себя обратно в исходное положение, выдыхая. Совет: делайте это медленно и держите мышцы пресса в напряжении все время."
+  ]
+}

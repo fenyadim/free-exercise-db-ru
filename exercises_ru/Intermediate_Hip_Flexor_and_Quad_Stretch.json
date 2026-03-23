@@ -1,0 +1,26 @@
+{
+  "name": "Intermediate Hip Flexor and Quad Stretch",
+  "force": "static",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "other",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Lie face down on the floor, with a rope, belt, or band looped around one foot.",
+    "Flex the knee and extend the hip of the leg to be stretched, using both hands to pull on the belt. Your knee and your hip should come off of the floor, creating tension in the hip flexors and quadriceps. Hold the stretch for 10-20 seconds, and repeat on the other leg."
+  ],
+  "category": "stretching",
+  "images": [
+    "Intermediate_Hip_Flexor_and_Quad_Stretch/0.jpg",
+    "Intermediate_Hip_Flexor_and_Quad_Stretch/1.jpg"
+  ],
+  "id": "Intermediate_Hip_Flexor_and_Quad_Stretch",
+  "name_ru": "Растяжка сгибателей бедра и квадрицепса (средний уровень)",
+  "instructions_ru": [
+    "Лягте на живот на пол, обернув стопу одной ноги веревкой, ремнем или эластичной лентой.",
+    "Согните колено и разогните бедро растягиваемой ноги, потянув ремень обеими руками. Ваше колено и бедро должны оторваться от пола, создавая натяжение в сгибателях бедра и квадрицепсе. Удерживайте растяжку в течение 10-20 секунд и повторите на другой ноге."
+  ]
+}

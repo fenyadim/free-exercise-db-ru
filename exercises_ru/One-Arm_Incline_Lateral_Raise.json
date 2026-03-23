@@ -1,0 +1,34 @@
+{
+  "name": "One-Arm Incline Lateral Raise",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "dumbbell",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Lie down sideways on an incline bench press with a dumbbell in the hand. Make sure the shoulder is pressing against the incline bench and the arm is lying across your body with the palm around your navel.",
+    "Hold a dumbbell in your uppermost arm while keeping it extended in front of you parallel to the floor. This is your starting position.",
+    "While keeping the dumbbell parallel to the floor at all times, perform a lateral raise. Your arm should travel straight up until it is pointing at the ceiling. Tip: Exhale as you perform this movement. Hold the dumbbell in the position and feel the contraction in the shoulders for a second.",
+    "While inhaling lower the weight across your body back into the starting position.",
+    "Repeat the movement for the prescribed amount of repetitions.",
+    "Switch arms and repeat the movement."
+  ],
+  "category": "strength",
+  "images": [
+    "One-Arm_Incline_Lateral_Raise/0.jpg",
+    "One-Arm_Incline_Lateral_Raise/1.jpg"
+  ],
+  "id": "One-Arm_Incline_Lateral_Raise",
+  "name_ru": "Подъем гантели в наклоне на одну руку",
+  "instructions_ru": [
+    "Лягте боком на наклонную скамью, держа гантель в руке. Убедитесь, что плечо прижато к наклонной скамье, а рука лежит поперек тела ладонью в районе пупка.",
+    "Держите гантель в верхней руке, вытянув ее перед собой параллельно полу. Это ваше исходное положение.",
+    "Удерживая гантель параллельно полу, выполните подъем в сторону. Ваша рука должна двигаться прямо вверх, пока не будет направлена ​​в потолок. Совет: выдыхайте при выполнении этого движения. Задержите гантель в этом положении и почувствуйте сокращение в плечах на секунду.",
+    "Вдыхая, опустите вес обратно в исходное положение.",
+    "Повторите движение предписанное количество раз.",
+    "Поменяйте руки и повторите движение."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Weighted Ball Hyperextension",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "exercise ball",
+  "primaryMuscles": [
+    "lower back"
+  ],
+  "secondaryMuscles": [
+    "glutes",
+    "hamstrings",
+    "middle back"
+  ],
+  "instructions": [
+    "To begin, lie down on an exercise ball with your torso pressing against the ball and parallel to the floor. The ball of your feet should be pressed against the floor to help keep you balanced. Place a weighted plate under your chin or behind your neck. This is the starting position.",
+    "Slowly raise your torso up by bending at the waist and lower back. Remember to exhale during this movement.",
+    "Hold the contraction on your lower back for a second and lower your torso back down to the starting position while inhaling.",
+    "Repeat for the recommended amount of repetitions prescribed in your program."
+  ],
+  "category": "strength",
+  "images": [
+    "Weighted_Ball_Hyperextension/0.jpg",
+    "Weighted_Ball_Hyperextension/1.jpg"
+  ],
+  "id": "Weighted_Ball_Hyperextension",
+  "name_ru": "Гиперэкстензия с мячом и отягощением",
+  "instructions_ru": [
+    "Для начала лягте на гимнастический мяч так, чтобы ваш торс прилегал к мячу и был параллелен полу. Носки ног должны упираться в пол, чтобы помочь вам сохранить равновесие. Поместите утяжеленный блин под подбородок или за шею. Это исходное положение.",
+    "Медленно поднимите торс, сгибаясь в поясе и пояснице. Не забывайте выдыхать во время этого движения.",
+    "Задержитесь в сокращенном положении в пояснице на секунду и опустите торс обратно в исходное положение, вдыхая.",
+    "Повторите рекомендованное количество повторений, предписанное в вашей программе."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Cable Shrugs",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "traps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Grasp a cable bar attachment that is attached to a low pulley with a shoulder width or slightly wider overhand (palms facing down) grip.",
+    "Stand erect close to the pulley with your arms extended in front of you holding the bar. This will be your starting position.",
+    "Lift the bar by elevating the shoulders as high as possible as you exhale. Hold the contraction at the top for a second. Tip: The arms should remain extended at all times. Refrain from using the biceps to help lift the bar. Only the shoulders should be moving up and down.",
+    "Lower the bar back to the original position.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Cable_Shrugs/0.jpg",
+    "Cable_Shrugs/1.jpg"
+  ],
+  "id": "Cable_Shrugs",
+  "name_ru": "Пожимания плечами с канатом",
+  "instructions_ru": [
+    "Возьмитесь за канатную рукоять, прикрепленную к нижнему блоку, хватом сверху (ладони вниз) на ширине плеч или чуть шире.",
+    "Встаньте прямо, близко к блоку, руки вытянуты перед собой и держат рукоять. Это будет ваше исходное положение.",
+    "Поднимите гриф, максимально поднимая плечи вверх на выдохе. Задержитесь в сокращенном положении на секунду. Совет: руки должны оставаться вытянутыми все время. Не используйте бицепсы, чтобы помочь поднять гриф. Только плечи должны двигаться вверх и вниз.",
+    "Опустите гриф обратно в исходное положение.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

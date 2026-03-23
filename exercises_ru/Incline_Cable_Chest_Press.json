@@ -1,0 +1,31 @@
+{
+  "name": "Incline Cable Chest Press",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "instructions": [
+    "Adjust the weight to an appropriate amount and be seated, grasping the handles. Your upper arms should be about 45 degrees to the body, with your head and chest up. The elbows should be bent to about 90 degrees. This will be your starting position.",
+    "Begin by extending through the elbow, pressing the handles together straight in front of you. Keep your shoulder blades retracted as you execute the movement.",
+    "After pausing at full extension, return to the starting position, keeping tension on the cables."
+  ],
+  "category": "strength",
+  "images": [
+    "Incline_Cable_Chest_Press/0.jpg",
+    "Incline_Cable_Chest_Press/1.jpg"
+  ],
+  "id": "Incline_Cable_Chest_Press",
+  "name_ru": "Жим гантелей на наклонной скамье в кроссовере",
+  "instructions_ru": [
+    "Отрегулируйте вес до подходящего значения и сядьте, взявшись за ручки. Ваши плечи должны быть примерно под углом 45 градусов к телу, голова и грудь подняты. Локти должны быть согнуты примерно под углом 90 градусов. Это будет ваше исходное положение.",
+    "Начните, выпрямляя локти, сводя ручки вместе прямо перед собой. Сводите лопатки вместе во время выполнения движения.",
+    "После паузы в полном выпрямлении вернитесь в исходное положение, сохраняя натяжение тросов."
+  ]
+}

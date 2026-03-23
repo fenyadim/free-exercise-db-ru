@@ -1,0 +1,34 @@
+{
+  "name": "Kettlebell Hang Clean",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "kettlebells",
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "lower back",
+    "shoulders",
+    "traps"
+  ],
+  "instructions": [
+    "Place kettlebell between your feet. To get in the starting position, push your butt back and look straight ahead.",
+    "Clean kettlebell to your shoulder. Clean the kettlebell to your shoulders by extending through the legs and hips as you raise the kettlebell towards your shoulder. The wrist should rotate as you do so.",
+    "Lower kettlebell to a hanging position between your legs while keeping the hamstrings loaded. Keep your head up at all times."
+  ],
+  "category": "strength",
+  "images": [
+    "Kettlebell_Hang_Clean/0.jpg",
+    "Kettlebell_Hang_Clean/1.jpg"
+  ],
+  "id": "Kettlebell_Hang_Clean",
+  "name_ru": "Подъем гири в висе на грудь",
+  "instructions_ru": [
+    "Поставьте гирю между ног. Чтобы занять исходное положение, отведите ягодицы назад и смотрите прямо перед собой.",
+    "Поднимите гирю на плечо. Поднимите гирю к плечам, выпрямляя ноги и бедра, поднимая гирю к плечу. При этом запястье должно вращаться.",
+    "Опустите гирю в положение виса между ног, удерживая напряжение в подколенных сухожилиях. Держите голову поднятой все время."
+  ]
+}

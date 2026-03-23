@@ -1,0 +1,36 @@
+{
+  "name": "Zottman Preacher Curl",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "isolation",
+  "equipment": "dumbbell",
+  "primaryMuscles": [
+    "biceps"
+  ],
+  "secondaryMuscles": [
+    "forearms"
+  ],
+  "instructions": [
+    "Grab a dumbbell in each hand and place your upper arms on top of the preacher bench or the incline bench. The dumbbells should be held at shoulder height and the elbows should be flexed. Hold the dumbbells with the palms of your hands facing down. This will be your starting position.",
+    "As you breathe in, slowly lower the dumbbells keeping the palms down until your upper arm is extended and your biceps are fully stretched.",
+    "Now rotate your wrists once you are at the bottom of the movement so that the palms of the hands are facing up.",
+    "As you exhale, use your biceps to curl the weights up until they are fully contracted and the dumbbells are at shoulder height. Again, remember that to ensure full contraction you need to bring that small finger higher than the thumb.",
+    "Squeeze the biceps hard for a second at the contracted position and rotate your wrists so that the palms are facing down again.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Zottman_Preacher_Curl/0.jpg",
+    "Zottman_Preacher_Curl/1.jpg"
+  ],
+  "id": "Zottman_Preacher_Curl",
+  "name_ru": "Сгибание Зоттмана на скамье Скотта",
+  "instructions_ru": [
+    "Возьмите по гантели в каждую руку и расположите плечи на скамье Скотта или на наклонной скамье. Гантели должны находиться на уровне плеч, а локти должны быть согнуты. Держите гантели ладонями вниз. Это будет ваше исходное положение.",
+    "Вдыхая, медленно опустите гантели, удерживая ладони вниз, пока ваша рука не будет полностью выпрямлена, а бицепс полностью растянут.",
+    "В нижней точке движения поверните запястья так, чтобы ладони были направлены вверх.",
+    "Выдыхая, используйте бицепсы, чтобы поднять вес, пока они полностью не сократятся, а гантели не окажутся на уровне плеч. Опять же, помните, что для обеспечения полного сокращения необходимо поднять мизинец выше большого пальца.",
+    "На секунду сильно сожмите бицепс в сокращенном положении и поверните запястья так, чтобы ладони снова были направлены вниз.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

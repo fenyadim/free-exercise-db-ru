@@ -1,0 +1,34 @@
+{
+  "name": "Bent Over Barbell Row",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "middle back"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "lats",
+    "shoulders"
+  ],
+  "instructions": [
+    "Holding a barbell with a pronated grip (palms facing down), bend your knees slightly and bring your torso forward, by bending at the waist, while keeping the back straight until it is almost parallel to the floor. Tip: Make sure that you keep the head up. The barbell should hang directly in front of you as your arms hang perpendicular to the floor and your torso. This is your starting position.",
+    "Now, while keeping the torso stationary, breathe out and lift the barbell to you. Keep the elbows close to the body and only use the forearms to hold the weight. At the top contracted position, squeeze the back muscles and hold for a brief pause.",
+    "Then inhale and slowly lower the barbell back to the starting position.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Bent_Over_Barbell_Row/0.jpg",
+    "Bent_Over_Barbell_Row/1.jpg"
+  ],
+  "id": "Bent_Over_Barbell_Row",
+  "name_ru": "Тяга штанги в наклоне",
+  "instructions_ru": [
+    "Возьмите штангу хватом сверху (ладони вниз), слегка согните колени и наклонитесь вперед, сгибаясь в поясе, сохраняя спину прямой, пока она не станет почти параллельной полу. Совет: Следите за тем, чтобы голова была поднята. Штанга должна висеть прямо перед вами, руки перпендикулярны полу, а туловище - параллельно. Это ваше исходное положение.",
+    "Теперь, удерживая туловище неподвижным, выдохните и подтяните штангу к себе. Держите локти близко к телу и используйте только предплечья, чтобы удерживать вес. В верхней точке сокращения напрягите мышцы спины и задержитесь на короткую паузу.",
+    "Затем вдохните и медленно опустите штангу обратно в исходное положение.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

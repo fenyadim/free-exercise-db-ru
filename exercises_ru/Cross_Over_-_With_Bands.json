@@ -1,0 +1,37 @@
+{
+  "name": "Cross Over - With Bands",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "bands",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "shoulders"
+  ],
+  "instructions": [
+    "Secure an exercise band around a stationary post.",
+    "While facing away from the post, grab the handles on both ends of the band and step forward enough to create tension on the band.",
+    "Raise your arms to the sides, parallel to the floor, perpendicular to your torso (your torso and the arms should resemble the letter \"T\") and with the palms facing forward. Have them extended with a slight bend at the elbows. This will be your starting position.",
+    "While keeping your arms straight, bring them across your chest in a semicircular motion to the front as you exhale and flex your pecs. Hold the contraction for a second.",
+    "Slowly return to the starting position as you inhale.",
+    "Perform for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Cross_Over_-_With_Bands/0.jpg",
+    "Cross_Over_-_With_Bands/1.jpg"
+  ],
+  "id": "Cross_Over_-_With_Bands",
+  "name_ru": "Сведение Рук Перед Собой с Эластичной Лентой",
+  "instructions_ru": [
+    "Закрепите эластичную ленту на неподвижной опоре.",
+    "Встаньте спиной к опоре, возьмитесь за рукоятки на обоих концах ленты и сделайте шаг вперед, чтобы создать натяжение ленты.",
+    "Поднимите руки в стороны, параллельно полу, перпендикулярно туловищу (ваше туловище и руки должны напоминать букву «T»), ладонями вперед. Руки должны быть вытянуты с небольшим сгибом в локтях. Это будет ваше исходное положение.",
+    "Держа руки прямыми, сведите их перед грудью полукруговым движением, выдыхая и напрягая грудные мышцы. Задержите сокращение на секунду.",
+    "Медленно вернитесь в исходное положение, вдыхая.",
+    "Выполните рекомендованное количество повторений."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Recumbent Bike",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "machine",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "instructions": [
+    "To begin, seat yourself on the bike and adjust the seat to your height.",
+    "Select the desired option from the menu. You may have to start pedaling to turn it on. You can use the manual setting, or you can select a program to use. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. The level of resistance can be changed throughout the workout. The handles can be used to monitor your heart rate to help you stay at an appropriate intensity.",
+    "Recumbent bikes offer convenience, cardiovascular benefits, and have less impact than other activities. A 150 lb person will burn about 230 calories cycling at a moderate rate for 30 minutes, compared to 450 calories or more running."
+  ],
+  "category": "cardio",
+  "images": [
+    "Recumbent_Bike/0.jpg",
+    "Recumbent_Bike/1.jpg"
+  ],
+  "id": "Recumbent_Bike",
+  "name_ru": "Велотренажер с упором на спину",
+  "instructions_ru": [
+    "Для начала сядьте на велотренажер и отрегулируйте сиденье по высоте.",
+    "Выберите желаемую опцию в меню. Возможно, вам придется начать вращать педали, чтобы включить его. Вы можете использовать ручной режим или выбрать программу. Как правило, вы можете ввести свой возраст и вес, чтобы оценить количество калорий, сожженных во время тренировки. Уровень сопротивления можно изменять на протяжении всей тренировки. Ручки можно использовать для контроля частоты сердечных сокращений, чтобы помочь вам поддерживать соответствующую интенсивность.",
+    "Велотренажеры с упором на спину предлагают удобство, пользу для сердечно-сосудистой системы и оказывают меньшее воздействие, чем другие виды деятельности. Человек весом 150 фунтов сожжет около 230 калорий, катаясь на велосипеде в умеренном темпе в течение 30 минут, по сравнению с 450 калориями или более при беге."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Jefferson Squats",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower back",
+    "traps"
+  ],
+  "instructions": [
+    "Place a barbell on the floor.",
+    "Stand in the middle of the bar length wise.",
+    "Bend down by bending at the knees and keeping your back straight and grasp the front of the bar with your right hand. Your palm should be in (neutral grip) facing the left side.",
+    "Grasp the rear of the bar with your left hand. The palm of your hand should be in neutral grip alignment (palms facing the right side). Tip: Ensure that your grip is even on the bar. Your torso should be positioned right in the middle of the bar and the distance between your torso and your right hand (which should be at the front) should be the same as the distance between your torso and your left hand (which should be to your back).",
+    "Now stand straight up with the weight. Tip: Your feet should be shoulder width apart and your toes slightly pointed out.",
+    "Squat down by bending at the knees and keeping your back straight until your upper thighs are parallel with the floor. Tip: Keep your back as vertical as possible with the floor and your head up. Also remember to not let your knees go past your toes. Inhale during this portion of the movement.",
+    "Now drive yourself back up to the starting position by pushing with the feet . Tip: Keep the bar hanging at arm's length and your elbows locked with a slight bend. The arms only serve as hooks. Avoid doing any lifting with them. Do the lifting with your thighs; not your arms."
+  ],
+  "category": "strength",
+  "images": [
+    "Jefferson_Squats/0.jpg",
+    "Jefferson_Squats/1.jpg"
+  ],
+  "id": "Jefferson_Squats",
+  "name_ru": "Приседания Джефферсона",
+  "instructions_ru": [
+    "Поместите штангу на пол.",
+    "Встаньте посередине штанги, расположившись вдоль нее.",
+    "Присядьте, сгибая колени и держа спину прямо, и возьмитесь правой рукой за переднюю часть штанги. Ладонь должна быть обращена внутрь (нейтральный хват), в левую сторону.",
+    "Возьмитесь левой рукой за заднюю часть штанги. Ладонь должна быть в нейтральном положении (ладонь обращена в правую сторону). Совет: Убедитесь, что ваш хват равномерный по штанге. Ваш торс должен быть расположен посередине штанги, и расстояние между вашим торсом и правой рукой (которая должна быть спереди) должно быть таким же, как расстояние между вашим торсом и левой рукой (которая должна быть сзади).",
+    "Теперь встаньте прямо с весом. Совет: Ваши ноги должны быть на ширине плеч, а пальцы ног слегка развернуты наружу.",
+    "Присядьте, сгибая колени и держа спину прямо, пока верхняя часть бедер не станет параллельна полу. Совет: Держите спину как можно более вертикально по отношению к полу, а голову - поднятой. Также помните, что колени не должны выходить за пальцы ног. Вдохните во время этой части движения.",
+    "Теперь вернитесь в исходное положение, отталкиваясь ногами от пола. Совет: Держите штангу на вытянутых руках, локти зафиксированы с небольшим сгибом. Руки служат только крюками. Избегайте подъема руками. Поднимайте вес бедрами, а не руками."
+  ]
+}

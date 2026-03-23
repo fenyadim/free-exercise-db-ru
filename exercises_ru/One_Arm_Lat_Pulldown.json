@@ -1,0 +1,33 @@
+{
+  "name": "One Arm Lat Pulldown",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "lats"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "middle back"
+  ],
+  "instructions": [
+    "Select an appropriate weight and adjust the knee pad to help keep you down. Grasp the handle with a pronated grip. This will be your starting position.",
+    "Pull the handle down, squeezing your elbow to your side as you flex the elbow.",
+    "Pause at the bottom of the motion, and then slowly return the handle to the starting position.",
+    "For multiple repetitions, avoid completely returning the weight to keep tension on the muscles being worked."
+  ],
+  "category": "strength",
+  "images": [
+    "One_Arm_Lat_Pulldown/0.jpg",
+    "One_Arm_Lat_Pulldown/1.jpg"
+  ],
+  "id": "One_Arm_Lat_Pulldown",
+  "name_ru": "Тяга верхнего блока одной рукой",
+  "instructions_ru": [
+    "Выберите подходящий вес и отрегулируйте коленный упор, чтобы зафиксировать положение тела. Возьмитесь за рукоять хватом сверху (пронированным хватом). Это будет ваше исходное положение.",
+    "Тяните рукоять вниз, прижимая локоть к боку и сгибая руку в локте.",
+    "Сделайте паузу в нижней точке движения, затем медленно верните рукоять в исходное положение.",
+    "При выполнении нескольких повторений избегайте полного возврата веса, чтобы поддерживать напряжение в целевых мышцах."
+  ]
+}

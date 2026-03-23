@@ -1,0 +1,30 @@
+{
+  "name": "Running, Treadmill",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "machine",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "instructions": [
+    "To begin, step onto the treadmill and select the desired option from the menu. Most treadmills have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
+    "Treadmills offer convenience, cardiovascular benefits, and usually have less impact than running outside. A 150 lb person will burn over 450 calories running 8 miles per hour for 30 minutes. Maintain proper posture as you run, and only hold onto the handles when necessary, such as when dismounting or checking your heart rate."
+  ],
+  "category": "cardio",
+  "images": [
+    "Running_Treadmill/0.jpg",
+    "Running_Treadmill/1.jpg"
+  ],
+  "id": "Running_Treadmill",
+  "name_ru": "Бег на беговой дорожке",
+  "instructions_ru": [
+    "Для начала встаньте на беговую дорожку и выберите желаемую опцию в меню. Большинство беговых дорожек имеют ручной режим, или вы можете выбрать программу для бега. Как правило, вы можете ввести свой возраст и вес, чтобы оценить количество калорий, сожженных во время тренировки. Угол наклона можно регулировать для изменения интенсивности тренировки.",
+    "Беговые дорожки предлагают удобство, пользу для сердечно-сосудистой системы и, как правило, оказывают меньшее воздействие на суставы, чем бег на улице. Человек весом 70 кг сожжет более 450 калорий, бегая со скоростью 13 км/ч в течение 30 минут. Поддерживайте правильную осанку во время бега и держитесь за ручки только при необходимости, например, при сходе с дорожки или проверке пульса."
+  ]
+}

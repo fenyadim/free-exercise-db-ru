@@ -1,0 +1,28 @@
+{
+  "name": "Calf Stretch Elbows Against Wall",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": null,
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Stand facing a wall from a couple feet away.",
+    "Lean against the wall, placing your weight on your forearms.",
+    "Attempt to keep your heels on the ground. Hold for 10-20 seconds. You may move further or closer the wall, making it more or less difficult, respectively."
+  ],
+  "category": "stretching",
+  "images": [
+    "Calf_Stretch_Elbows_Against_Wall/0.jpg",
+    "Calf_Stretch_Elbows_Against_Wall/1.jpg"
+  ],
+  "id": "Calf_Stretch_Elbows_Against_Wall",
+  "name_ru": "Растяжка икроножных мышц с опорой локтями о стену",
+  "instructions_ru": [
+    "Встаньте лицом к стене на расстоянии нескольких футов.",
+    "Обопритесь о стену, перенеся вес тела на предплечья.",
+    "Старайтесь не отрывать пятки от пола. Удерживайте положение в течение 10-20 секунд. Вы можете двигаться дальше или ближе к стене, чтобы увеличить или уменьшить сложность, соответственно."
+  ]
+}

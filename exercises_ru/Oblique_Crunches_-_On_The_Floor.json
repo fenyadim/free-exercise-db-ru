@@ -1,0 +1,32 @@
+{
+  "name": "Oblique Crunches - On The Floor",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "abdominals"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Start out by lying on your right side with your legs lying on top of each other. Make sure your knees are bent a little bit.",
+    "Place your left hand behind your head.",
+    "Once you are in this set position, begin by moving your left elbow up as you would perform a normal crunch except this time the main emphasis is on your obliques.",
+    "Crunch as high as you can, hold the contraction for a second and then slowly drop back down into the starting position.",
+    "Remember to breathe in during the eccentric (lowering) part of the exercise and to breathe out during the concentric (elevation) part of the exercise."
+  ],
+  "category": "strength",
+  "images": [
+    "Oblique_Crunches_-_On_The_Floor/0.jpg",
+    "Oblique_Crunches_-_On_The_Floor/1.jpg"
+  ],
+  "id": "Oblique_Crunches_-_On_The_Floor",
+  "name_ru": "Косые Скручивания на Полу",
+  "instructions_ru": [
+    "Начните, лежа на правом боку, ноги лежат одна на другой. Убедитесь, что колени немного согнуты.",
+    "Поместите левую руку за голову.",
+    "Находясь в этом положении, начните поднимать левый локоть вверх, как при обычном скручивании, но на этот раз основной акцент делается на косые мышцы живота.",
+    "Скрутитесь как можно выше, удержите сокращение на секунду, а затем медленно опуститесь обратно в исходное положение.",
+    "Не забывайте вдыхать во время эксцентрической (опускающей) фазы упражнения и выдыхать во время концентрической (подъема)."
+  ]
+}

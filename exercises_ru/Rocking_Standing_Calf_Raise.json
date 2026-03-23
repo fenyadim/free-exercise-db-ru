@@ -1,0 +1,38 @@
+{
+  "name": "Rocking Standing Calf Raise",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "calves"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack that best matches your height. Once the correct height is chosen and the bar is loaded, step under the bar and place it on the back of your shoulders (slightly below the neck).",
+    "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
+    "Step away from the rack and position your legs using a shoulder width medium stance with the toes slightly pointed out. Keep your head up at all times as looking down will get you off balance. Also maintain a straight back and keep the knees with a slight bend; never locked. This will be your starting position.",
+    "Raise your heels as you breathe out by extending your ankles as high as possible and flexing your calf. Ensure that the knee is kept stationary at all times. There should be no bending (other than the slight initial bend we created during positioning) at any time. Hold the contracted position by a second before you start to go back down.",
+    "Go back slowly to the starting position as you breathe in by lowering your heels as you bend the ankles until calves are stretched.",
+    "Now lift your toes by contracting the tibia muscles in the front of the calves as you breathe out.",
+    "Hold for a second and bring them back down as you breathe in.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Rocking_Standing_Calf_Raise/0.jpg",
+    "Rocking_Standing_Calf_Raise/1.jpg"
+  ],
+  "id": "Rocking_Standing_Calf_Raise",
+  "name_ru": "Подъемы на носки стоя с раскачкой",
+  "instructions_ru": [
+    "В целях безопасности это упражнение лучше всего выполнять в стойке для приседаний. Для начала установите гриф на стойке на высоте, которая лучше всего соответствует вашему росту. Выбрав правильную высоту и загрузив гриф, подшагните под него и поместите его на заднюю часть плеч (чуть ниже шеи).",
+    "Возьмитесь за гриф обеими руками с каждой стороны и снимите его со стойки, сначала оттолкнувшись ногами и одновременно выпрямив туловище.",
+    "Отойдите от стойки и поставьте ноги на ширине плеч, носки слегка развернуты в стороны. Держите голову всегда поднятой, так как взгляд вниз может вывести вас из равновесия. Также держите спину прямой, а колени слегка согнутыми; никогда не блокируйте их. Это будет ваше исходное положение.",
+    "Поднимите пятки на выдохе, максимально вытягивая лодыжки и напрягая икры. Следите за тем, чтобы колено всегда оставалось неподвижным. Не должно быть никаких сгибаний (кроме небольшого начального сгибания, которое мы создали во время позиционирования) в любое время. Удерживайте сокращенное положение в течение секунды, прежде чем начать опускаться вниз.",
+    "Медленно вернитесь в исходное положение, вдыхая, опуская пятки, сгибая лодыжки до тех пор, пока икры не растянутся.",
+    "Теперь поднимите пальцы ног, напрягая мышцы большеберцовой кости в передней части голеней на выдохе.",
+    "Задержитесь на секунду и опустите их обратно, вдыхая.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

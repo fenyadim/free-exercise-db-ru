@@ -1,0 +1,32 @@
+{
+  "name": "Reverse Cable Curl",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "biceps"
+  ],
+  "secondaryMuscles": [
+    "forearms"
+  ],
+  "instructions": [
+    "Stand up with your torso upright while holding a bar attachment that is attached to a low pulley using a pronated (palms down) and shoulder width grip. Make sure also that you keep the elbows close to the torso. This will be your starting position.",
+    "While holding the upper arms stationary, curl the weights while contracting the biceps as you breathe out. Only the forearms should move. Continue the movement until your biceps are fully contracted and the bar is at shoulder level. Hold the contracted position for a second as you squeeze the muscle.",
+    "Slowly begin to bring the bar back to starting position as your breathe in.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Reverse_Cable_Curl/0.jpg",
+    "Reverse_Cable_Curl/1.jpg"
+  ],
+  "id": "Reverse_Cable_Curl",
+  "name_ru": "Обратные сгибания на бицепс с канатной тягой",
+  "instructions_ru": [
+    "Встаньте прямо, держась за рукоять, прикрепленную к нижнему блоку троса, хватом сверху (ладони вниз) на ширине плеч. Убедитесь, что локти находятся близко к корпусу. Это будет ваше исходное положение.",
+    "Удерживая плечи неподвижными, сгибайте руки в локтях, напрягая бицепсы на выдохе. Двигаться должны только предплечья. Продолжайте движение, пока ваши бицепсы полностью не сократятся, а гриф не окажется на уровне плеч. Удерживайте сокращенное положение в течение секунды, напрягая мышцы.",
+    "Медленно начните возвращать гриф в исходное положение, делая вдох.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

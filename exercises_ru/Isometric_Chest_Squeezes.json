@@ -1,0 +1,35 @@
+{
+  "name": "Isometric Chest Squeezes",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "instructions": [
+    "While either seating or standing, bend your arms at a 90-degree angle and place the palms of your hands together in front of your chest. Tip: Your hands should be open with the palms together and fingers facing forward (perpendicular to your torso).",
+    "Push both hands against each other as you contract your chest. Start with slow tension and increase slowly. Keep breathing normally as you execute this contraction.",
+    "Hold for the recommended number of seconds.",
+    "Now release the tension slowly.",
+    "Rest for the recommended amount of time and repeat."
+  ],
+  "category": "plyometrics",
+  "images": [
+    "Isometric_Chest_Squeezes/0.jpg",
+    "Isometric_Chest_Squeezes/1.jpg"
+  ],
+  "id": "Isometric_Chest_Squeezes",
+  "name_ru": "Изометрические Сжатия Груди",
+  "instructions_ru": [
+    "Сидя или стоя, согните руки в локтях под углом 90 градусов и соедините ладони перед грудью. Совет: Ладони должны быть открыты и прижаты друг к другу, пальцы направлены вперед (перпендикулярно туловищу).",
+    "Сжимайте ладони друг против друга, напрягая грудные мышцы. Начните с медленного напряжения и постепенно увеличивайте его. Продолжайте нормально дышать во время выполнения этого сокращения.",
+    "Удерживайте в течение рекомендованного количества секунд.",
+    "Теперь медленно ослабьте напряжение.",
+    "Отдохните рекомендованное количество времени и повторите."
+  ]
+}

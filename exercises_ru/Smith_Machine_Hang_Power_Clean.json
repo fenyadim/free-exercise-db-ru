@@ -1,0 +1,40 @@
+{
+  "name": "Smith Machine Hang Power Clean",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "machine",
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [
+    "glutes",
+    "lower back",
+    "quadriceps",
+    "shoulders",
+    "traps"
+  ],
+  "instructions": [
+    "Position the bar at knee height and load it to an appropriate weight.",
+    "Take a pronated grip on the bar outside of shoulder width and unhook the bar from the machine. Your arms should be fully extended with your head and chest up. Your elbows should be pointed out with your shoulders back and down. Your hips should be back, loading the tension into the hamstrings. This will be your starting position.",
+    "Initate the movement by forcefully extending the hips and knees, accelerating into the bar. Ensure that you keep your arms straight during this part of the motion.",
+    "Upon full extension, rebend the hips and knees to lower your receiving position.",
+    "Allow the arms to flex at this point, rotating the elbows around the bar to receive it on your shoulders.",
+    "Extend through the hips and knees to come to a standing position with the bar racked on your shoulders to complete the movement."
+  ],
+  "category": "strength",
+  "images": [
+    "Smith_Machine_Hang_Power_Clean/0.jpg",
+    "Smith_Machine_Hang_Power_Clean/1.jpg"
+  ],
+  "id": "Smith_Machine_Hang_Power_Clean",
+  "name_ru": "Взятие на грудь в силовой раме Смита из виса",
+  "instructions_ru": [
+    "Установите гриф на уровне колен и загрузите его подходящим весом.",
+    "Возьмитесь за гриф хватом сверху, шире плеч, и отсоедините гриф от рамы. Руки должны быть полностью выпрямлены, голова и грудь подняты. Локти должны быть направлены в стороны, плечи отведены назад и вниз. Отведите бедра назад, перенося напряжение на подколенные сухожилия. Это будет ваше исходное положение.",
+    "Начните движение с мощного разгибания бедер и коленей, ускоряясь вверх. Следите за тем, чтобы руки оставались прямыми на этом этапе движения.",
+    "После полного разгибания снова согните бедра и колени, чтобы занять положение приема.",
+    "Позвольте рукам согнуться в этот момент, вращая локти вокруг грифа, чтобы принять его на плечи.",
+    "Выпрямите бедра и колени, чтобы встать в положение стоя с грифом на плечах, завершая движение."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Crunch - Hands Overhead",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "abdominals"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Lie on the floor with your back flat and knees bent with around a 60-degree angle between the hamstrings and the calves.",
+    "Keep your feet flat on the floor and stretch your arms overhead with your palms crossed. This will be your starting position.",
+    "Curl your upper body forward and bring your shoulder blades just off the floor. At all times, keep your arms aligned with your head, neck and shoulder. Don't move them forward from that position. Exhale as you perform this portion of the movement and hold the contraction for a second.",
+    "Slowly lower down to the starting position as you inhale.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Crunch_-_Hands_Overhead/0.jpg",
+    "Crunch_-_Hands_Overhead/1.jpg"
+  ],
+  "id": "Crunch_-_Hands_Overhead",
+  "name_ru": "Скручивания - руки за головой",
+  "instructions_ru": [
+    "Лягте на пол, плотно прижав спину к полу. Согните ноги в коленях под углом примерно 60 градусов между задней поверхностью бедра и икрами.",
+    "Стопы полностью стоят на полу. Вытяните руки за голову, скрестив ладони. Это будет ваше исходное положение.",
+    "Согните верхнюю часть тела вперед, слегка отрывая лопатки от пола. Всегда держите руки на одной линии с головой, шеей и плечами. Не перемещайте их вперед из этого положения. Выдохните, выполняя эту часть движения, и удерживайте сокращение в течение секунды.",
+    "Медленно опуститесь в исходное положение, вдыхая.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

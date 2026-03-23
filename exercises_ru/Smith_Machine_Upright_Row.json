@@ -1,0 +1,36 @@
+{
+  "name": "Smith Machine Upright Row",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "machine",
+  "primaryMuscles": [
+    "traps"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "middle back",
+    "shoulders"
+  ],
+  "instructions": [
+    "To begin, set the bar on the smith machine to a height that is around the middle of your thighs. Once the correct height is chosen and the bar is loaded, grasp the bar using a pronated (palms forward) grip that is shoulder width apart. You may need some wrist wraps if using a significant amount of weight.",
+    "Lift the barbell up and fully extend your arms with your back straight. There should be a slight bend at the elbows. This is the starting position.",
+    "Use your side shoulders to lift the bar as you exhale. The bar should be close to the body as you move it up. Continue to lift it until it nearly touches your chin. Tip: Your elbows should drive the motion. As you lift the bar, your elbows should always be higher than your forearms. Also, keep your torso stationary and pause for a second at the top of the movement.",
+    "Lower the bar back down slowly to the starting position. Inhale as you perform this portion of the movement.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Smith_Machine_Upright_Row/0.jpg",
+    "Smith_Machine_Upright_Row/1.jpg"
+  ],
+  "id": "Smith_Machine_Upright_Row",
+  "name_ru": "Тяга штанги к подбородку в Смите",
+  "instructions_ru": [
+    "Для начала установите гриф в машине Смита на высоте примерно середины бедер. Выбрав правильную высоту и загрузив гриф, возьмитесь за него хватом сверху (ладони вперед) на ширине плеч. Если вы используете значительный вес, вам могут понадобиться кистевые бинты.",
+    "Поднимите штангу и полностью выпрямите руки, держа спину прямо. В локтях должен быть небольшой изгиб. Это исходное положение.",
+    "Используйте боковые дельты, чтобы поднять штангу вверх на выдохе. Штанга должна двигаться близко к телу. Продолжайте поднимать ее, пока она почти не коснется подбородка. Совет: Движение должно исходить от локтей. Поднимая штангу, локти всегда должны быть выше предплечий. Также держите корпус неподвижным и сделайте секундную паузу в верхней точке движения.",
+    "Медленно опустите штангу обратно в исходное положение. Вдохните, выполняя эту часть движения.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

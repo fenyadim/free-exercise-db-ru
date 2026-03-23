@@ -1,0 +1,41 @@
+{
+  "name": "Atlas Stones",
+  "force": "pull",
+  "level": "expert",
+  "mechanic": "compound",
+  "equipment": "other",
+  "primaryMuscles": [
+    "lower back"
+  ],
+  "secondaryMuscles": [
+    "abdominals",
+    "adductors",
+    "biceps",
+    "calves",
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "middle back",
+    "quadriceps",
+    "traps"
+  ],
+  "instructions": [
+    "Begin with the atlas stone between your feet. Bend at the hips to wrap your arms vertically around the Atlas Stone, attempting to get your fingers underneath the stone. Many stones will have a small flat portion on the bottom, which will make the stone easier to hold.",
+    "Pulling the stone into your torso, drive through the back half of your feet to pull the stone from the ground.",
+    "As the stone passes the knees, lap it by sitting backward, pulling the stone on top of your thighs.",
+    "Sit low, getting the stone high onto your chest as you change your grip to reach over the stone. Stand, driving through with your hips. Close distance to the loading platform, and lean back, extending the hips to get the stone as high as possible."
+  ],
+  "category": "strongman",
+  "images": [
+    "Atlas_Stones/0.jpg",
+    "Atlas_Stones/1.jpg"
+  ],
+  "id": "Atlas_Stones",
+  "name_ru": "Подъем камней Атласа",
+  "instructions_ru": [
+    "Начните с камня Атласа между вашими ногами. Наклонитесь в бедрах, чтобы обхватить камень Атласа руками по вертикали, стараясь подвести пальцы под камень. У многих камней есть небольшая плоская часть внизу, что облегчает удержание камня.",
+    "Притяните камень к корпусу, оттолкнитесь задней частью стоп, чтобы оторвать камень от земли.",
+    "Когда камень пройдет колени, положите его на бедра, садясь назад и подтягивая камень на верхнюю часть бедер.",
+    "Присядьте пониже, поднимая камень высоко на грудь, меняя хват, чтобы дотянуться до верхней части камня. Встаньте, толкаясь бедрами. Сократите расстояние до платформы для загрузки и отклонитесь назад, выпрямляя бедра, чтобы поднять камень как можно выше."
+  ]
+}

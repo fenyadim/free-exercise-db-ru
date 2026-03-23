@@ -1,0 +1,28 @@
+{
+  "name": "Groin and Back Stretch",
+  "force": "static",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": null,
+  "primaryMuscles": [
+    "adductors"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Sit on the floor with your knees bent and feet together.",
+    "Interlock your fingers behind your head. This will be your starting position.",
+    "Curl downwards, bringing your elbows to the inside of your thighs. After a brief pause, return to the starting position with your head up and your back straight. Repeat for 10-20 repetitions."
+  ],
+  "category": "stretching",
+  "images": [
+    "Groin_and_Back_Stretch/0.jpg",
+    "Groin_and_Back_Stretch/1.jpg"
+  ],
+  "id": "Groin_and_Back_Stretch",
+  "name_ru": "Растяжка для приводящих мышц и спины",
+  "instructions_ru": [
+    "Сядьте на пол, согнув колени и соединив стопы вместе.",
+    "Сцепите пальцы за головой. Это будет ваше исходное положение.",
+    "Скрутитесь вниз, подводя локти к внутренней стороне бедер. После короткой паузы вернитесь в исходное положение, держа голову поднятой, а спину прямой. Повторите 10-20 раз."
+  ]
+}

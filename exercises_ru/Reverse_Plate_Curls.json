@@ -1,0 +1,34 @@
+{
+  "name": "Reverse Plate Curls",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "other",
+  "primaryMuscles": [
+    "biceps"
+  ],
+  "secondaryMuscles": [
+    "forearms"
+  ],
+  "instructions": [
+    "Start by standing straight with a weighted plate held by both hands and arms fully extended. Use a pronated grip (palms facing down) and make sure your fingers grab the rough side of the plate while your thumb grabs the smooth side. Note: For the best results, grab the weighted plate at an 11:00 and 1:00 o'clock position.",
+    "Your feet should be shoulder width apart from each other and the weighted plate should be near the groin area. This is the starting position.",
+    "Slowly lift the plate up while keeping the elbows in and the upper arms stationary until your biceps and forearms touch while exhaling. The plate should be evenly aligned with your torso at this point.",
+    "Feel the contraction for a second and begin to lower the weight back down to the starting position while inhaling",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Reverse_Plate_Curls/0.jpg",
+    "Reverse_Plate_Curls/1.jpg"
+  ],
+  "id": "Reverse_Plate_Curls",
+  "name_ru": "Обратные сгибания с диском",
+  "instructions_ru": [
+    "Встаньте прямо, держа диск обеими руками на полностью вытянутых руках. Используйте пронированный хват (ладони вниз) и убедитесь, что пальцы захватывают шероховатую сторону диска, а большой палец - гладкую сторону. Примечание: для достижения наилучших результатов держите диск в положении 11:00 и 13:00.",
+    "Ноги должны быть на ширине плеч, а диск должен находиться в области паха. Это исходное положение.",
+    "Медленно поднимайте диск, держа локти прижатыми к телу и неподвижными плечами, пока бицепсы и предплечья не соприкоснутся, выдыхая. В этот момент диск должен быть ровно выровнен с вашим торсом.",
+    "Почувствуйте сокращение в течение секунды и начните опускать вес обратно в исходное положение, вдыхая.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

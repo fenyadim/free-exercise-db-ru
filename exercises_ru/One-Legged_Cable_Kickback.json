@@ -1,0 +1,36 @@
+{
+  "name": "One-Legged Cable Kickback",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "isolation",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "glutes"
+  ],
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "instructions": [
+    "Hook a leather ankle cuff to a low cable pulley and then attach the cuff to your ankle.",
+    "Face the weight stack from a distance of about two feet, grasping the steel frame for support.",
+    "While keeping your knees and hips bent slightly and your abs tight, contract your glutes to slowly \"kick\" the working leg back in a semicircular arc as high as it will comfortably go as you breathe out. Tip: At full extension, squeeze your glutes for a second in order to achieve a peak contraction.",
+    "Now slowly bring your working leg forward, resisting the pull of the cable until you reach the starting position.",
+    "Repeat for the recommended amount of repetitions.",
+    "Switch legs and repeat the movement for the other side."
+  ],
+  "category": "strength",
+  "images": [
+    "One-Legged_Cable_Kickback/0.jpg",
+    "One-Legged_Cable_Kickback/1.jpg"
+  ],
+  "id": "One-Legged_Cable_Kickback",
+  "name_ru": "Махи ногой назад с нижним блоком стоя на одной ноге",
+  "instructions_ru": [
+    "Прикрепите кожаную манжету к тросу нижнего блока, затем закрепите манжету на лодыжке.",
+    "Встаньте лицом к весовому стеку на расстоянии около 60 см, держась за раму тренажера для поддержки.",
+    "Слегка согнув колени и бедра, и напрягая пресс, напрягите ягодичные мышцы, чтобы медленно отвести рабочую ногу назад по дуге так высоко, как это будет комфортно, выдыхая. Совет: В точке максимального разгибания сожмите ягодичные мышцы на секунду, чтобы достичь пикового сокращения.",
+    "Теперь медленно верните рабочую ногу вперед, сопротивляясь натяжению троса, пока не вернетесь в исходное положение.",
+    "Повторите рекомендованное количество повторений.",
+    "Поменяйте ноги и повторите движение для другой стороны."
+  ]
+}

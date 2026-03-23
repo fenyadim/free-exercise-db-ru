@@ -1,0 +1,34 @@
+{
+  "name": "Decline Oblique Crunch",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "abdominals"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Secure your legs at the end of the decline bench and slowly lay down on the bench.",
+    "Raise your upper body off the bench until your torso is about 35-45 degrees if measured from the floor.",
+    "Put one hand beside your head and the other on your thigh. This will be your starting position.",
+    "Raise your upper body slowly from the starting position while turning your torso to the left. Continue crunching up as you exhale until your right elbow touches your left knee. Hold this contracted position for a second. Tip: Focus on keeping your abs tight and keeping the movement slow and controlled.",
+    "Lower your body back down slowly to the starting position as you inhale.",
+    "After completing one set on the right for the recommended amount of repetitions, switch to your left side. Tip: Focus on really twisting your torso and feeling the contraction when you are in the up position."
+  ],
+  "category": "strength",
+  "images": [
+    "Decline_Oblique_Crunch/0.jpg",
+    "Decline_Oblique_Crunch/1.jpg"
+  ],
+  "id": "Decline_Oblique_Crunch",
+  "name_ru": "Наклонные скручивания на наклонной скамье",
+  "instructions_ru": [
+    "Надежно зафиксируйте ноги в конце наклонной скамьи и медленно лягте на скамью.",
+    "Поднимите верхнюю часть тела от скамьи, пока ваш торс не будет находиться примерно под углом 35-45 градусов по отношению к полу.",
+    "Положите одну руку возле головы, а другую на бедро. Это будет ваше исходное положение.",
+    "Медленно поднимите верхнюю часть тела из исходного положения, поворачивая торс влево. Продолжайте скручивание вверх на выдохе, пока ваш правый локоть не коснется левого колена. Задержитесь в этом сокращенном положении на секунду. Совет: Сосредоточьтесь на том, чтобы держать пресс напряженным и выполнять движение медленно и контролируемо.",
+    "Медленно опустите тело обратно в исходное положение, делая вдох.",
+    "После выполнения одного подхода на правую сторону с рекомендованным количеством повторений, переключитесь на левую сторону. Совет: Сосредоточьтесь на том, чтобы действительно скручивать торс и чувствовать сокращение, когда вы находитесь в верхнем положении."
+  ]
+}

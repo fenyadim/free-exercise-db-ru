@@ -1,0 +1,36 @@
+{
+  "name": "Box Squat",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "adductors",
+    "calves",
+    "glutes",
+    "hamstrings",
+    "lower back"
+  ],
+  "instructions": [
+    "The box squat allows you to squat to desired depth and develop explosive strength in the squat movement. Begin in a power rack with a box at the appropriate height behind you. Typically, you would aim for a box height that brings you to a parallel squat, but you can train higher or lower if desired.",
+    "Begin by stepping under the bar and placing it across the back of the shoulders. Squeeze your shoulder blades together and rotate your elbows forward, attempting to bend the bar across your shoulders. Remove the bar from the rack, creating a tight arch in your lower back, and step back into position. Place your feet wider for more emphasis on the back, glutes, adductors, and hamstrings, or closer together for more quad development. Keep your head facing forward.",
+    "With your back, shoulders, and core tight, push your knees and butt out and you begin your descent. Sit back with your hips until you are seated on the box. Ideally, your shins should be perpendicular to the ground. Pause when you reach the box, and relax the hip flexors. Never bounce off of a box.",
+    "Keeping the weight on your heels and pushing your feet and knees out, drive upward off of the box as you lead the movement with your head. Continue upward, maintaining tightness head to toe."
+  ],
+  "category": "powerlifting",
+  "images": [
+    "Box_Squat/0.jpg",
+    "Box_Squat/1.jpg"
+  ],
+  "id": "Box_Squat",
+  "name_ru": "Приседания на ящик",
+  "instructions_ru": [
+    "Приседания на ящик позволяют приседать на желаемую глубину и развивать взрывную силу в приседаниях. Начните в силовой раме с ящиком подходящей высоты позади вас. Как правило, высота ящика должна соответствовать параллельному приседанию, но при желании вы можете тренироваться выше или ниже.",
+    "Начните с того, что зайдите под гриф и поместите его на верхнюю часть спины. Сведите лопатки вместе и поверните локти вперед, пытаясь согнуть гриф на плечах. Снимите гриф со стоек, создавая плотную дугу в пояснице, и сделайте шаг назад в исходное положение. Поставьте ноги шире, чтобы больше акцентировать внимание на спине, ягодичных мышцах, приводящих мышцах и подколенных сухожилиях, или ближе друг к другу для большей проработки квадрицепсов. Держите голову прямо.",
+    "Держа спину, плечи и корпус в напряжении, вытолкните колени и ягодицы назад, начиная опускание. Садитесь тазом назад, пока не сядете на ящик. В идеале ваши голени должны быть перпендикулярны земле. Сделайте паузу, когда достигнете ящика, и расслабьте сгибатели бедра. Никогда не отталкивайтесь от ящика.",
+    "Удерживая вес на пятках и выталкивая ступни и колени наружу, сделайте мощный толчок вверх с ящика, начиная движение головой. Продолжайте движение вверх, сохраняя напряжение от головы до пят."
+  ]
+}

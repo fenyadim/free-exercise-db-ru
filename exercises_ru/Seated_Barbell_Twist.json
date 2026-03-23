@@ -1,0 +1,34 @@
+{
+  "name": "Seated Barbell Twist",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "abdominals"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Start out by sitting at the end of a flat bench with a barbell placed on top of your thighs. Your feet should be shoulder width apart from each other.",
+    "Grip the bar with your palms facing down and make sure your hands are wider than shoulder width apart from each other. Begin to lift the barbell up over your head until your arms are fully extended.",
+    "Now lower the barbell behind your head until it is resting along the base of your neck. This is the starting position.",
+    "While keeping your feet and head stationary, move your waist from side to side so that your oblique muscles feel the contraction. Only move from side to side as far as your waist will allow you to go. Stretching or moving too far can cause an injury to occur. Tip: Use a slow and controlled motion.",
+    "Remember to breathe out while twisting your body to the side and in when moving back to the starting position.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Seated_Barbell_Twist/0.jpg",
+    "Seated_Barbell_Twist/1.jpg"
+  ],
+  "id": "Seated_Barbell_Twist",
+  "name_ru": "Скручивания с грифом сидя",
+  "instructions_ru": [
+    "Начните, сидя на краю горизонтальной скамьи, гриф штанги лежит на ваших бедрах. Ноги на ширине плеч.",
+    "Возьмитесь за гриф хватом сверху, руки шире плеч. Поднимите штангу над головой, полностью выпрямив руки.",
+    "Опустите штангу за голову, чтобы она лежала на основании шеи. Это исходное положение.",
+    "Удерживая ноги и голову неподвижными, поворачивайте корпус из стороны в сторону, чтобы почувствовать сокращение косых мышц живота. Поворачивайтесь настолько, насколько позволяет ваша талия. Чрезмерное растяжение или движение может привести к травме. Совет: используйте медленные и контролируемые движения.",
+    "Не забывайте выдыхать при повороте корпуса в сторону и вдыхать при возвращении в исходное положение.",
+    "Повторите рекомендованное количество раз."
+  ]
+}

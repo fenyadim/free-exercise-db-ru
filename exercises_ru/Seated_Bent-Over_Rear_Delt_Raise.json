@@ -1,0 +1,34 @@
+{
+  "name": "Seated Bent-Over Rear Delt Raise",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "isolation",
+  "equipment": "dumbbell",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Place a couple of dumbbells looking forward in front of a flat bench.",
+    "Sit on the end of the bench with your legs together and the dumbbells behind your calves.",
+    "Bend at the waist while keeping the back straight in order to pick up the dumbbells. The palms of your hands should be facing each other as you pick them. This will be your starting position.",
+    "Keeping your torso forward and stationary, and the arms slightly bent at the elbows, lift the dumbbells straight to the side until both arms are parallel to the floor. Exhale as you lift the weights. (Note: avoid swinging the torso or bringing the arms back as opposed to the side.)",
+    "After a one second contraction at the top, slowly lower the dumbbells back to the starting position.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Seated_Bent-Over_Rear_Delt_Raise/0.jpg",
+    "Seated_Bent-Over_Rear_Delt_Raise/1.jpg"
+  ],
+  "id": "Seated_Bent-Over_Rear_Delt_Raise",
+  "name_ru": "Подъемы гантелей в наклоне сидя для задних дельт",
+  "instructions_ru": [
+    "Поместите пару гантелей перед собой на полу перед скамьей.",
+    "Сядьте на край скамьи, ноги вместе, гантели за икрами.",
+    "Наклонитесь в поясе, держа спину прямо, чтобы поднять гантели. Ладони должны быть обращены друг к другу. Это будет ваше исходное положение.",
+    "Держите корпус наклоненным вперед и неподвижным, руки слегка согнуты в локтях. Поднимайте гантели в стороны, пока обе руки не станут параллельны полу. Выдохните при подъеме веса. (Примечание: избегайте раскачивания туловища или отведения рук назад, а не в стороны.)",
+    "После секундного сокращения в верхней точке медленно опустите гантели в исходное положение.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

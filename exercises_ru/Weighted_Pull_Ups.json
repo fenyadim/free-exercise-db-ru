@@ -1,0 +1,33 @@
+{
+  "name": "Weighted Pull Ups",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "other",
+  "primaryMuscles": [
+    "lats"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "middle back"
+  ],
+  "instructions": [
+    "Attach a weight to a dip belt and secure it around your waist. Grab the pull-up bar with the palms of your hands facing forward. For a medium grip, your hands should be spaced at shoulder width. Both arms should be extended in front of you holding the bar at the chosen grip.",
+    "You'll want to bring your torso back about 30 degrees while creating a curvature in your lower back and sticking your chest out. This will be your starting position.",
+    "Now, exhale and pull your torso up until your head is above your hands. Concentrate on squeezing yourshoulder blades back and down as you reach the top contracted position.",
+    "After a brief moment at the top contracted position, inhale and slowly lower your torso back to the starting position with your arms extended and your lats fully stretched."
+  ],
+  "category": "strength",
+  "images": [
+    "Weighted_Pull_Ups/0.jpg",
+    "Weighted_Pull_Ups/1.jpg"
+  ],
+  "id": "Weighted_Pull_Ups",
+  "name_ru": "Подтягивания с отягощением",
+  "instructions_ru": [
+    "Прикрепите вес к поясу для отягощений и закрепите его на талии. Возьмитесь за перекладину для подтягиваний хватом сверху, ладони смотрят вперед. Для среднего хвата руки должны быть расположены на ширине плеч. Обе руки должны быть вытянуты перед собой, удерживая перекладину выбранным хватом.",
+    "Наклоните корпус назад примерно на 30 градусов, создавая изгиб в пояснице и выпячивая грудь. Это будет ваше исходное положение.",
+    "Теперь выдохните и подтяните корпус вверх, пока ваша голова не окажется выше рук. Сосредоточьтесь на сведении лопаток вниз и назад, когда достигнете верхнего сокращенного положения.",
+    "После короткой паузы в верхнем сокращенном положении, вдохните и медленно опустите корпус обратно в исходное положение, вытянув руки и полностью растянув широчайшие мышцы спины."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Dumbbell Lying Supination",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "isolation",
+  "equipment": "dumbbell",
+  "primaryMuscles": [
+    "forearms"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Lie sideways on a flat bench with one arm holding a dumbbell and the other hand on top of the bench folded so that you can rest your head on it.",
+    "Bend the elbows of the arm holding the dumbbell so that it creates a 90-degree angle between the upper arm and the forearm.",
+    "Now raise the upper arm so that the forearm is parallel to the floor and perpendicular to your torso (Tip: So the forearm will be directly in front of you). The upper arm will be stationary by your torso and should be parallel to the floor (aligned with your torso at all times). This will be your starting position.",
+    "As you breathe out, externally rotate your forearm so that the dumbbell is lifted up in a semicircle motion as you maintain the 90 degree angle bend between the upper arms and the forearm. You will continue this external rotation until the forearm is perpendicular to the floor and the torso pointing towards the ceiling. At this point you will hold the contraction for a second.",
+    "As you breathe in, slowly go back to the starting position.",
+    "Repeat for the recommended amount of repetitions and then switch to the other arm."
+  ],
+  "category": "strength",
+  "images": [
+    "Dumbbell_Lying_Supination/0.jpg",
+    "Dumbbell_Lying_Supination/1.jpg"
+  ],
+  "id": "Dumbbell_Lying_Supination",
+  "name_ru": "Супинация с гантелью лежа на боку",
+  "instructions_ru": [
+    "Лягте боком на горизонтальную скамью, держа в одной руке гантель, а другую руку положите на скамью так, чтобы на нее можно было опереться головой.",
+    "Согните руку с гантелью в локте так, чтобы между плечом и предплечьем образовался угол в 90 градусов.",
+    "Поднимите плечо так, чтобы предплечье было параллельно полу и перпендикулярно вашему корпусу (Совет: предплечье должно быть прямо перед вами). Плечо остается неподвижным вдоль корпуса и должно быть параллельно полу (всегда на одной линии с корпусом). Это будет ваше исходное положение.",
+    "На выдохе вращайте предплечье наружу, поднимая гантель полукруговым движением, сохраняя угол в 90 градусов между плечом и предплечьем. Продолжайте это вращение до тех пор, пока предплечье не станет перпендикулярно полу и не будет направлено в потолок. Задержитесь в этом положении на секунду.",
+    "На вдохе медленно вернитесь в исходное положение.",
+    "Повторите рекомендованное количество повторений, затем переключитесь на другую руку."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Tate Press",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "isolation",
+  "equipment": "dumbbell",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [
+    "chest",
+    "shoulders"
+  ],
+  "instructions": [
+    "Lie down on a flat bench with a dumbbell in each hand on top of your thighs. The palms of your hand will be facing each other.",
+    "By using your thighs to help you get the dumbbells up, clean the dumbbells one arm at a time so that you can hold them in front of you at shoulder width. Note: when holding the dumbbells in front of you, make sure your arms are wider than shoulder width apart from each other using a pronated (palms forward) grip. Allow your elbows to point out. This is your starting position.",
+    "Keeping the upper arms stationary, slowly move the dumbbells in and down in a semi circular motion until they touch the upper chest while inhaling. Keep full control of the dumbbells at all times and do not move the upper arms nor rest the dumbbells on the chest.",
+    "As you breathe out, move the dumbbells up using your triceps and the same semi-circular motion but in reverse. Attempt to keep the dumbbells together as they move up. Lock your arms in the contracted position, hold for a second and then start coming down again slowly again. Tip: It should take at least twice as long to go down than to come up.",
+    "Repeat the movement for the prescribed amount of repetitions of your training program."
+  ],
+  "category": "strength",
+  "images": [
+    "Tate_Press/0.jpg",
+    "Tate_Press/1.jpg"
+  ],
+  "id": "Tate_Press",
+  "name_ru": "Жим Тейта",
+  "instructions_ru": [
+    "Лягте на горизонтальную скамью, держа в каждой руке по гантели, расположенных на ваших бедрах. Ладони должны быть обращены друг к другу.",
+    "Используя бедра, чтобы поднять гантели, поочередно поднимите их, чтобы удерживать перед собой на ширине плеч. Примечание: удерживая гантели перед собой, убедитесь, что ваши руки расположены шире плеч, используя пронированный хват (ладонями вперед). Локти должны быть направлены в стороны. Это ваше исходное положение.",
+    "Удерживая плечи неподвижными, медленно опускайте гантели по полукруглой траектории вниз, пока они не коснутся верхней части груди, одновременно вдыхая. Полностью контролируйте гантели и не двигайте плечами и не кладите гантели на грудь.",
+    "Выдыхая, поднимите гантели вверх, используя трицепсы, по той же полукруглой траектории, но в обратном направлении. Старайтесь держать гантели вместе во время подъема. Зафиксируйте руки в сокращенном положении, задержитесь на секунду, а затем снова медленно начинайте опускать.",
+    "Повторите движение предписанное количество повторений в вашей тренировочной программе."
+  ]
+}

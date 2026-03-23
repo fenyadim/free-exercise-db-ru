@@ -1,0 +1,36 @@
+{
+  "name": "Suspended Split Squat",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "other",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "abductors",
+    "adductors",
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "instructions": [
+    "Suspend your straps so the handles are 18-30 inches from the floor.",
+    "Facing away from the setup, place your rear foot into the handle behind you. Keep your head looking forward and your chest up, with your knee slightly bent. This will be your starting position.",
+    "Descend by flexing the knee and hips, lowering yourself to the ground. Keep your weight on the heel of your foot and maintain your posture throughout the exercise.",
+    "At the bottom of the movement, reverse the motion, extending through the hip and knee to return to the starting position."
+  ],
+  "category": "strength",
+  "images": [
+    "Suspended_Split_Squat/0.jpg",
+    "Suspended_Split_Squat/1.jpg"
+  ],
+  "id": "Suspended_Split_Squat",
+  "name_ru": "Выпад назад с подвешенной ногой",
+  "instructions_ru": [
+    "Отрегулируйте длину строп так, чтобы рукоятки находились на высоте 45-75 см от пола.",
+    "Встаньте спиной к точке крепления, поместите заднюю ногу в рукоятку за собой. Держите голову прямо, грудь расправленной, колено слегка согнутым. Это будет ваше исходное положение.",
+    "Опуститесь вниз, сгибая колено и тазобедренный сустав, пока не почувствуете растяжение. Перенесите вес тела на пятку опорной ноги и сохраняйте правильную осанку на протяжении всего упражнения.",
+    "В нижней точке движения, измените направление движения, разгибая бедро и колено, чтобы вернуться в исходное положение."
+  ]
+}

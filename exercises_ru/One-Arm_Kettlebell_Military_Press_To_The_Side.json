@@ -1,0 +1,30 @@
+{
+  "name": "One-Arm Kettlebell Military Press To The Side",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "kettlebells",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "triceps"
+  ],
+  "instructions": [
+    "Clean a kettlebell to your shoulder. Clean the kettlebell to your shoulder by extending through the legs and hips as you pull the kettlebell towards your shoulder. Rotate your wrist as you do so, so that the palm faces inward. This will be your starting position.",
+    "Look at the kettlebell and press it up and out until it is locked out overhead.",
+    "Lower the kettlebell back to your shoulder under control and repeat. Make sure to contract your lat, butt, and stomach forcefully for added stability and strength."
+  ],
+  "category": "strength",
+  "images": [
+    "One-Arm_Kettlebell_Military_Press_To_The_Side/0.jpg",
+    "One-Arm_Kettlebell_Military_Press_To_The_Side/1.jpg"
+  ],
+  "id": "One-Arm_Kettlebell_Military_Press_To_The_Side",
+  "name_ru": "Жим гири одной рукой в сторону",
+  "instructions_ru": [
+    "Поднимите гирю на плечо. Сделайте это, выпрямляя ноги и бедра, одновременно подтягивая гирю к плечу. В процессе поверните запястье так, чтобы ладонь была направлена внутрь. Это будет ваше исходное положение.",
+    "Смотрите на гирю и выжмите ее вверх и в сторону до полного выпрямления руки над головой.",
+    "Подконтрольно опустите гирю обратно на плечо и повторите. Обязательно напрягайте широчайшие мышцы спины, ягодицы и пресс для дополнительной стабильности и силы."
+  ]
+}

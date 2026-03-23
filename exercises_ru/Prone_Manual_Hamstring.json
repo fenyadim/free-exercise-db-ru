@@ -1,0 +1,28 @@
+{
+  "name": "Prone Manual Hamstring",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": null,
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "You will need a partner for this exercise. Lay face down with your legs straight. Your assistant will place their hand on your heel.",
+    "To begin, flex the knee to curl your leg up. Your partner should provide resistance, starting light and increasing the pressure as the movement is completed. Communicate with your partner to monitor appropriate resistance levels.",
+    "Pause at the top, returning the leg to the starting position as your partner provides resistance going the other direction."
+  ],
+  "category": "strength",
+  "images": [
+    "Prone_Manual_Hamstring/0.jpg",
+    "Prone_Manual_Hamstring/1.jpg"
+  ],
+  "id": "Prone_Manual_Hamstring",
+  "name_ru": "Сгибание бедра лежа с ручным сопротивлением",
+  "instructions_ru": [
+    "Для выполнения этого упражнения вам понадобится партнер. Лягте на живот, ноги прямые. Ваш партнер должен положить руку на вашу пятку.",
+    "Чтобы начать, согните колено, поднимая ногу вверх. Ваш партнер должен оказывать сопротивление, начиная с легкого и увеличивая давление по мере завершения движения. Общайтесь с партнером, чтобы контролировать подходящий уровень сопротивления.",
+    "Сделайте паузу в верхней точке, возвращая ногу в исходное положение, в то время как ваш партнер оказывает сопротивление в обратном направлении."
+  ]
+}

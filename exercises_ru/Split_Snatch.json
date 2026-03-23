@@ -1,0 +1,44 @@
+{
+  "name": "Split Snatch",
+  "force": "pull",
+  "level": "expert",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lower back",
+    "quadriceps",
+    "shoulders",
+    "traps",
+    "triceps"
+  ],
+  "instructions": [
+    "Begin with a loaded barbell on the floor. The bar should be close to or touching the shins, and a wide grip should be taken on the bar. The feet should be directly below the hips, with the feet turned out as needed. Lower the hips, with the chest up and the head looking forward. The shoulders should be just in front of the bar. This will be the starting position.",
+    "Begin the first pull by driving through the front of the heels, raising the bar from the ground. The back angle should stay the same until the bar passes the knees.",
+    "Transition into the second pull by extending through the hips knees and ankles, driving the bar up as quickly as possible. The bar should be close to the body. At peak extension, shrug the shoulders and allow the elbows to flex to the side.",
+    "As you move your feet into the receiving position, forcefully pull yourself below the bar as you elevate the bar overhead. The feet should move forcefully to a split position, one foot forward one foot back. Receive the bar with your body as low as possible and the arms fully extended overhead.",
+    "Keeping the bar aligned over the front of the heels, your head and chest up, drive through heels of the feet to move to a standing position, bringing your feet together.",
+    "Carefully return the weight to floor."
+  ],
+  "category": "olympic weightlifting",
+  "images": [
+    "Split_Snatch/0.jpg",
+    "Split_Snatch/1.jpg"
+  ],
+  "id": "Split_Snatch",
+  "name_ru": "Рывок в ножницы",
+  "instructions_ru": [
+    "Начните с нагруженной штанги на полу. Штанга должна находиться близко к голеням или касаться их, возьмитесь за гриф широким хватом. Ноги должны быть прямо под бедрами, при необходимости разверните стопы наружу. Опустите бедра, грудь вверх, взгляд вперед. Плечи должны быть чуть впереди штанги. Это будет исходное положение.",
+    "Начните первую тягу, отталкиваясь от пола передней частью пяток, поднимая штангу с земли. Угол наклона спины должен оставаться неизменным до тех пор, пока штанга не пройдет колени.",
+    "Перейдите ко второй тяге, выпрямляясь в тазобедренных, коленных и голеностопных суставах, поднимая штангу вверх как можно быстрее. Штанга должна находиться близко к телу. В пиковой точке выпрямления пожмите плечами и позвольте локтям согнуться в стороны.",
+    "Перемещая ноги в положение приема, энергично подтянитесь под штангу, поднимая ее над головой. Ноги должны резко переместиться в положение ножниц, одна нога впереди, другая сзади. Примите штангу в максимально низком положении, руки полностью выпрямлены над головой.",
+    "Удерживая штангу над передней частью пяток, голову и грудь вверх, оттолкнитесь пятками от пола, чтобы перейти в положение стоя, сводя ноги вместе.",
+    "Осторожно верните вес на пол."
+  ]
+}

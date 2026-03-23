@@ -1,0 +1,36 @@
+{
+  "name": "Seated Cable Rows",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "middle back"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "lats",
+    "shoulders"
+  ],
+  "instructions": [
+    "For this exercise you will need access to a low pulley row machine with a V-bar. Note: The V-bar will enable you to have a neutral grip where the palms of your hands face each other. To get into the starting position, first sit down on the machine and place your feet on the front platform or crossbar provided making sure that your knees are slightly bent and not locked.",
+    "Lean over as you keep the natural alignment of your back and grab the V-bar handles.",
+    "With your arms extended pull back until your torso is at a 90-degree angle from your legs. Your back should be slightly arched and your chest should be sticking out. You should be feeling a nice stretch on your lats as you hold the bar in front of you. This is the starting position of the exercise.",
+    "Keeping the torso stationary, pull the handles back towards your torso while keeping the arms close to it until you touch the abdominals. Breathe out as you perform that movement. At that point you should be squeezing your back muscles hard. Hold that contraction for a second and slowly go back to the original position while breathing in.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Seated_Cable_Rows/0.jpg",
+    "Seated_Cable_Rows/1.jpg"
+  ],
+  "id": "Seated_Cable_Rows",
+  "name_ru": "Тяга сидя в тросовом тренажере",
+  "instructions_ru": [
+    "Для этого упражнения вам понадобится тренажер для тяги с нижним блоком и V-образная рукоятка. Примечание: V-образная рукоятка позволит вам использовать нейтральный хват, при котором ладони рук обращены друг к другу. Чтобы занять исходное положение, сядьте на тренажер и поставьте ноги на переднюю платформу или перекладину, убедившись, что ваши колени слегка согнуты, а не заблокированы.",
+    "Наклонитесь вперед, сохраняя естественное положение спины, и возьмитесь за V-образную рукоятку.",
+    "Вытянув руки, тяните рукоятку назад, пока ваш корпус не окажется под углом 90 градусов к ногам. Ваша спина должна быть слегка выгнута, а грудь выставлена вперед. Вы должны почувствовать приятное растяжение широчайших мышц, удерживая рукоятку перед собой. Это исходное положение упражнения.",
+    "Удерживая корпус неподвижным, тяните рукоятку к корпусу, держа руки близко к нему, пока не коснетесь живота. Выдохните, выполняя это движение. В этот момент вы должны сильно сжать мышцы спины. Удерживайте это сокращение в течение секунды и медленно вернитесь в исходное положение, вдыхая.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

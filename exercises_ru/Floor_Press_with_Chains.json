@@ -1,0 +1,33 @@
+{
+  "name": "Floor Press with Chains",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [
+    "chest",
+    "shoulders"
+  ],
+  "instructions": [
+    "Adjust the j-hooks so they are at the appropriate height to rack the bar. For this exercise, drape the chains directly over the end of the bar, trying to keep the ends away from the plates.",
+    "Begin lying on the floor with your head near the end of a power rack. Keeping your shoulder blades pulled together, pull the bar off of the hooks.",
+    "Lower the bar towards the bottom of your chest or upper stomach, squeezing the bar and attempting to pull it apart as you do so. Ensure that you tuck your elbows throughout the movement. Lower the bar until your upper arm contacts the ground and pause, preventing any slamming or bouncing of the weight.",
+    "Press the bar back up as fast as you can, keeping the bar, your wrists, and elbows in line as you do so."
+  ],
+  "category": "powerlifting",
+  "images": [
+    "Floor_Press_with_Chains/0.jpg",
+    "Floor_Press_with_Chains/1.jpg"
+  ],
+  "id": "Floor_Press_with_Chains",
+  "name_ru": "Жим штанги лёжа на полу с цепями",
+  "instructions_ru": [
+    "Отрегулируйте J-образные крюки так, чтобы они находились на нужной высоте для установки штанги. Для этого упражнения накиньте цепи прямо на концы штанги, стараясь держать концы подальше от дисков.",
+    "Начните, лежа на полу головой возле стоек силовой рамы. Сведите лопатки вместе и снимите штангу с крюков.",
+    "Опустите штангу к нижней части груди или верхней части живота, сжимая гриф и пытаясь разорвать его на части. Следите за тем, чтобы локти были прижаты к корпусу на протяжении всего движения. Опустите штангу до тех пор, пока плечо не коснется земли, и сделайте паузу, не допуская ударов или отскоков веса.",
+    "Выжмите штангу обратно вверх как можно быстрее, удерживая штангу, запястья и локти на одной линии."
+  ]
+}

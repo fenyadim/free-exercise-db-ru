@@ -1,0 +1,32 @@
+{
+  "name": "Stairmaster",
+  "force": null,
+  "level": "intermediate",
+  "mechanic": null,
+  "equipment": "machine",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "instructions": [
+    "To begin, step onto the stairmaster and select the desired option from the menu. You can choose a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise.",
+    "Pump your legs up and down in an established rhythm, driving the pedals down but not all the way to the floor. It is recommended that you maintain your grip on the handles so that you don't fall. The handles can be used to monitor your heart rate to help you stay at an appropriate intensity.",
+    "Stairmasters offer convenience, cardiovascular benefits, and usually have less impact than running outside. They are typically much harder than other cardio equipment. A 150 lb person will typically burn over 300 calories in 30 minutes, compared to about 175 calories walking."
+  ],
+  "category": "cardio",
+  "images": [
+    "Stairmaster/0.jpg",
+    "Stairmaster/1.jpg"
+  ],
+  "id": "Stairmaster",
+  "name_ru": "Степпер",
+  "instructions_ru": [
+    "Для начала встаньте на степпер и выберите желаемую опцию в меню. Вы можете выбрать ручной режим или запустить программу. Обычно можно ввести свой возраст и вес, чтобы оценить количество сожженных калорий во время тренировки.",
+    "Поднимайте и опускайте ноги в установленном ритме, нажимая на педали, но не до конца. Рекомендуется держаться за ручки, чтобы не упасть. Ручки можно использовать для контроля частоты сердечных сокращений, чтобы помочь вам поддерживать соответствующую интенсивность.",
+    "Степперы предлагают удобство, пользу для сердечно-сосудистой системы и, как правило, оказывают меньшее воздействие, чем бег на улице. Они обычно намного сложнее, чем другое кардио-оборудование. Человек весом 150 фунтов обычно сжигает более 300 калорий за 30 минут, по сравнению с примерно 175 калориями при ходьбе."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Seated Dumbbell Press",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "dumbbell",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "triceps"
+  ],
+  "instructions": [
+    "Grab a couple of dumbbells and sit on a military press bench or a utility bench that has a back support on it as you place the dumbbells upright on top of your thighs.",
+    "Clean the dumbbells up one at a time by using your thighs to bring the dumbbells up to shoulder height at each side.",
+    "Rotate the wrists so that the palms of your hands are facing forward. This is your starting position.",
+    "As you exhale, push the dumbbells up until they touch at the top.",
+    "After a second pause, slowly come down back to the starting position as you inhale.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Seated_Dumbbell_Press/0.jpg",
+    "Seated_Dumbbell_Press/1.jpg"
+  ],
+  "id": "Seated_Dumbbell_Press",
+  "name_ru": "Жим гантелей сидя",
+  "instructions_ru": [
+    "Возьмите пару гантелей и сядьте на скамью для жима или универсальную скамью со спинкой, поставив гантели вертикально на бедра.",
+    "Поднимите гантели по очереди, помогая себе бёдрами, чтобы поднять гантели до уровня плеч с каждой стороны.",
+    "Разверните запястья так, чтобы ладони смотрели вперед. Это ваше исходное положение.",
+    "На выдохе выжмите гантели вверх до касания в верхней точке.",
+    "После секундной паузы медленно вернитесь в исходное положение на вдохе.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

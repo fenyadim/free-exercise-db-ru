@@ -1,0 +1,28 @@
+{
+  "name": "Crucifix",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "other",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "forearms"
+  ],
+  "instructions": [
+    "In the crucifix, you statically hold weights out to the side for time. While the event can be practiced using dumbbells, it is best to practice with one of the various implements used, such as axes and hammers, as it feels different.",
+    "Begin standing, and raise your arms out to the side holding the implements. Your arms should be parallel to the ground. In competition, judges or sensors are used to let you know when you break parallel. Hold for as long as you can. Typically, the weights should be heavy enough that you fail in 30-60 seconds."
+  ],
+  "category": "strongman",
+  "images": [
+    "Crucifix/0.jpg",
+    "Crucifix/1.jpg"
+  ],
+  "id": "Crucifix",
+  "name_ru": "Удержание распятия",
+  "instructions_ru": [
+    "В упражнении «распятие» вы статически удерживаете вес в стороны на время. Хотя это упражнение можно выполнять с гантелями, лучше всего практиковаться с различными используемыми инструментами, такими как топоры и молоты, так как ощущения отличаются.",
+    "Начните стоя и поднимите руки в стороны, удерживая инструменты. Ваши руки должны быть параллельны земле. На соревнованиях судьи или датчики используются, чтобы сообщить вам, когда вы перестанете держать руки параллельно. Удерживайте как можно дольше. Обычно веса должны быть достаточно тяжелыми, чтобы вы не смогли удержать их в течение 30-60 секунд."
+  ]
+}

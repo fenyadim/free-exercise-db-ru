@@ -1,0 +1,29 @@
+{
+  "name": "Clean Shrug",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "traps"
+  ],
+  "secondaryMuscles": [
+    "forearms",
+    "shoulders"
+  ],
+  "instructions": [
+    "Begin with a shoulder width, double overhand or hook grip, with the bar hanging at the mid thigh position. Your back should be straight and inclined slightly forward.",
+    "Shrug your shoulders towards your ears. While this exercise can usually by loaded with heavier weight than a clean, avoid overloading to the point that the execution slows down."
+  ],
+  "category": "olympic weightlifting",
+  "images": [
+    "Clean_Shrug/0.jpg",
+    "Clean_Shrug/1.jpg"
+  ],
+  "id": "Clean_Shrug",
+  "name_ru": "Подъём на плечи с пола и шраги",
+  "instructions_ru": [
+    "Встаньте, поставив ноги на ширине плеч. Возьмитесь за гриф хватом сверху или замком на ширине плеч. Штанга должна висеть на середине бедра. Спина должна быть прямой и слегка наклонена вперед.",
+    "Поднимите плечи к ушам. Хотя это упражнение обычно можно выполнять с большим весом, чем подъем на грудь, избегайте перегрузки до такой степени, чтобы замедлить выполнение."
+  ]
+}

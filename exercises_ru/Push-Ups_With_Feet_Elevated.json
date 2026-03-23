@@ -1,0 +1,35 @@
+{
+  "name": "Push-Ups With Feet Elevated",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "instructions": [
+    "Lie on the floor face down and place your hands about 36 inches apart from each other holding your torso up at arms length.",
+    "Place your toes on top of a flat bench. This will allow your body to be elevated. Note: The higher the elevation of the flat bench, the higher the resistance of the exercise is.",
+    "Lower yourself until your chest almost touches the floor as you inhale.",
+    "Using your pectoral muscles, press your upper body back up to the starting position and squeeze your chest. Breathe out as you perform this step.",
+    "After a second pause at the contracted position, repeat the movement for the prescribed amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Push-Ups_With_Feet_Elevated/0.jpg",
+    "Push-Ups_With_Feet_Elevated/1.jpg"
+  ],
+  "id": "Push-Ups_With_Feet_Elevated",
+  "name_ru": "Отжимания с ногами на возвышении",
+  "instructions_ru": [
+    "Примите положение лежа на полу лицом вниз, руки на ширине примерно 90 см, удерживая корпус на вытянутых руках.",
+    "Поместите носки ног на скамью. Это позволит поднять ваше тело. Примечание: чем выше скамья, тем выше сопротивление в упражнении.",
+    "Опуститесь вниз, пока грудь почти не коснется пола, делая вдох.",
+    "Используя грудные мышцы, выжмите тело обратно в исходное положение и напрягите грудь. Выдохните, выполняя этот шаг.",
+    "После секундной паузы в сокращенном положении повторите движение предписанное количество раз."
+  ]
+}

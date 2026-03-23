@@ -1,0 +1,30 @@
+{
+  "name": "Speed Band Overhead Triceps",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "bands",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "For this exercise anchor a band to the ground. We used an incline bench and anchored the band to the base, standing over the bench. Alternatively, this could be performed standing on the band.",
+    "To begin, pull the band behind your head, holding it with a pronated grip and your elbows up. This will be your starting position.",
+    "To perform the movement, extend through the elbow to to straighten your arms, ensuring that you keep your upper arm in place.",
+    "Pause, and then return to the starting position."
+  ],
+  "category": "strength",
+  "images": [
+    "Speed_Band_Overhead_Triceps/0.jpg",
+    "Speed_Band_Overhead_Triceps/1.jpg"
+  ],
+  "id": "Speed_Band_Overhead_Triceps",
+  "name_ru": "Разгибания на трицепс с эластичной лентой над головой",
+  "instructions_ru": [
+    "Для этого упражнения закрепите эластичную ленту на полу. Мы использовали наклонную скамью и закрепили ленту у основания, стоя над скамьей. В качестве альтернативы, это можно выполнять, стоя на ленте.",
+    "Чтобы начать, заведите ленту за голову, удерживая ее хватом сверху (пронированным хватом) и подняв локти вверх. Это будет ваше исходное положение.",
+    "Чтобы выполнить движение, выпрямите руки в локтях, убедившись, что плечи остаются на месте.",
+    "Сделайте паузу, а затем вернитесь в исходное положение."
+  ]
+}

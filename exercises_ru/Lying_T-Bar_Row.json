@@ -1,0 +1,37 @@
+{
+  "name": "Lying T-Bar Row",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "machine",
+  "primaryMuscles": [
+    "middle back"
+  ],
+  "secondaryMuscles": [
+    "biceps",
+    "lats"
+  ],
+  "instructions": [
+    "Load up the T-bar Row Machine with the desired weight and adjust the leg height so that your upper chest is at the top of the pad. Tip: In some machines all you can do is stand on the appropriate step that allows you to be at a height that has the upper chest at the top of the pad.",
+    "Lay face down on the pad and grab the handles. You can either use a palms down, palms up, or palms in position depending on what part of your back you want to emphasize.",
+    "Lift the bar off the rack and extend your arms in front of you. This will be your starting position.",
+    "As you exhale slowly pull the weight up and squeeze your back at the top of the movement. Tip: Keep the upper arms as close to the torso as possible throughout the movement in order to better engage the back muscles. Also, do not lift your body off of the pad at any time and refrain from using the biceps to lift the weight.",
+    "After a second contraction at the top of the movement, as you inhale, slowly go back down to the starting position.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Lying_T-Bar_Row/0.jpg",
+    "Lying_T-Bar_Row/1.jpg"
+  ],
+  "id": "Lying_T-Bar_Row",
+  "name_ru": "Тяга Т-грифа лёжа",
+  "instructions_ru": [
+    "Загрузите тренажер для тяги Т-грифа желаемым весом и отрегулируйте высоту упора для ног так, чтобы верхняя часть груди находилась на верхнем крае подушки. Совет: в некоторых тренажерах можно только встать на подходящую ступеньку, чтобы верхняя часть груди находилась на верхнем крае подушки.",
+    "Лягте лицом вниз на подушку и возьмитесь за рукоятки. Вы можете использовать хват ладонями вниз, ладонями вверх или ладонями внутрь, в зависимости от того, какую часть спины вы хотите проработать.",
+    "Снимите гриф со стойки и вытяните руки перед собой. Это будет ваше исходное положение.",
+    "Медленно тяните вес вверх на выдохе, сводя лопатки в верхней точке движения. Совет: держите плечи как можно ближе к корпусу на протяжении всего движения, чтобы лучше задействовать мышцы спины. Также не отрывайте тело от подушки и не используйте бицепсы для подъема веса.",
+    "После секундного сокращения в верхней точке движения, медленно вернитесь в исходное положение на вдохе.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Front Squats With Two Kettlebells",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "kettlebells",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes"
+  ],
+  "instructions": [
+    "Clean two kettlebells to your shoulders. Clean the kettlebells to your shoulders by extending through the legs and hips as you pull the kettlebells towards your shoulders. Rotate your wrists as you do so.",
+    "Looking straight ahead at all times, squat as low as you can and pause at the bottom. As you squat down, push your knees out. You should squat between your legs, keeping an upright torso, with your head and chest up.",
+    "Rise back up by driving through your heels and repeat."
+  ],
+  "category": "strength",
+  "images": [
+    "Front_Squats_With_Two_Kettlebells/0.jpg",
+    "Front_Squats_With_Two_Kettlebells/1.jpg"
+  ],
+  "id": "Front_Squats_With_Two_Kettlebells",
+  "name_ru": "Фронтальные приседания с двумя гирями",
+  "instructions_ru": [
+    "Поднимите две гири на плечи. Сделайте это, выпрямляя ноги и бедра, одновременно подтягивая гири к плечам. В процессе вращайте запястьями.",
+    "Смотря прямо перед собой, присядьте как можно ниже и задержитесь в нижней точке. Во время приседания разводите колени в стороны. Вы должны приседать между ног, сохраняя вертикальное положение корпуса, с поднятой головой и грудью.",
+    "Поднимитесь обратно, отталкиваясь пятками от пола, и повторите."
+  ]
+}

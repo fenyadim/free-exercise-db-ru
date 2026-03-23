@@ -1,0 +1,32 @@
+{
+  "name": "Scissor Kick",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "abdominals"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "To begin, lie down with your back pressed against the floor or on an exercise mat (optional). Your arms should be fully extended to the sides with your palms facing down. Note: The arms should be stationary the entire time.",
+    "With a slight bend at the knees, lift your legs up so that your heels are about 6 inches off the ground. This is the starting position.",
+    "Now lift your left leg up to about a 45 degree angle while your right leg is lowered until the heel is about 2-3 inches from the ground.",
+    "Switch movements by raising your right leg up and lowering your left leg. Remember to breathe while performing this exercise.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "stretching",
+  "images": [
+    "Scissor_Kick/0.jpg",
+    "Scissor_Kick/1.jpg"
+  ],
+  "id": "Scissor_Kick",
+  "name_ru": "Ножницы",
+  "instructions_ru": [
+    "Для начала лягте на спину, плотно прижавшись к полу или на гимнастический коврик (по желанию). Руки должны быть полностью вытянуты в стороны ладонями вниз. Примечание: руки должны оставаться неподвижными в течение всего упражнения.",
+    "Слегка согнув колени, поднимите ноги так, чтобы пятки находились примерно в 15 см от пола. Это исходное положение.",
+    "Теперь поднимите левую ногу примерно на 45 градусов, одновременно опуская правую ногу до тех пор, пока пятка не окажется примерно в 5-8 см от пола.",
+    "Смените движение, подняв правую ногу и опустив левую. Не забывайте дышать во время выполнения этого упражнения.",
+    "Повторите рекомендованное количество раз."
+  ]
+}

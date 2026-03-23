@@ -1,0 +1,30 @@
+{
+  "name": "Lying Leg Curls",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "machine",
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Adjust the machine lever to fit your height and lie face down on the leg curl machine with the pad of the lever on the back of your legs (just a few inches under the calves). Tip: Preferably use a leg curl machine that is angled as opposed to flat since an angled position is more favorable for hamstrings recruitment.",
+    "Keeping the torso flat on the bench, ensure your legs are fully stretched and grab the side handles of the machine. Position your toes straight (or you can also use any of the other two stances described on the foot positioning section). This will be your starting position.",
+    "As you exhale, curl your legs up as far as possible without lifting the upper legs from the pad. Once you hit the fully contracted position, hold it for a second.",
+    "As you inhale, bring the legs back to the initial position. Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Lying_Leg_Curls/0.jpg",
+    "Lying_Leg_Curls/1.jpg"
+  ],
+  "id": "Lying_Leg_Curls",
+  "name_ru": "Сгибание ног в тренажере лежа",
+  "instructions_ru": [
+    "Отрегулируйте рычаг тренажера в соответствии с вашим ростом и лягте лицом вниз на тренажер для сгибания ног, расположив валик рычага на задней поверхности ног (на несколько сантиметров ниже икр). Совет: предпочтительно использовать тренажер для сгибания ног, который расположен под углом, а не плоский, так как наклонное положение более благоприятно для вовлечения подколенных сухожилий.",
+    "Удерживая туловище ровно на скамье, убедитесь, что ваши ноги полностью вытянуты, и возьмитесь за боковые ручки тренажера. Расположите пальцы ног прямо (или вы также можете использовать любую из двух других позиций, описанных в разделе о положении стоп). Это будет ваше исходное положение.",
+    "На выдохе согните ноги как можно выше, не отрывая верхнюю часть ног от валика. Как только вы достигнете полностью сокращенного положения, удерживайте его в течение секунды.",
+    "На вдохе верните ноги в исходное положение. Повторите рекомендованное количество повторений."
+  ]
+}

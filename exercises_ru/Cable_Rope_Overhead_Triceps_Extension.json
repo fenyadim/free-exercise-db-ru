@@ -1,0 +1,32 @@
+{
+  "name": "Cable Rope Overhead Triceps Extension",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Attach a rope to the bottom pulley of the pulley machine.",
+    "Grasping the rope with both hands, extend your arms with your hands directly above your head using a neutral grip (palms facing each other). Your elbows should be in close to your head and the arms should be perpendicular to the floor with the knuckles aimed at the ceiling. This will be your starting position.",
+    "Slowly lower the rope behind your head as you hold the upper arms stationary. Inhale as you perform this movement and pause when your triceps are fully stretched.",
+    "Return to the starting position by flexing your triceps as you breathe out.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Cable_Rope_Overhead_Triceps_Extension/0.jpg",
+    "Cable_Rope_Overhead_Triceps_Extension/1.jpg"
+  ],
+  "id": "Cable_Rope_Overhead_Triceps_Extension",
+  "name_ru": "Разгибание рук на трицепс с канатной рукоятью над головой в кроссовере",
+  "instructions_ru": [
+    "Прикрепите канатную рукоять к нижнему блоку кроссовера.",
+    "Возьмитесь за канат обеими руками, вытяните руки над головой, используя нейтральный хват (ладони обращены друг к другу). Ваши локти должны быть близко к голове, а руки перпендикулярны полу, костяшки пальцев направлены в потолок. Это будет ваше исходное положение.",
+    "Медленно опустите канат за голову, удерживая плечи неподвижными. Вдохните, выполняя это движение, и сделайте паузу, когда ваши трицепсы будут полностью растянуты.",
+    "Вернитесь в исходное положение, напрягая трицепсы на выдохе.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

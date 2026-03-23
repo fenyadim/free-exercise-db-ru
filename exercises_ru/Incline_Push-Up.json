@@ -1,0 +1,31 @@
+{
+  "name": "Incline Push-Up",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "shoulders",
+    "triceps"
+  ],
+  "instructions": [
+    "Stand facing bench or sturdy elevated platform. Place hands on edge of bench or platform, slightly wider than shoulder width.",
+    "Position forefoot back from bench or platform with arms and body straight. Arms should be perpendicular to body. Keeping body straight, lower chest to edge of box or platform by bending arms.",
+    "Push body up until arms are extended. Repeat."
+  ],
+  "category": "strength",
+  "images": [
+    "Incline_Push-Up/0.jpg",
+    "Incline_Push-Up/1.jpg"
+  ],
+  "id": "Incline_Push-Up",
+  "name_ru": "Отжимания от скамьи под наклоном",
+  "instructions_ru": [
+    "Встаньте лицом к скамье или устойчивой возвышенной платформе. Поместите руки на край скамьи или платформы, немного шире ширины плеч.",
+    "Расположите ноги так, чтобы тело и руки были прямыми. Руки должны быть перпендикулярны телу. Держа тело прямо, опустите грудь к краю скамьи или платформы, сгибая руки.",
+    "Поднимите тело вверх, пока руки не будут полностью выпрямлены. Повторите."
+  ]
+}

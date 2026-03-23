@@ -1,0 +1,30 @@
+{
+  "name": "Tricep Dumbbell Kickback",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "dumbbell",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Start with a dumbbell in each hand and your palms facing your torso. Keep your back straight with a slight bend in the knees and bend forward at the waist. Your torso should be almost parallel to the floor. Make sure to keep your head up. Your upper arms should be close to your torso and parallel to the floor. Your forearms should be pointed towards the floor as you hold the weights. There should be a 90-degree angle formed between your forearm and upper arm. This is your starting position.",
+    "Now, while keeping your upper arms stationary, exhale and use your triceps to lift the weights until the arm is fully extended. Focus on moving the forearm.",
+    "After a brief pause at the top contraction, inhale and slowly lower the dumbbells back down to the starting position.",
+    "Repeat the movement for the prescribed amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Tricep_Dumbbell_Kickback/0.jpg",
+    "Tricep_Dumbbell_Kickback/1.jpg"
+  ],
+  "id": "Tricep_Dumbbell_Kickback",
+  "name_ru": "Разгибание руки с гантелью в наклоне на трицепс",
+  "instructions_ru": [
+    "Возьмите по гантели в каждую руку, ладони обращены к корпусу. Держите спину прямо, слегка согните колени и наклонитесь вперед в талии. Ваш корпус должен быть почти параллелен полу. Следите за тем, чтобы голова была поднята. Ваши плечи должны быть прижаты к корпусу и параллельны полу. Предплечья должны быть направлены к полу, когда вы держите вес. Между предплечьем и плечом должен быть угол 90 градусов. Это ваше исходное положение.",
+    "Теперь, удерживая плечи неподвижными, выдохните и используйте трицепс, чтобы поднять вес, пока рука полностью не выпрямится. Сосредоточьтесь на движении предплечья.",
+    "После короткой паузы в верхней точке, вдохните и медленно опустите гантели обратно в исходное положение.",
+    "Повторите движение предписанное количество раз."
+  ]
+}

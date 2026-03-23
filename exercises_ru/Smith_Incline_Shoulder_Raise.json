@@ -1,0 +1,36 @@
+{
+  "name": "Smith Incline Shoulder Raise",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "chest"
+  ],
+  "instructions": [
+    "Place an incline bench underneath the smith machine. Place the barbell at a height that you can reach when lying down and your arms are almost fully extended. Once the weight you need is selected, lie down on the incline bench and make sure your shoulders are aligned right under the barbell.",
+    "Using a shoulder width pronated (palms forward) grip, lift the bar from the rack and hold it straight over you with a slight bend at the elbows. This will be your starting position.",
+    "As you breathe out, lift the bar up until your arms are fully extended. Note: The contraction should be felt around the shoulders.",
+    "After a second pause, bring the bar back down to the starting position as you breathe in.",
+    "Repeat the movement for the prescribed amount of repetitions.",
+    "When you are done, place the bar back in the rack."
+  ],
+  "category": "strength",
+  "images": [
+    "Smith_Incline_Shoulder_Raise/0.jpg",
+    "Smith_Incline_Shoulder_Raise/1.jpg"
+  ],
+  "id": "Smith_Incline_Shoulder_Raise",
+  "name_ru": "Подъемы штанги перед собой на наклонной скамье в Смите",
+  "instructions_ru": [
+    "Установите наклонную скамью под тренажер Смита. Установите гриф на такой высоте, чтобы вы могли дотянуться до него лежа, когда ваши руки почти полностью вытянуты. Выбрав нужный вес, лягте на наклонную скамью и убедитесь, что ваши плечи находятся прямо под грифом.",
+    "Используя хват сверху (ладони вперед) шириной с плечи, снимите гриф со стоек и удерживайте его прямо над собой, слегка согнув локти. Это будет ваше исходное положение.",
+    "На выдохе поднимите гриф вверх, пока ваши руки полностью не выпрямятся. Примечание: Сокращение должно ощущаться в области плеч.",
+    "После секундной паузы верните гриф в исходное положение на вдохе.",
+    "Повторите движение предписанное количество раз.",
+    "Когда закончите, верните гриф на стойки."
+  ]
+}

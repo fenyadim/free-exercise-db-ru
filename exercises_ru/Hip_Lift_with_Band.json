@@ -1,0 +1,33 @@
+{
+  "name": "Hip Lift with Band",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "bands",
+  "primaryMuscles": [
+    "glutes"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "hamstrings"
+  ],
+  "instructions": [
+    "After choosing a suitable band, lay down in the middle of the rack, after securing the band on either side of you. If your rack doesn't have pegs, the band can be secured using heavy dumbbells or similar objects, just ensure they won't move.",
+    "Adjust your position so that the band is directly over your hips. Bend your knees and place your feet flat on the floor. Your hands can be on the floor or holding the band in position.",
+    "Keeping your shoulders on the ground, drive through your heels to raise your hips, pushing into the band as high as you can.",
+    "Pause at the top of the motion, and return to the starting position."
+  ],
+  "category": "powerlifting",
+  "images": [
+    "Hip_Lift_with_Band/0.jpg",
+    "Hip_Lift_with_Band/1.jpg"
+  ],
+  "id": "Hip_Lift_with_Band",
+  "name_ru": "Подъем Бедер с Лентой",
+  "instructions_ru": [
+    "Выбрав подходящую ленту, лягте посередине силовой рамы, предварительно закрепив ленту с обеих сторон. Если в вашей раме нет колышков, ленту можно закрепить с помощью тяжелых гантелей или подобных предметов, убедитесь, что они не сдвинутся.",
+    "Отрегулируйте положение так, чтобы лента находилась прямо над бедрами. Согните колени и поставьте ступни ровно на пол. Руки могут лежать на полу или удерживать ленту на месте.",
+    "Упираясь плечами в пол, оттолкнитесь пятками, чтобы поднять бедра, максимально выталкивая их вверх, преодолевая сопротивление ленты.",
+    "Задержитесь в верхней точке движения и вернитесь в исходное положение."
+  ]
+}

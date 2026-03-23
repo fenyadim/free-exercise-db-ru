@@ -1,0 +1,33 @@
+{
+  "name": "Elevated Back Lunge",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "instructions": [
+    "Position a bar onto a rack at shoulder height loaded to an appropriate weight. Place a short, raised platform behind you.",
+    "Rack the bar onto your upper back, keeping your back arched and tight. Step onto your raised platform with both feet. This will be your starting position.",
+    "Begin by stepping backwards with one leg. Descend by flexing your hips and knees until your knee touches the floor.",
+    "Pause, and extend through the hips and knees to rise up, returning all the way to the starting position before alternating."
+  ],
+  "category": "strength",
+  "images": [
+    "Elevated_Back_Lunge/0.jpg",
+    "Elevated_Back_Lunge/1.jpg"
+  ],
+  "id": "Elevated_Back_Lunge",
+  "name_ru": "Выпад Назад с Возвышением",
+  "instructions_ru": [
+    "Установите штангу на стойку на уровне плеч, загрузив ее подходящим весом. Поместите короткую, приподнятую платформу позади себя.",
+    "Поместите штангу на верхнюю часть спины, сохраняя спину выгнутой и напряженной. Встаньте обеими ногами на приподнятую платформу. Это будет ваше исходное положение.",
+    "Начните с шага назад одной ногой. Опуститесь, сгибая бедра и колени, пока ваше колено не коснется пола.",
+    "Сделайте паузу и выпрямитесь в тазобедренных и коленных суставах, чтобы подняться, полностью вернувшись в исходное положение, прежде чем чередовать ноги."
+  ]
+}

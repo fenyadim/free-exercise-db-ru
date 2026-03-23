@@ -1,0 +1,34 @@
+{
+  "name": "Dumbbell Alternate Bicep Curl",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "dumbbell",
+  "primaryMuscles": [
+    "biceps"
+  ],
+  "secondaryMuscles": [
+    "forearms"
+  ],
+  "instructions": [
+    "Stand (torso upright) with a dumbbell in each hand held at arms length. The elbows should be close to the torso and the palms of your hand should be facing your thighs.",
+    "While holding the upper arm stationary, curl the right weight as you rotate the palm of the hands until they are facing forward. At this point continue contracting the biceps as you breathe out until your biceps is fully contracted and the dumbbells are at shoulder level. Hold the contracted position for a second as you squeeze the biceps. Tip: Only the forearms should move.",
+    "Slowly begin to bring the dumbbell back to the starting position as your breathe in. Tip: Remember to twist the palms back to the starting position (facing your thighs) as you come down.",
+    "Repeat the movement with the left hand. This equals one repetition.",
+    "Continue alternating in this manner for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Dumbbell_Alternate_Bicep_Curl/0.jpg",
+    "Dumbbell_Alternate_Bicep_Curl/1.jpg"
+  ],
+  "id": "Dumbbell_Alternate_Bicep_Curl",
+  "name_ru": "Подъем гантелей на бицепс поочередно",
+  "instructions_ru": [
+    "Встаньте прямо, держа по гантели в каждой руке на вытянутых руках. Локти должны быть прижаты к корпусу, ладони должны быть обращены к бедрам.",
+    "Удерживая плечо неподвижным, согните правую руку, одновременно поворачивая ладонь руки так, чтобы она была обращена вперед. В этот момент продолжайте сокращать бицепс на выдохе, пока бицепс полностью не сократится, а гантель не окажется на уровне плеча. Задержитесь в сокращенном положении на секунду, напрягая бицепс. Совет: двигаться должны только предплечья.",
+    "Медленно начните возвращать гантель в исходное положение, вдыхая. Совет: не забудьте повернуть ладони обратно в исходное положение (лицом к бедрам) при опускании.",
+    "Повторите движение левой рукой. Это составляет одно повторение.",
+    "Продолжайте чередовать таким образом рекомендованное количество повторений."
+  ]
+}

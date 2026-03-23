@@ -1,0 +1,179 @@
+# free-exercise-db-ru
+
+A Russian-language fork of [free-exercise-db](https://github.com/yuhonas/free-exercise-db) — an open collection of exercise data enriched with Russian translations and served via a Go REST API.
+
+---
+
+## Data format
+
+Each exercise JSON keeps all original fields and adds two new ones:
+
+```json
+{
+  "id": "Alternate_Incline_Dumbbell_Curl",
+  "name": "Alternate Incline Dumbbell Curl",
+  "name_ru": "Попеременный подъём гантелей на наклонной скамье",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "dumbbell",
+  "primaryMuscles": ["biceps"],
+  "secondaryMuscles": ["forearms"],
+  "instructions": [
+    "Sit down on an incline bench with a dumbbell in each hand..."
+  ],
+  "instructions_ru": [
+    "Сядьте на наклонную скамью, держа по гантели в каждой руке..."
+  ],
+  "category": "strength",
+  "images": ["Alternate_Incline_Dumbbell_Curl/0.jpg"]
+}
+```
+
+---
+
+## Quickstart
+
+### 1. Clone the original exercise data
+
+```bash
+git clone https://github.com/yuhonas/free-exercise-db.git
+cp -r free-exercise-db/exercises free-exercise-db-ru/exercises
+```
+
+### 2. Translate exercises to Russian
+
+```bash
+cd free-exercise-db-ru/translator
+
+pip install -r requirements.txt
+
+export OPENROUTER_API_KEY=sk-or-...
+
+# Translate all exercises (default model: google/gemini-flash-1.5)
+python translate.py --exercises-dir ../exercises --output-dir ../exercises_ru
+
+# Resume an interrupted run
+python translate.py --exercises-dir ../exercises --output-dir ../exercises_ru --skip-existing
+
+# Test with 10 files first
+python translate.py --exercises-dir ../exercises --output-dir ../exercises_ru --limit 10
+
+# Use a different model
+python translate.py --model mistralai/mistral-7b-instruct --skip-existing
+```
+
+### 3. Run the API
+
+**With Docker Compose (recommended):**
+
+```bash
+cd free-exercise-db-ru
+docker compose up --build
+```
+
+**Without Docker (Go 1.22+ required):**
+
+```bash
+cd free-exercise-db-ru/api
+go run ./cmd/server
+```
+
+The API will be available at `http://localhost:8080`.
+
+---
+
+## API reference
+
+### Health check
+
+| Method | Path      | Description                          |
+|--------|-----------|--------------------------------------|
+| GET    | `/health` | Returns `{"status":"ok","exercises":N}` |
+
+### Exercises
+
+| Method | Path               | Description                     |
+|--------|--------------------|---------------------------------|
+| GET    | `/exercises`       | List exercises (with filters)   |
+| GET    | `/exercises/{id}`  | Single exercise by ID           |
+
+#### Query parameters for `GET /exercises`
+
+| Param       | Description                                              | Example      |
+|-------------|----------------------------------------------------------|--------------|
+| `muscle`    | Filter by primaryMuscle (partial, case-insensitive)      | `biceps`     |
+| `level`     | Filter by level (exact, case-insensitive)                | `beginner`   |
+| `category`  | Filter by category (exact, case-insensitive)             | `strength`   |
+| `equipment` | Filter by equipment (exact, case-insensitive)            | `dumbbell`   |
+| `search`    | Search in `name` + `name_ru` (case-insensitive)          | `жим`        |
+| `lang`      | `ru` — Russian fields only; `en` — English only; omit — both | `ru`    |
+
+The `lang` param also works on `GET /exercises/{id}`.
+
+### Meta endpoints
+
+| Method | Path               | Description                        |
+|--------|--------------------|------------------------------------|
+| GET    | `/meta/muscles`    | All unique `primaryMuscles` values |
+| GET    | `/meta/levels`     | All unique `level` values          |
+| GET    | `/meta/categories` | All unique `category` values       |
+| GET    | `/meta/equipment`  | All unique `equipment` values      |
+
+#### Example requests
+
+```bash
+# All beginner dumbbell exercises in Russian
+curl "http://localhost:8080/exercises?level=beginner&equipment=dumbbell&lang=ru"
+
+# Search in Russian
+curl "http://localhost:8080/exercises?search=бицепс"
+
+# Single exercise, English only
+curl "http://localhost:8080/exercises/Alternate_Incline_Dumbbell_Curl?lang=en"
+
+# Available muscle groups
+curl "http://localhost:8080/meta/muscles"
+```
+
+---
+
+## Environment variables
+
+| Variable        | Default          | Description                              |
+|-----------------|------------------|------------------------------------------|
+| `PORT`          | `8080`           | HTTP port the server listens on          |
+| `EXERCISES_DIR` | `./exercises_ru` | Directory containing translated JSON files |
+| `OPENROUTER_API_KEY` | *(required)* | OpenRouter API key (translator only)    |
+
+---
+
+## Project structure
+
+```
+free-exercise-db-ru/
+├── exercises/          # Original JSONs (copied from free-exercise-db)
+├── exercises_ru/       # Translated JSONs (generated by script)
+├── translator/
+│   ├── translate.py    # Translation script
+│   └── requirements.txt
+├── api/
+│   ├── cmd/server/
+│   │   └── main.go
+│   ├── internal/
+│   │   ├── models/exercise.go
+│   │   ├── storage/store.go
+│   │   └── handlers/handlers.go
+│   ├── go.mod
+│   ├── go.sum
+│   └── Dockerfile
+├── docker-compose.yml
+└── README.md
+```
+
+---
+
+## License
+
+- **Exercise data**: [The Unlicense](https://unlicense.org/) — same as the original [free-exercise-db](https://github.com/yuhonas/free-exercise-db).
+- **Code** (API server, translation script): MIT License.

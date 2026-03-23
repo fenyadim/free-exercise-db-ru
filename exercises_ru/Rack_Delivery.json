@@ -1,0 +1,31 @@
+{
+  "name": "Rack Delivery",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "forearms",
+    "traps"
+  ],
+  "instructions": [
+    "This drill teaches the delivery of the barbell to the rack position on the shoulders. Begin holding a bar in the scarecrow position, with the upper arms parallel to the floor, and the forearms hanging down. Use a hook grip, with your fingers wrapped over your thumbs.",
+    "Begin by rotating the elbows around the bar, delivering the bar to the shoulders. As your elbows come forward, relax your grip. The shoulders should be protracted, providing a shelf for the bar, which should lightly contact the throat.",
+    "It is important that the bar stay close to the body at all times, as with a heavier load any distance will result in an unwanted collision. As the movement becomes smoother, speed and load can be increased before progressing further."
+  ],
+  "category": "olympic weightlifting",
+  "images": [
+    "Rack_Delivery/0.jpg",
+    "Rack_Delivery/1.jpg"
+  ],
+  "id": "Rack_Delivery",
+  "name_ru": "Подводка штанги на плечи из стоек",
+  "instructions_ru": [
+    "Это упражнение обучает подводу штанги в положение на плечах из стоек. Начните, удерживая гриф в позиции «пугало», когда плечи параллельны полу, а предплечья свисают вниз. Используйте хват замком, обернув пальцы вокруг больших пальцев.",
+    "Начните с вращения локтей вокруг грифа, подводя гриф к плечам. Когда ваши локти выдвигаются вперед, ослабьте хват. Плечи должны быть отведены вперед, образуя полку для грифа, который должен слегка касаться горла.",
+    "Важно, чтобы гриф все время оставался близко к телу, так как при большей нагрузке любое расстояние приведет к нежелательному столкновению. По мере того, как движение становится более плавным, скорость и нагрузку можно увеличивать, прежде чем двигаться дальше."
+  ]
+}

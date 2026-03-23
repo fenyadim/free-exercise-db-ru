@@ -1,0 +1,30 @@
+{
+  "name": "Standing Towel Triceps Extension",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "To begin, stand up with both arms fully extended above the head holding one end of a towel with both hands. Your elbows should be in and the arms perpendicular to the floor with the palms facing each other while your feet should be shoulder width apart from each other. This is the starting position.",
+    "Now communicate with your partner so that he/she can grip the other side of the towel to apply resistance. Keeping your upper arms close to your head (elbows in) and perpendicular to the floor, lower the resistance in a semicircular motion behind your head until your forearms touch your biceps. Tip: The upper arms should remain stationary and only the forearms should move. Breathe in as you perform this step.",
+    "Go back to the starting position by using the triceps to raise the towel. Breathe out as you perform this step.",
+    "Repeat for the recommended amount of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Standing_Towel_Triceps_Extension/0.jpg",
+    "Standing_Towel_Triceps_Extension/1.jpg"
+  ],
+  "id": "Standing_Towel_Triceps_Extension",
+  "name_ru": "Разгибание рук на трицепс с полотенцем стоя",
+  "instructions_ru": [
+    "Встаньте прямо, полностью вытянув обе руки над головой, держа один конец полотенца обеими руками. Локти должны быть прижаты, руки перпендикулярны полу, ладони обращены друг к другу, ноги на ширине плеч. Это исходное положение.",
+    "Теперь договоритесь с партнером, чтобы он/она взялся за другой конец полотенца, чтобы создать сопротивление. Держа плечи близко к голове (локти прижаты) и перпендикулярно полу, опустите полотенце полукруговым движением за голову, пока предплечья не коснутся бицепсов. Совет: плечи должны оставаться неподвижными, двигаться должны только предплечья. Вдохните, выполняя этот шаг.",
+    "Вернитесь в исходное положение, используя трицепсы, чтобы поднять полотенце. Выдохните, выполняя этот шаг.",
+    "Повторите рекомендованное количество повторений."
+  ]
+}

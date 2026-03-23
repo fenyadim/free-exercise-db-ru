@@ -1,0 +1,32 @@
+{
+  "name": "Isometric Neck Exercise - Sides",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "neck"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "With your head and neck in a neutral position (normal position with head erect facing forward), place your left hand on the left side of your head.",
+    "Now gently push towards the left as you contract the left neck muscles but resisting any movement of your head. Start with slow tension and increase slowly. Keep breathing normally as you execute this contraction.",
+    "Hold for the recommended number of seconds.",
+    "Now release the tension slowly.",
+    "Rest for the recommended amount of time and repeat with your right hand placed on the right side of your head."
+  ],
+  "category": "strength",
+  "images": [
+    "Isometric_Neck_Exercise_-_Sides/0.jpg",
+    "Isometric_Neck_Exercise_-_Sides/1.jpg"
+  ],
+  "id": "Isometric_Neck_Exercise_-_Sides",
+  "name_ru": "Изометрическое упражнение для шеи - в стороны",
+  "instructions_ru": [
+    "Удерживая голову и шею в нейтральном положении (нормальное положение, голова прямо, взгляд вперед), поместите левую руку на левую сторону головы.",
+    "Теперь мягко надавите влево, одновременно напрягая мышцы шеи слева, но сопротивляясь любому движению головы. Начните с медленного напряжения и постепенно увеличивайте его. Продолжайте нормально дышать во время выполнения этого сокращения.",
+    "Удерживайте в течение рекомендованного количества секунд.",
+    "Теперь медленно ослабьте напряжение.",
+    "Отдохните рекомендованное количество времени и повторите, поместив правую руку на правую сторону головы."
+  ]
+}

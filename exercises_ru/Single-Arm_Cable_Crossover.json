@@ -1,0 +1,32 @@
+{
+  "name": "Single-Arm Cable Crossover",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Begin by moving the pulleys to the high position, select the resistance to be used, and take a handle in each hand.",
+    "Step forward in front of both pulleys with your arms extended in front of you, bringing your hands together. Your head and chest should be up as you lean forward, while your feet should be staggered. This will be your starting position.",
+    "Keeping your left arm in place, allow your right arm to extend out to the side, maintaining a slight bend at the elbow. The right arm should be perpendicular to the body at approximately shoulder level.",
+    "Return your arm back to the starting position by pulling your hand back to the midline of the body.",
+    "Hold for a second at the starting position and repeat the movement on the opposite side. Continue alternating back and forth for the prescribed number of repetitions."
+  ],
+  "category": "strength",
+  "images": [
+    "Single-Arm_Cable_Crossover/0.jpg",
+    "Single-Arm_Cable_Crossover/1.jpg"
+  ],
+  "id": "Single-Arm_Cable_Crossover",
+  "name_ru": "Сведение Руки с Тросом на Кроссовере (одной рукой)",
+  "instructions_ru": [
+    "Начните с установки блоков в верхнее положение, выберите необходимое сопротивление и возьмите рукоятку в каждую руку.",
+    "Сделайте шаг вперед перед обоими блоками, вытянув руки перед собой и соединив руки вместе. Голова и грудь должны быть подняты, когда вы наклоняетесь вперед, а ноги должны быть расположены в шахматном порядке. Это будет ваше исходное положение.",
+    "Удерживая левую руку на месте, позвольте правой руке вытянуться в сторону, сохраняя небольшой изгиб в локте. Правая рука должна быть перпендикулярна телу примерно на уровне плеча.",
+    "Верните руку в исходное положение, подтягивая руку обратно к средней линии тела.",
+    "Задержитесь на секунду в исходном положении и повторите движение на противоположной стороне. Продолжайте чередовать стороны для предписанного количества повторений."
+  ]
+}

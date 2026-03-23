@@ -1,0 +1,28 @@
+{
+  "name": "Bicycling",
+  "force": null,
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": "other",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "instructions": [
+    "To begin, seat yourself on the bike and adjust the seat to your height."
+  ],
+  "category": "cardio",
+  "images": [
+    "Bicycling/0.jpg",
+    "Bicycling/1.jpg"
+  ],
+  "id": "Bicycling",
+  "name_ru": "Езда на велосипеде",
+  "instructions_ru": [
+    "Для начала сядьте на велосипед и отрегулируйте высоту сиденья под свой рост."
+  ]
+}

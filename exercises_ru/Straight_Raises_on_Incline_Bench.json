@@ -1,0 +1,32 @@
+{
+  "name": "Straight Raises on Incline Bench",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "traps"
+  ],
+  "instructions": [
+    "Place a bar on the ground behind the head of an incline bench.",
+    "Lay on the bench face down. With a pronated grip, pick the barbell up from the floor, keeping your arms straight. Allow the bar to hang straight down. This will be your starting position.",
+    "To begin, raise the barbell out in front of your head while keeping your arms extended.",
+    "Return to the starting position."
+  ],
+  "category": "strength",
+  "images": [
+    "Straight_Raises_on_Incline_Bench/0.jpg",
+    "Straight_Raises_on_Incline_Bench/1.jpg"
+  ],
+  "id": "Straight_Raises_on_Incline_Bench",
+  "name_ru": "Подъемы прямыми руками на наклонной скамье",
+  "instructions_ru": [
+    "Поместите штангу на пол за головой на наклонной скамье.",
+    "Лягте на скамью лицом вниз. Хватом сверху поднимите штангу с пола, держа руки прямыми. Позвольте штанге свисать прямо вниз. Это будет ваше исходное положение.",
+    "Чтобы начать, поднимите штангу перед головой, держа руки вытянутыми.",
+    "Вернитесь в исходное положение."
+  ]
+}

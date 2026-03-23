@@ -1,0 +1,41 @@
+{
+  "name": "Snatch from Blocks",
+  "force": "pull",
+  "level": "expert",
+  "mechanic": "compound",
+  "equipment": "barbell",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "forearms",
+    "glutes",
+    "hamstrings",
+    "lower back",
+    "shoulders",
+    "traps",
+    "triceps"
+  ],
+  "instructions": [
+    "Begin with a loaded barbell on boxes or stands of the desired height. A wide grip should be taken on the bar. The feet should be directly below the hips, with the feet turned out as needed. Lower the hips, with the chest up and the head looking forward. The shoulders should be just in front of the bar, with the elbows pointed out. This will be the starting position.",
+    "Begin the first pull by driving through the front of the heels, raising the bar from the boxes.",
+    "Transition into the second pull by extending through the hips knees and ankles, driving the bar up as quickly as possible. The bar should be close to the body. At peak extension, shrug the shoulders and allow the elbows to flex to the side.",
+    "As you move your feet into the receiving position, forcefully pull yourself below the bar as you elevate the bar overhead. The feet should move to just outside the hips, turned out as necessary. Receive the bar with your body as low as possible and the arms fully extended overhead.",
+    "Keeping the bar aligned over the front of the heels, your head and chest up, drive through heels of the feet to move to a standing position. Carefully return the weight to the boxes."
+  ],
+  "category": "olympic weightlifting",
+  "images": [
+    "Snatch_from_Blocks/0.jpg",
+    "Snatch_from_Blocks/1.jpg"
+  ],
+  "id": "Snatch_from_Blocks",
+  "name_ru": "Рывок с блоков",
+  "instructions_ru": [
+    "Начните с нагруженной штанги, расположенной на ящиках или подставках нужной высоты. Возьмитесь за гриф широким хватом. Ноги должны быть прямо под бедрами, стопы развернуты по мере необходимости. Опустите бедра, держа грудь поднятой и голову смотрящей вперед. Плечи должны быть чуть впереди грифа, локти направлены в стороны. Это будет исходное положение.",
+    "Начните первую тягу, отталкиваясь передней частью пяток, поднимая штангу с блоков.",
+    "Перейдите ко второй тяге, разгибаясь в тазобедренных, коленных и голеностопных суставах, поднимая штангу вверх как можно быстрее. Штанга должна быть близко к телу. В пиковой точке разгибания пожмите плечами и позвольте локтям согнуться в стороны.",
+    "Перемещая ноги в положение для приема, энергично подтянитесь под штангу, одновременно поднимая ее над головой. Ноги должны переместиться чуть за пределы бедер, развернутые по мере необходимости. Примите штангу в максимально низком положении, руки полностью выпрямлены над головой.",
+    "Удерживая штангу над передней частью пяток, голову и грудь поднятыми, оттолкнитесь пятками от пола, чтобы перейти в положение стоя. Осторожно верните вес на ящики."
+  ]
+}

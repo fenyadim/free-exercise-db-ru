@@ -1,0 +1,36 @@
+{
+  "name": "Split Jump",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "glutes",
+    "hamstrings"
+  ],
+  "instructions": [
+    "Assume a lunge stance position with one foot forward with the knee bent, and the rear knee nearly touching the ground.",
+    "Ensure that the front knee is over the midline of the foot.",
+    "Extending through both legs, jump as high as possible, swinging your arms to gain lift.",
+    "As you jump, bring your feet together, and move them back to their initial positions as you land.",
+    "Absorb the impact by reverting back to the starting position."
+  ],
+  "category": "plyometrics",
+  "images": [
+    "Split_Jump/0.jpg",
+    "Split_Jump/1.jpg"
+  ],
+  "id": "Split_Jump",
+  "name_ru": "Прыжки в выпаде",
+  "instructions_ru": [
+    "Примите положение выпада: одна нога впереди, колено согнуто, заднее колено почти касается земли.",
+    "Убедитесь, что переднее колено находится над средней линией стопы.",
+    "Оттолкнувшись обеими ногами, выпрыгните как можно выше, помогая себе взмахом рук.",
+    "В прыжке сведите ноги вместе и верните их в исходное положение при приземлении.",
+    "Амортизируйте удар, вернувшись в исходное положение."
+  ]
+}

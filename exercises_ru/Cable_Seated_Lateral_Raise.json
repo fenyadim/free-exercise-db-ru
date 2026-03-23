@@ -1,0 +1,39 @@
+{
+  "name": "Cable Seated Lateral Raise",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "middle back",
+    "traps"
+  ],
+  "instructions": [
+    "Stand in the middle of two low pulleys that are opposite to each other and place a flat bench right behind you (in perpendicular fashion to you; the narrow edge of the bench should be the one behind you). Select the weight to be used on each pulley.",
+    "Now sit at the edge of the flat bench behind you with your feet placed in front of your knees.",
+    "Bend forward while keeping your back flat and rest your torso on the thighs.",
+    "Have someone give you the single handles attached to the pulleys. Grasp the left pulley with the right hand and the right pulley with the left after you select your weight. The pulleys should run under your knees and your arms will be extended with palms facing each other and a slight bend at the elbows. This will be the starting position.",
+    "While keeping the arms stationary, raise the upper arms to the sides until they are parallel to the floor and at shoulder height. Exhale during the execution of this movement and hold the contraction for a second.",
+    "Slowly lower your arms to the starting position as you inhale.",
+    "Repeat for the recommended amount of repetitions. Tip: Maintain upper arms perpendicular to torso and a fixed elbow position (10 degree to 30 degree angle) throughout exercise."
+  ],
+  "category": "strength",
+  "images": [
+    "Cable_Seated_Lateral_Raise/0.jpg",
+    "Cable_Seated_Lateral_Raise/1.jpg"
+  ],
+  "id": "Cable_Seated_Lateral_Raise",
+  "name_ru": "Подъемы рук в стороны сидя в кроссовере",
+  "instructions_ru": [
+    "Встаньте посередине между двумя нижними блоками кроссовера, расположенными друг напротив друга, и поставьте горизонтальную скамью прямо за собой (перпендикулярно вам; узкий край скамьи должен быть сзади вас). Выберите вес, который будет использоваться на каждом блоке.",
+    "Сядьте на край горизонтальной скамьи, ноги поставьте перед коленями.",
+    "Наклонитесь вперед, держа спину ровной, и обопритесь корпусом о бедра.",
+    "Попросите кого-нибудь подать вам рукоятки, прикрепленные к тросам. Возьмите левый трос правой рукой, а правый трос левой рукой после выбора веса. Тросы должны проходить под коленями, руки вытянуты, ладони обращены друг к другу, локти слегка согнуты. Это будет исходное положение.",
+    "Удерживая руки неподвижными, поднимите плечи в стороны, пока они не станут параллельны полу и на высоте плеч. Выдохните во время выполнения этого движения и удерживайте сокращение в течение секунды.",
+    "Медленно опустите руки в исходное положение, делая вдох.",
+    "Повторите рекомендованное количество повторений. Совет: Держите плечи перпендикулярно туловищу и фиксированное положение локтей (угол от 10 до 30 градусов) на протяжении всего упражнения."
+  ]
+}

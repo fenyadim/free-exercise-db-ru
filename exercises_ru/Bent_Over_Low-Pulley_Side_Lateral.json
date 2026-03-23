@@ -1,0 +1,36 @@
+{
+  "name": "Bent Over Low-Pulley Side Lateral",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "cable",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "lower back",
+    "middle back",
+    "traps"
+  ],
+  "instructions": [
+    "Select a weight and hold the handle of the low pulley with your right hand.",
+    "Bend at the waist until your torso is nearly parallel to the floor. Your legs should be slightly bent with your left hand placed on your lower left thigh. Your right arm should be hanging from your shoulder in front of you and with a slight bend at the elbow. This will be your starting position.",
+    "Raise your right arm, elbow slightly bent, to the side until the arm is parallel to the floor and in line with your right ear. Breathe out as you perform this step.",
+    "Slowly lower the weight back to the starting position as you breathe in.",
+    "Repeat for the recommended amount of repetitions and repeat the movement with the other arm."
+  ],
+  "category": "strength",
+  "images": [
+    "Bent_Over_Low-Pulley_Side_Lateral/0.jpg",
+    "Bent_Over_Low-Pulley_Side_Lateral/1.jpg"
+  ],
+  "id": "Bent_Over_Low-Pulley_Side_Lateral",
+  "name_ru": "Подъем гантели в наклоне вбок на нижнем блоке",
+  "instructions_ru": [
+    "Выберите вес и возьмите рукоятку нижнего блока правой рукой.",
+    "Наклонитесь в пояснице, пока ваш торс не будет почти параллелен полу. Ноги должны быть слегка согнуты, левая рука лежит на левом бедре. Ваша правая рука должна свисать вниз от плеча перед вами, слегка согнутая в локте. Это будет ваше исходное положение.",
+    "Поднимите правую руку, слегка согнутую в локте, в сторону, пока рука не станет параллельна полу и на одной линии с правым ухом. Выдохните, выполняя этот шаг.",
+    "Медленно опустите вес обратно в исходное положение, вдыхая.",
+    "Повторите рекомендованное количество повторений и повторите движение другой рукой."
+  ]
+}

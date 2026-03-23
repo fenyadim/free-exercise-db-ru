@@ -1,0 +1,38 @@
+{
+  "name": "Log Lift",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "other",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "abdominals",
+    "chest",
+    "glutes",
+    "hamstrings",
+    "lower back",
+    "middle back",
+    "quadriceps",
+    "traps",
+    "triceps"
+  ],
+  "instructions": [
+    "Begin standing with the log in front of you. Grasp the handles, and begin to clean the log. As you are bent over to start the clean, attempt to get the log as high as possible, pulling it into your chest. Extend through the hips and knees to bring it up to complete the clean.",
+    "Push your head back and look up, creating a shelf on your chest to rest the log. Begin the press by dipping, flexing slightly through the knees and reversing the motion. This push press will generate momentum to start the log moving vertically. Continue by extending through the elbows to press the log above your head. There are no strict rules on form, so use whatever techniques you are most efficient with. As the log is pressed, ensure that you push your head through on each repetition, looking forward.",
+    "Repeat as many times as possible. Attempt to control the descent of the log as it is returned to the ground."
+  ],
+  "category": "strongman",
+  "images": [
+    "Log_Lift/0.jpg",
+    "Log_Lift/1.jpg"
+  ],
+  "id": "Log_Lift",
+  "name_ru": "Подъем бревна",
+  "instructions_ru": [
+    "Начните, стоя перед бревном. Возьмитесь за ручки и начните поднимать бревно на грудь. Наклонившись, чтобы начать подъем, постарайтесь поднять бревно как можно выше, подтягивая его к груди. Выпрямитесь в бедрах и коленях, чтобы завершить подъем на грудь.",
+    "Откиньте голову назад и посмотрите вверх, создавая полку на груди, чтобы положить бревно. Начните жим, слегка согнув колени и изменив движение. Этот толчок ногами создаст импульс для начала вертикального движения бревна. Продолжайте, выпрямляя локти, чтобы выжать бревно над головой. Строгих правил в технике нет, поэтому используйте любые методы, которые для вас наиболее эффективны. При жиме бревна обязательно проталкивайте голову вперед при каждом повторении, смотря вперед.",
+    "Повторите столько раз, сколько сможете. Старайтесь контролировать опускание бревна при возвращении на землю."
+  ]
+}

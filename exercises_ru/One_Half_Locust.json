@@ -1,0 +1,34 @@
+{
+  "name": "One Half Locust",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": null,
+  "equipment": null,
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "abdominals",
+    "biceps",
+    "chest"
+  ],
+  "instructions": [
+    "Lie facedown on the floor.",
+    "Put your left hand under your left hipbone to pad your hip and pubic bone.",
+    "Bend your right knee so you can hold the foot in your right hand.",
+    "Lift the foot in the air and simultaneously lift your shoulders off the floor. This also stretches the right hip flexor and the chest and shoulders. Switch sides. If it doesn't bother your back, you can try it with both arms and legs at the same time."
+  ],
+  "category": "stretching",
+  "images": [
+    "One_Half_Locust/0.jpg",
+    "One_Half_Locust/1.jpg"
+  ],
+  "id": "One_Half_Locust",
+  "name_ru": "Половинная поза саранчи",
+  "instructions_ru": [
+    "Лягте на живот на пол.",
+    "Поместите левую руку под левую подвздошную кость, чтобы смягчить бедро и лобковую кость.",
+    "Согните правое колено, чтобы вы могли держать стопу правой рукой.",
+    "Поднимите стопу в воздух и одновременно оторвите плечи от пола. Это также растягивает правый сгибатель бедра, грудь и плечи. Поменяйте стороны. Если это не беспокоит вашу спину, вы можете попробовать это с обеими руками и ногами одновременно."
+  ]
+}
